@@ -1,0 +1,166 @@
+\section{Finiteness of total work}\label{sec:work}
+
+A decision for one more notion of halting follows from these results.
+It answers the question on total topplings in
+\cite[pp.~3 and~53, \S9]{Lupercio} on the nonnegative inputs of his
+Theorem~1.1. It is useful to isolate precisely what this adds to
+\Thm{thm:B}.
+Let $\mathsf W(a,A)$ mean that there is a uniform bound on the
+\emph{lengths} of all finite legal words for $\eta=a+\sigma_A$.
+Equivalently the sum of all the toppling counts is finite.
+Indeed a word is bounded coordinatewise by the parallel odometer.
+Conversely any finite list of finite lower bounds attained at their
+respective sites is realized simultaneously in a legal word by
+\Lem{lem:clocks} and monotonicity in time.
+
+\begin{corollary}[Total work]\label{cor:work}
+On the full input class of \Thm{thm:B}, $\mathsf W(a,A)$ is decidable.
+It is equivalent to existence of a finite legal word which ends in
+a stable configuration. It is also equivalent to stability of the
+unperturbed table $a$ together with existence of a common finite time
+at which the parallel configuration is stable.
+\end{corollary}
+
+Zhang and Cui \cite[Result~A and \S\S11--12]{ZCPins} describe how
+to obtain this conclusion given a pointwise decision. Use
+\Thm{thm:B} and the threshold decision of
+\cite[Corollary~1.2]{Lupercio} together with their effective obstacle
+construction. On a stable background
+with finite counts, ask successive thresholds at each source until
+the first failure. The resulting exact counts prescribe the obstacle
+of \cite[Proposition~2.2]{Lupercio}. Indeed the least background
+stabilizer above them is no larger than the odometer, agrees with it
+at the sources, and is therefore a stabilizer with the additions as
+well. Its Presburger description decides boundedness of the support.
+This argument needs an effective construction for each fixed obstacle.
+We give a direct proof below, also used in Lean, which avoids computing
+the source counts. The reduction to binary growth in
+\eqref{eq:work} also follows from their argument by successive
+passes. Here we use a highest infinite level instead.
+
+\begin{lemma}[Binary certificate]\label{lem:workpump}
+For stable periodic $b$ and finite $D$, the set $[D]_b$ is infinite
+if and only if there is a pump \eqref{eq:pump} for this closure.
+\end{lemma}
+This gives the infinite-closure certificate in the setting of
+\cite[Corollary~4.6]{Lupercio}.
+\begin{proof}
+A pump gives infinitely many translates. Conversely, if the closure
+is infinite, a signed coordinate $X$ is unbounded above on it.
+Each full-front normal $n$ has bounded projection there. Indeed
+translate the corresponding fort by a period with sufficiently
+large positive $n$-projection to miss $D$. It then misses $[D]_b$,
+while still containing a high half-plane.
+
+By \Lem{lem:frontlabels} it suffices to test finitely many integral
+full-front normals to define $\PP_b$. To see this, take the generators
+of each of the finitely many rational polyhedral cones, including
+both signs of a basis for its lineality space. Along a sequence in
+$[D]_b$ with $X$ strictly increasing, pass to a subsequence on which
+each of these finitely many projections is nonincreasing. An integer
+sequence bounded above has such a subsequence, by repetition of a
+value or successive strict decreases. The difference $u$ of a later
+and an earlier site then has $X(u)>0$ and belongs to $\PP_b$.
+Apply \Lem{lem:pump}(i) above a cut higher than all of $D$.
+\end{proof}
+
+\begin{proof}[Proof of \Cor{cor:work}]
+A longest legal word must end in stability. A stable end gives a
+finitely supported stabilizer by mass balance. Any such stabilizer
+bounds the lengths by the sum of its entries. If $a$ has an unstable
+site, its infinitely many translates are enabled initially. Hence
+finite work requires $a$ stable. In that case every parallel round
+has finite support by induction, since new topplings can spread by
+at most one edge in a round from the previous support and the sources.
+A stable round therefore gives a finitely supported stabilizer.
+Conversely at the time equal to the length of a legal stabilizing
+word the parallel counts dominate the word and are bounded by its
+counts, hence the parallel configuration is stable.
+
+Assume now that $a=b$ is stable and \Thm{thm:B} gives finite counts
+$u$. The following equivalence is the key to the negative search.
+\begin{equation}\label{eq:work}
+ \#\{u>0\}=\infty\quad\Longleftrightarrow\quad
+ \exists D\subseteq\{u>0\}\text{ finite with }\#[D]_b=\infty .
+\end{equation}
+For the reverse implication the zero set of $u$ pays the quota
+\eqref{eq:fort}, by stabilization and nonnegativity of the deposits.
+For the forward implication take the \emph{highest} $k\ge1$ such that
+$U_k=\{x:u(x)\ge k\}$ is infinite. This is possible by the uniform
+bound of \Thm{thm:B}. Take $D$ to be the part of $U_k$ in a finite
+ball containing the sources, $U_{k+1}$ and all its neighbours.
+We claim $U_k\subseteq[D]_b$. Induct in time on the $k$th firings.
+At a site $x\notin D$ just about to fire for the $k$th time,
+no mass was added and no neighbour ever fires more than $k$ times.
+The neighbouring counts at that time sum to at least $4k-b(x)$.
+If $j$ neighbours have already fired $k$ times, the sum is at most
+$4(k-1)+j$. Thus $j+b(x)\ge4$. Each of the $j$ neighbours belongs
+to the closure by induction, proving the claim. In particular we
+only have to establish \emph{one} actual firing of each seed in a
+certificate. The level $k$ need never be supplied to the algorithm.
+
+\begin{procedure}{Total work for a specified addition}
+\item Return false if the raw table has an unstable site or if the
+pointwise decision is negative.
+\item In parallel, enumerate finitely supported nonnegative stabilizers
+and triples consisting of a finite list $D$, a time $t$ with all its
+sites fired by then, and a binary pump from $D$.
+\item Return true on the first kind of witness, false on the second.
+\end{procedure}
+The stabilizer test needs only the sources and the enumerated support
+with its neighbours. Firing by a given time uses a finite backward
+cone. Pumps are checked as in \Sect{sec:pump}. By \eqref{eq:work}
+and \Lem{lem:workpump} exactly one search succeeds.
+\end{proof}
+
+\subsection{Robustness for all masses}\label{sec:robust}
+
+One can also put the mass quantifier of \Thm{thm:A} back into the
+question about total work. The answer uses both the original table
+and its full-front directions. In particular a separate search over
+the sizes of possible binary seeds is unnecessary.
+
+\begin{corollary}[Robustness]\label{cor:robust}
+For a stable periodic $b$, the following are equivalent.
+\begin{enumerate}
+\item Every finite mass at zero results in finite total work.
+\item Every nonnegative finite addition results in finite total work.
+\item $\lev(b)$ is false and $\PP_b=\{0\}$.
+\end{enumerate}
+Thus robustness in the sense of \cite{FLP} is primitive recursively
+decidable. Their definition uses finiteness of the set of sites that
+topple. This is equivalent to finite total work here, since an infinite
+count anywhere forces all sites to topple by \Lem{lem:least}.
+\end{corollary}
+\begin{proof}
+We first show that some finite seed has infinite binary closure
+exactly when $\PP_b$ contains a nonzero vector. One implication was
+proved in \Lem{lem:workpump}. For the other, rationality gives a
+nonzero integral $u\in\PP_b$. Put $X(x)=-u\cdot x$ and
+$Y(x)=\det(u,x)$. By \Cor{cor:strip} there is a starting point $a$
+such that all its period translates are starts for paths of quota
+sets going to arbitrarily large $X$ with transverse error at most $B$.
+For positive integers $j$, the sites $a+jNu$ are such translates,
+with $X$ tending to $-\infty$ and $Y=Y(a)$. Here $N=pq$.
+Use the finite section
+\[
+  D=\{x:0\le X(x)\le |u|,\quad |Y(x)-Y(a)|\le B\}.
+\]
+If one of these starts with negative $X$ were outside $[D]_b$, its
+complementary quota set would have a path to $X\ge0$ inside the band.
+At the first crossing the path would meet $D$, since a step changes
+$X$ by at most $|u|$. This proves the equivalence.
+
+If (i) holds, $\lev(b)$ is false. Moreover any prescribed finite $D$
+can be forced to topple by a sufficiently large mass at zero.
+Indeed the initial mass forces an arbitrarily high count there,
+and $v(x)\le4v(y)+3$ for neighbouring sites in any stabilizing
+odometer $v$. Iterate along finitely many paths. An infinite binary
+closure would now contradict (i) by \eqref{eq:work}, so (iii) holds.
+Conversely under (iii) every finite addition stabilizes pointwise
+by \Lem{lem:transport}. No seed as in \eqref{eq:work} exists, giving
+(ii), which implies (i). The test in (iii) combines \Thm{thm:A} with
+the all-residue label test and finite rational elimination. The
+latter test is primitive recursive by the same finite cycle and
+elimination bounds as in \Sect{sec:decision}.
+\end{proof}

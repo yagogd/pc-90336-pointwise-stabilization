@@ -1,0 +1,197 @@
+\section{Matching along the zero-cost rays}\label{sec:traces}
+
+\subsection{The remaining low sites}
+
+A ray is specified by a cylinder frame $T,S$ and an integral transverse
+form $Y$ given by a quarter-turn of $T$, with either sign. Require a
+verified cylinder gradient as in \Lem{lem:cyltest} and
+\[
+                        v\cdot T\le0\qquad (v\in V)
+\]
+for the forms of \eqref{eq:shape}. Write $X(x)=T\cdot x$ in this
+section. For a common width $A$ put
+$L_T=\{|Y|\le A,\ X\ge0\}$. Require
+\begin{equation}\label{eq:low}
+ \begin{gathered}
+ \forall l\in\Z\ \exists R_l\in\N\ \forall x,\quad
+      |x|>R_l,\ H(x)\le l\\
+ \quad\Longrightarrow\quad
+ x\text{ is in a depth-$n_*$ sector or in some }L_T .
+ \end{gathered}
+\end{equation}
+This is an integer linear test once the proposed finite data are fixed.
+The dependence of $R_l$ on $l$ is essential.
+
+For the true polygon use the outward normals, in physical period
+coordinates, of the edges with support value zero. If zero is interior
+there are none. If it is internal to an edge there is one. If it is
+a vertex there are two nonparallel rays, and the intervening zero
+sector already has its vertex description. Outside all deep sectors,
+remote sites are within fixed width of the boundary rays of normal
+sectors. This follows by using their two linear coordinates, one
+of which lies between zero and $n_*$. Along the positive-cost
+boundaries \eqref{eq:sharpH} gives uniform growth to infinity on
+each such strip. Enlarging $A$ for the remaining strips gives
+\eqref{eq:low}.
+
+For any selection of sectors let $\beta_0$ be the union of the
+\emph{whole} equality sets $H=f+m$ for selected ordinary sectors.
+For the active selection arising from $h$ we have, off a disk,
+\begin{equation}\label{eq:lanehits}
+                \mathcal T\setminus\beta_0\ \subseteq\ \bigcup_T L_T .
+\end{equation}
+Indeed $H$ is bounded above on hits, an inactive deep sector has
+no hits, an active ordinary one is covered by $\beta_0$, and an
+active wall has no remote deep hits by \Prop{prop:wall}.
+
+\subsection{A finite family and a window test}
+
+Use the common clipping system of \Sect{sec:uniformwall}. Include
+both forms of every ray and take depth $D_0+A+1$ and a common period
+$k_0$ divisible by $p_0q_0$ and all $p_0q_0(T\cdot T)$. Enumerate
+all bit tables of this format and form
+\begin{equation}\label{eq:raybits}
+   \beta=\beta_0\cup\{x\in\textstyle\bigcup_T L_T:
+                         \text{the table bit at }x\text{ is one}\}.
+\end{equation}
+For a field of the form $H$ plus a bit table of this format, its
+limit under $x\mapsto x+nk_0T$ is computable at any point. Each
+clipped form nonzero on $T$ saturates on its eventual side, and
+each form of \eqref{eq:shape} negative on $T$ falls below zero.
+Every other evaluation is unchanged. For example take $n$ greater
+than the clipping depth plus the maximum absolute evaluation at $x$
+of all these forms. The limit is $k_0T$-periodic and agrees with
+the field sufficiently far forward on each fixed strip, by finiteness
+modulo $k_0T$ there.
+
+Denote by $V_T,W_T$ the limits of
+\[
+                    F_0=H+\1_{\beta_0},\qquad F_1=H+\1_\beta .
+\]
+For a guessed window size $B$, test for a physical $T$-periodic
+cylinder $G_T$ such that
+\begin{equation}\label{eq:matching}
+                W_T=\max(V_T,G_T)\qquad\text{on rows }|y|\le B .
+\end{equation}
+Rows are indexed by the coefficient of $S$. Since
+$Y(r_i+zT+yS)=Y(r_i)+yY(S)$ with $Y(S)\ne0$, finite bands in
+either convention are contained in computable finite bands in the
+other. Use $\max(G_T,0)$ if necessary as $V_T\ge0$ and $b$ is stable.
+The centre lies between zero and $W_T(0)$. The certified gradient
+bounds the finite band values. Use the window test and compare on
+all representatives modulo $k_0T$, with a single $T$-periodic
+prescription.
+
+\begin{lemma}[From a competitor to a passing choice]\label{lem:encode}
+For the active selection some bit table \eqref{eq:raybits} satisfies
+$\beta=\beta_0\cup\mathcal T$ off a disk. It passes
+\eqref{eq:matching} for every window size. The patterns provided by
+\Prop{prop:wall} then all satisfy \eqref{eq:fits}.
+\end{lemma}
+\begin{proof}
+Outside the lanes use \eqref{eq:lanehits}. In a lane, remote sites
+of the same key have the same exact $Y$. Their difference is a
+multiple of $p_0q_0T$ by the choice of coordinate periods $k_0,k_0$
+and the scalar product calculation of \Prop{prop:wall}. The two sites have the same correction term in $H$ and the
+same membership in $\beta_0$. The support term is the same far forward since only forms vanishing
+on $T$ can maximize there. Also $h$ agrees by \Prop{prop:trace}.
+The refined keys record lane membership, so assigning the extra bit
+to agree with the hits is consistent, even in overlaps. Unused keys
+can be filled arbitrarily. This proves the claimed agreement.
+Then $F_1=\max(F_0,h)$ off a disk, giving the matching equation
+on all rows by taking limits, and $F_1\ge G$ there, giving
+\eqref{eq:fits}. In the absence of rays the first assertion follows
+directly from \eqref{eq:lanehits}.
+\end{proof}
+
+\subsection{Why wide enough windows suffice for the true data}
+
+We now reverse the argument. In this direction we know the actual
+polygon. It is not necessary to recognize during the search whether
+the proposed window has reached the size in the next lemma.
+
+\begin{lemma}[Exterior realization of the ray choices]\label{lem:glue}
+For genuine data with the indicated rays there is a common $B$ such
+that for every selection of ordinary sectors and every bit table
+passing \eqref{eq:matching} on every ray, $F_1$ agrees with a local
+function off a disk.
+\end{lemma}
+\begin{proof}
+\stepname{Raising the selected phases}
+Let
+\[
+           F=\max\bigl(H,\ \{f_e+m_e+1:
+                               e\text{ ordinary and selected}\}\bigr).
+\]
+Each phase is local by \Thm{thm:rigid} and $f_e+m_e\le H$ off a
+disk for ordinary sectors. Hence $F$ is local and equals $F_0$ off
+a disk. It retains \eqref{eq:sharpH}, and its phase at a vertex is
+raised by one precisely for a selected ordinary vertex. Indeed, the
+other slopes lose by an amount tending to infinity with depth in
+that sector, since each difference is a nonzero nonnegative linear
+combination of the sector forms. In particular at a zero vertex
+the adjusted periodic phase $a_0$ is at most $F$ off a disk.
+
+\stepname{The ends of one cylinder}
+Fix one zero-cost ray. On each transverse side, $V_T$ agrees
+sufficiently far on that side with the adjusted phase of the adjacent
+endpoint. Translating a fixed site forward eventually puts it in
+the deep sector, provided it has sufficient transverse distance.
+The phase is unchanged by $T$. At a nonzero endpoint, using $Y$ with
+sign pointing into this side, this phase $a$ is a positive multiple
+of $Y$ plus a bounded periodic term. Its residual is recurrent.
+At a zero endpoint it is $a_0$ and $a_0\le V_T$ everywhere by the
+exterior comparison just proved. Also $V_T=W_T$ whenever $|Y|>A$.
+Indeed a second ray, if present, is nonparallel and its lane is
+eventually missed by the translations defining these limits.
+
+\stepname{Preventing a new excess beyond the window}
+On a positive side there is a fixed width $w$ such that, for all
+sufficiently large $l$, any physical $T$-cylinder $G_T\le V_T$ on
+$l\le Y\le l+w$ satisfies that inequality throughout $Y\ge l$.
+To see this take $l$ beyond the onset of the phase $a$. By the
+vertex test for this zero-support edge either there is no full front
+of normal $Y$ for $c_a$ or there is a jump \eqref{eq:jump} in the
+present coordinates with transverse form $Y$.
+
+In the first case take $w=J_Y$. If there is a violation, the positive
+maximum of $G_T-a$ on $Y\ge l$ exists since $G_T$ is bounded above
+and $a$ grows. Its locus lies beyond the collar and pays the $c_a$-quota
+by comparison at the maximum. It lies in a fixed transverse strip
+and repeats by $T$. This contradicts \Lem{lem:stripe} with bounded
+coordinate $Y$ and unbounded coordinate $X$. In the jump case
+take $w$ equal to the absolute transverse displacement of the jump.
+At a positive maximum beyond that collar the jump stays on the same
+side and strictly increases $G_T-a$, again impossible.
+
+Choose $l>A$ on each side beyond the start of its phase and $B$
+large enough to include the middle and both collars, with two extra
+one-step margins. On a positive side the preceding argument extends
+\eqref{eq:matching} to the whole end. At a zero side, with $Y$ now
+pointing that way, replace the cylinder by $\max(G_T,a_0)$ for
+$Y\le l+J_Y$ and by $a_0$ beyond. On the required collar
+$G_T\le W_T=V_T=a_0$, so the pieces agree at the join and the result
+is physical. The maximum equation elsewhere is unaffected because
+$a_0\le V_T$ everywhere. Thus there is a physical cylinder with the
+equation on \emph{all} rows. The window sizes can be maximized over
+the finitely many rays and selections. They do not depend on the
+particular matching cylinders.
+
+\stepname{Joining the cylinders}
+On every fixed transverse band far forward on this ray we now have
+$F_1=\max(F,G_T)$. We claim $G_T\le F_1$ everywhere off a disk.
+Indeed $F\le F_1$ off a disk. Far in a positive transverse direction
+$F$ tends uniformly to infinity by the lower bound from that nonzero
+endpoint. In a zero direction $G_T\le a_0\le F$ sufficiently far
+out by the global matching equation and the zero phase comparison.
+In the remaining fixed transverse band, $F$ tends uniformly to
+infinity in the backward longitudinal direction. Some slope is
+strictly negative on $T$ by full dimension and zero support. The
+forward end is already covered by matching. This proves the claim.
+
+The maximum of $F$ and the finitely many physical cylinders is
+therefore local and at most $F_1$ off a disk. At every remote site
+where $F_1>F$, some lane contains it and its cylinder supplies the
+missing value. This proves equality there. If there are no rays
+use $F$ alone.
+\end{proof}

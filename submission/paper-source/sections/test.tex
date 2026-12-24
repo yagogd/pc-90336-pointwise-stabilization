@@ -1,0 +1,257 @@
+\section{The polygon and segment tests}\label{sec:test}
+
+We now specify the rest of the finite algorithm for \Thm{thm:A}.
+The test for an edge is designed to exclude a large peak above a
+supporting plane. The vertex test forces maxima in the intervening
+sectors back towards their boundaries. We give the predicates first,
+then prove separately why the correct geometry satisfies them and why
+\emph{any} geometry satisfying them suffices.
+
+\subsection{Data and coordinates}\label{sec:coordinates}
+
+Use $R=R_*$ from \eqref{eq:radius} and $D=D(R)$ from \eqref{eq:D}.
+Try all subsets of the integral $\ell^1$ ball of radius $R$ containing
+zero and spanning the plane. For each, consider its convex hull $K$.
+For every edge take the primitive outward normal $t$ and a complement
+$s$ with $\det(t,s)=1$. Test all such frames with
+$|t|\le2R$, $|s|\le |t|+1$. There is at least one, since a primitive
+normal is obtained by rotating a divided endpoint difference, and
+Bézout coefficients can be reduced modulo the entries of $t$.
+For instance if $t_1\ne0$, solve $t_2s_1\equiv-1\bmod |t_1|$
+with $0\le s_1<|t_1|$ and set $s_2=(1+t_2s_1)/t_1$. The case
+$t_1=0$ is immediate.
+
+An edge in this frame has data
+\begin{equation}\label{eq:face}
+  v\cdot t=m,\qquad a_-\le v\cdot s\le a_+,\qquad
+  m\ge0,\quad a_-<a_+ .
+\end{equation}
+All three numbers are integers. The physical ray is in direction
+$T=Pt$. Use the coordinates $z,y$ of \Sect{sec:cylinders}, and put
+\[
+ \zeta=(s_2,-s_1),\qquad \nu=(-t_2,t_1),\qquad
+ \mathcal Z(x)=\zeta^\sharp\cdot x,\qquad
+ \mathcal Y(x)=\nu^\sharp\cdot x .
+\]
+Thus $\mathcal Z(x)=\mathcal Z(r_i)+Nz(x)$ and
+$\mathcal Y(x)=\mathcal Y(r_i)+Ny(x)$. The indices $z,y$ count
+steps in the frame. The forms $\mathcal Z,\mathcal Y$ are linear
+in physical coordinates. The upper endpoint uses $Y=\mathcal Y$ and the lower one
+$Y=-\mathcal Y$. In a polygon, let $X$ be the corresponding signed
+transverse form of the other edge at this vertex. Then
+\[
+     X(T)>0,\quad Y(T)=0,\quad X(T')=0,\quad Y(T')>0
+\]
+for the other ray $T'$. The sector where $v$ realizes the support of
+$K$ in physical coordinates is $X,Y\ge0$ (Figure~\ref{fig:fan}).
+
+Also try nontrivial segments $[a_-,a_+]\nu$ containing zero with
+integral endpoints of norm at most $R$, using $|t|\le R$ and the
+same rule for $s$. These bounds suffice by using a nonzero endpoint.
+Take both faces, one in the given frame with $m=0$ and the other
+in $(-t,-s)$ with interval $[-a_+,-a_-]$. At each endpoint use
+$X=\mathcal Z$ and the same signed $Y$ as above. Its sector is $Y\ge0$.
+
+\begin{figure}[tb]
+\centering
+\input{figures/fan}
+\caption{An edge and a vertex of a candidate polygon, and the
+corresponding directions in physical space. The sector of a vertex
+is bounded by the rays for its two incident edges. The transverse
+coordinates point into the sector. The drawing uses equal periods.}
+\label{fig:fan}
+\end{figure}
+
+\subsection{What the edge test excludes}\label{sec:violation}
+
+If $m=0$, necessarily $a_-\le0\le a_+$. Form the pairs of stopped
+candidates from \Sect{sec:ratelist}, using bounds $a_+$ and $-a_-$
+on the two oriented upper rates. Denote the signed lower and upper
+bounds by $\lambda_-\le0\le\lambda_+$ and use the product $k$ of the
+listed denominators as common denominator. For $m>0$ the rate data
+are unused.
+
+Let $F$ be a rational profile
+\begin{equation}\label{eq:profile}
+               F(r_i+zT+yS)=F_i+mz+cy,\qquad a_-<c<a_+ .
+\end{equation}
+An \emph{outward perturbation} means a valid template fitting $F$
+and admitting a profile with longitudinal increment strictly greater
+than $m$. An \emph{inward perturbation} uses a strictly smaller
+longitudinal increment. In a partial perturbation indexed by a set of
+rows we require validity only there. Both profiles must fit every
+edge even in this partial version.
+
+An obstruction consists of an $F$ with an outward perturbation and
+at least one of the following properties.
+\begin{enumerate}
+\item $F$ has an inward perturbation.
+\item $m=0$ and either $c=0$ or $\lambda_-<c<\lambda_+$.
+\item $m=0$, $c$ is one of the two rate bounds, and there is a second
+profile $G$ of the same increment with
+\[
+     kF,kG\ \text{integral},\qquad G\le F,\qquad
+                     G_i=F_i\ \text{for some }i .
+\]
+The rounded function $\ceil G$ is band-realizable, and $F$ has an
+inward perturbation required only on rows $G_i<F_i$. We allow
+$G=F$, in which case there are no required rows for the inward
+perturbation. The edge constraints still apply everywhere.
+\end{enumerate}
+We call $G$ in (iii) a \emph{shadow}. It provides a lower comparison
+where an inward inequality may be missing. Write $\mathcal O$ for
+existence of such an obstruction, and $\mathcal O_D$ for the same
+condition requiring in (iii) that each band have a physical cylindrical
+witness of gradient at most $D$.
+
+We use a Boolean detector $\mathcal D_D$ with
+\begin{equation}\label{eq:detector}
+          \mathcal O_D\ \Longrightarrow\ \mathcal D_D\
+                                    \Longrightarrow\ \mathcal O .
+\end{equation}
+The edge passes if the detector is false, for \emph{some} pair of
+stopped candidates when $m=0$. Each use of a rate pair in the
+algorithm can make its own choice. The logical directions of
+\eqref{eq:detector} are essential. In proving completeness we will
+exclude $\mathcal O$ for the true rates. In proving soundness we
+will need only the absence of $\mathcal O_D$ for the chosen rates.
+
+\subsection{Detecting a shadow by a finite continuation}\label{sec:shadow}
+
+For the primary profile take
+\[
+       V=m|\zeta|+(|a_-|+|a_+|)|\nu|,\qquad K_0=A_0+V .
+\]
+The outward perturbation gives the bounds \eqref{eq:osc}. Enumerate
+all labels of absolute value at most $3+3K_0$, imposing
+\eqref{eq:template} on every required row. This suffices even for
+a partial inward template. Raise any label below $-K_0-1$ to that
+value, moving the auxiliary profile sufficiently close to $F$ by
+a rational convex combination. The raised constraints have slack
+at $F$ and the strict direction of perturbation persists. In (i) and
+(ii) use rational elimination with a common $F$ for the requested
+templates. For (iii) shift both profiles by an integer to put a common
+entry in $[0,1)$. Under the stronger requirement the edge differences
+of $G$ are at most $D+1$ in absolute value. Thus it suffices to try
+numerators of the two tables of absolute value at most
+$k+2kr(K_0+D+1)$ by paths between representatives. Check the stated
+comparisons and perturbations. It remains to test the cylindrical
+condition on $g=\ceil G$.
+
+\begin{lemma}[Finite continuation]\label{lem:seam}
+There is a primitive recursive test which accepts every such $g$
+band-realizable with gradient bound $D$ and accepts only band-realizable
+$g$.
+\end{lemma}
+\begin{proof}
+Reverse both frame vectors if needed so that
+$g(x+kS)=g(x)+e$ with $e\ge0$. Use $w=|t|\ge1$, so
+$|\beta_e|\le w$ on any incidence (a physical edge crosses at most
+one period boundary in one coordinate). Put $H=k+w+1$. A section at
+$i$ records the table on the slices $y=i-w,\ldots,i+w$, normalized
+by subtracting the value at $iS$. A bound on the number of possible
+sections for a cylindrical field with the specified gradient is
+\[
+           J=(2D(r+w|S|)+1)^{N(2w+1)}.
+\]
+One may enlarge this by recording the whole physical square of
+radius $r+w|S|$ instead. Call equality of sections at $i<j$ a seam,
+of drift equal to the difference of the two subtracted values.
+
+Enumerate cylindrical tables on $|y|\le H+2J+w$ within
+$D(r+(H+2J+w)|S|)$ of $g(0)$. Require agreement with $g$ on
+$|y|\le H$, a seam $H\le i<j\le H+2J$ of nonpositive drift, and the
+good inequalities on $0\le y<j$.
+
+For completeness take a physical witness of the prescribed gradient
+on the band of width $H$. Some section recurs infinitely often to
+the right. As its integer centre values are bounded above, two
+occurrences give a nonpositive drift. Minimize $j$ over such witnesses
+and seams. At any auxiliary seam $a<b$ above or at $H$ one can delete
+the intervening slices by using the old table up to $a$ and the
+table shifted from $b$ with its drift subtracted thereafter. The
+two formulas agree within $w$ of the cut. This preserves the gradient,
+goodness, boundedness above and the required central band. If $i>H+J$,
+delete a repetition among the first $J+1$ sections starting at $H$
+to advance both ends of the seam. If $j>i+J$, there is a repetition
+$i\le a<b<j$. A nonpositive drift already gives an earlier end.
+Deleting a positive drift keeps the first end at $i$ and reduces the
+principal drift. In both deletions the collar agreement preserves
+the sections even if they overlap the cut. Thus $i\le H+J$ and
+$j\le i+J$.
+
+Conversely, an accepted table first proves $g$ good, by testing
+$0\le y<k$ and using its translation law. Use $g$ for $y<0$, the
+table for $0\le y<j$, and extend by
+\[
+              h(x)=h(x-(j-i)S)+d'\quad(y\ge j)
+\]
+for the seam drift $d'\le0$. The same identity already holds for
+$j-w\le y<j$, and by induction the extension agrees with the table
+through $j+w$. This works even for $j-i<w$. Every centre from $j$
+onward now has the star of an earlier centre up to a common constant,
+so goodness propagates. The lower end is bounded above since $e\ge0$,
+and the upper end since $d'\le0$. To realize any given band, move it
+to the negative half by $-lkS$ and add $le$ back to the values.
+\end{proof}
+
+Together these checks prove \eqref{eq:detector}. The last implication
+of the lemma makes no promise about the gradient of an arbitrary
+accepted continuation.
+
+\subsection{Tests at the vertices}\label{sec:vertices}
+
+A phase at a vertex $v$ is an integral profile $f$ of increment $v$
+with stable residual $c_f=b-\Delta f$. There is a finite list up to an
+additive constant by \eqref{eq:osc}. No accessibility is requested
+by the test. For a table $c_0\le3$ consider the following
+\emph{reverse offer} for the ordered pair $(X,Y)$. Choose a nonempty
+set $I$ of rows and primary integer labels $H_i$ on it. In its
+\emph{simple} version choose secondary labels $L_i$ and, at each
+$i\in I$, enough incidences to rows $j\in I$ to meet the quota for
+$c_0$. Writing $d_e$ for the physical unit step, require on those edges
+\begin{equation}\label{eq:offer}
+ H_j\ge H_i+Y(d_e),\qquad
+ H_j=H_i+Y(d_e)\ \Longrightarrow\ L_j\le L_i+X(d_e).
+\end{equation}
+The \emph{double} version also requires such choices with $-X$,
+using the \emph{same} $I,H$, but possibly different incidences and
+secondary labels. The offer is total if $I$ is all rows. To test these
+conditions enumerate the subsets, choices of edges and exact primary
+ties. Strict integer differences require a gap of at least one.
+All remaining tests are integer difference constraints, decidable by
+the cycle test in \Lem{lem:frontlabels}.
+
+At the zero vertex require a phase $f$ with the whole sector contained
+in $\PP_{c_f}^{\,*}$. For a nonzero polygon vertex apply the following
+rules, in both orders of the incident edges.
+\begin{enumerate}
+\item For the ray $T$ choose the simple or double mode. Simple is
+allowed only when $m=0$ and the endpoint points strictly away from
+zero, i.e.\ $a_+>0$ at the upper or $a_-<0$ at the lower end.
+Double is allowed when $m>0$, or at $m=0$ if a stopped pair gives a
+strict gap $\lambda_+<a_+$ or $a_-<\lambda_-$, respectively.
+Do the same for $T'$.
+\item Require one phase $f$ and one nonzero integral direction
+$u\in\PP_{c_f}$ in the sector. Require $Y(u)>0$ for a simple test at
+$T$, and $X(u)>0$ for a simple test at $T'$.
+\item For this same phase there must be no reverse offer for $(X,Y)$
+in the chosen mode at $T$, and none for $(Y,X)$ in the chosen mode at
+$T'$. This excludes even partial offers.
+\end{enumerate}
+At a nonzero segment endpoint require one phase and an integral polar vector $u$
+with $Y(u)>0$. Exclude simple offers separately for $(X,Y)$ and
+$(-X,Y)$. These are two prohibitions, with no requirement that the
+offending primary labels agree. All direction requirements are finite
+rational cone tests by \Lem{lem:frontlabels}. In particular a finite
+list of generating rays for the front cones suffices to test polarity,
+using generators of both signs for a line.
+
+To summarize the order of choices, test all required edge frames of a
+candidate. A stopped pair can be chosen afresh at each use in a
+zero-cost test. At a nonzero vertex a \emph{single} phase and polar
+direction must serve the two sides. Within a double offer the two signs
+must share $I,H$. At a segment endpoint either simple offer on its
+own defeats that choice of phase. Accept the candidate if all its
+edge and vertex tests pass. The decision returns true if the point
+test or at least one polygon or segment passes.

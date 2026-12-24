@@ -1,0 +1,3 @@
+'AuditEncoding.every_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditEncoding.every_request' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditEncoding.every_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]

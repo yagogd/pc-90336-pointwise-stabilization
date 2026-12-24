@@ -1,0 +1,107 @@
+\section{Lean 4 formalization}\label{sec:formal}
+
+\subsection{Independent statement and executable functions}
+
+The file \lean{Arena/Questions.lean} imports the Mathlib theory of
+partial recursive codes. It contains its own definitions of the input,
+initial heights, parallel update, counts and three questions. In
+particular its period dimensions are the actual positive integers
+and its matrix is a list of columns, indexed first by the horizontal
+coordinate. Missing entries default to zero and extra entries outside
+the rectangle are ignored. Using exact rectangles avoids this padding
+convention. The source list has elements of type
+$\bigl(\Z\times\Z\bigr)\times\N$. Congruence is used only when reading
+the background.
+
+The internal rectangular representation stores $p-1,q-1$ so all
+codes give positive dimensions. The stable decoder reduces heights
+modulo four. Its use on the stable input of \Thm{thm:A} is justified
+by a proved equality. For \Thm{thm:B} the raw decoder reads arbitrary
+natural heights and the verified periodic reduction comes first.
+\lean{Arena/PaperInput.lean} proves the conversion identities and
+coverage. The separate basis interface checks agreement and coverage
+before using a rectangular presentation.
+
+Within the namespace \lean{Arena.Questions} the actual functions
+are \lean{decideLevine}, \lean{decidePC} and \lean{decideSite}. The
+first returns true for an explosive table. The second returns true
+for finite counts. The third returns true for \emph{infinite} counts
+at a given site. Its definition can ignore the supplied site by
+propagation. Their correctness is proved on the parallel recurrence
+of the question file. In particular for the second function the
+affirmative answer has both formulations
+\[
+       \exists B\ \forall t\quad c_t(0)\le B,\qquad
+       \exists B\ \forall x,t\quad c_t(x)\le B .
+\]
+The two occurrences of $B$ need not denote the same witness.
+
+Three further functions in that namespace use the same input conventions.
+For a stable table \lean{criticalMass} returns the value of
+\Thm{thm:C}. The theorem \lean{criticalMass_least} states minimality
+directly in terms of the public recurrence.
+The function \lean{decideWork} returns true for finite total work in
+\Cor{cor:work}. Its theorem gives the word and common-time formulations,
+including the initial stability condition in the latter.
+The function \lean{decideRobust} returns true on stable tables
+satisfying \Cor{cor:robust}. Its theorem covers arbitrary lists as well
+as arbitrary masses at zero.
+
+The implementation has proved early exits, including stability after
+the deposits, an active all-three background and a verified trial
+patch. A preliminary screen for explosiveness can be inconclusive,
+in which case the complete finite test is used. At fixed pins the
+program enumerates codes for the clipped positive witnesses and the
+disjoint union of the two kinds of negative certificates. Its polygon
+verifier is proved equal to the mathematical Boolean test. A proof
+that a successful code exists permits least-number search in Lean.
+Proofs of primitive recursiveness or computability apply to these
+same functions. In addition, the machine theorems use Mathlib's
+\lean{Nat.Partrec.Code.evaln}. For each of these six functions there is one code, before
+quantification over encoded inputs, and for each input some finite
+evaluation bound giving the encoded result.
+See \cite{Lean,Mathlib,Carneiro} for the underlying systems and
+computability framework.
+
+\subsection{Scope of formal checking}
+
+The companion distribution pins Lean~4.37.0 and Mathlib at commit
+\href{https://github.com/leanprover-community/mathlib4/commit/b19a33db3379b26e9dd8e640ee93c4f0548fca0a}{\lean{b19a33db3379}}.
+It includes the complete first-party sources and manifest, a check of
+the source inventory, example and interface tests, an axiom audit,
+module replay and a correspondence index. The checked import closure
+has 555 project modules, including two with no declarations of their
+own. The declaration audit inspected 13\,260 project constants,
+including 10\,750 theorems as classified by Lean. These figures
+include generated declarations. They are measures of the development,
+not counts of distinct mathematical results.
+
+The audit rejects new project axioms and checks that dependencies
+reported by \lean{collectAxioms} are confined to propositional
+extensionality, classical choice and quotient soundness
+(\lean{propext}, \lean{Classical.choice}, \lean{Quot.sound}).
+The distribution's checker replays individual modules against their
+imports. A second run replays the aggregate module and its imports
+from an empty environment. Both use the same Lean kernel and
+its replay policy, which excludes
+unsafe and partial implementation declarations. The logs identify
+28 such generated project declarations. They are not additional
+proof axioms. The verification concerns the mathematical definitions
+and terms accepted by Lean. It does not certify the native compiler,
+hardware, library delivery infrastructure, or the absence of bugs
+in the checker itself. The accompanying instructions distinguish
+executable smoke tests from theorem proofs of specific outputs.
+The development can be checked without running an exhaustive decision
+search on the nontrivial examples.
+
+The paper presents conventional mathematical arguments. It sometimes
+uses an equivalent construction, especially compactness for face
+descent and graph reachability for fixed strips. Both accounts
+eliminate integer quantifiers. The implementation uses products of
+moduli and enumerates possible slacks at boundaries, in place of
+the least common multiples and extremal bounds in
+\Sect{sec:computation}. The formal theorem statements and
+principal intermediate results are indexed in
+Appendix~\ref{sec:correspondence}. Checking them does not by itself
+validate every choice of exposition, an interpretation of a source
+question or any priority claim.

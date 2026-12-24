@@ -1,0 +1,185 @@
+\clearpage
+\section{Correspondence with Lean}\label{sec:correspondence}
+
+The tables give entry points. Prefix each module with
+\lean{Arena.} and likewise each declaration in the right column.
+For example \lean{Answers} is the file \lean{Arena/Answers.lean} and
+\lean{Questions.levine} denotes \lean{Arena.Questions.levine}.
+The supplementary \lean{CORRESPONDENCE.md} lists intermediate
+declarations, their precise locations and the distinctions between
+the proofs. Module names describe the formal decomposition and do
+not impose extra hypotheses on the main theorems.
+
+\subsection*{Statements, dynamics and geometric tests}
+\begingroup
+\setlength{\tabcolsep}{3.4pt}
+\renewcommand{\arraystretch}{1.065}
+\small
+\par\smallskip\noindent\begin{tabular}{@{}p{23mm}p{46mm}p{\dimexpr\linewidth-69mm-4\tabcolsep\relax}@{}}
+\hline
+\textbf{Paper}&\textbf{Module}&\textbf{Declaration after \lean{Arena.}}\\
+\hline
+
+Thm.~\ref{thm:A} & \lean{Answers} & \lean{Questions.levine}\\
+ & \lean{Answers} & \lean{Questions.decideLevine_pr}\\
+ & \lean{Answers} & \lean{Questions.levine_correct}\\
+Thm.~\ref{thm:B} & \lean{Answers} & \lean{Questions.pc90336}\\
+ & \lean{Answers} & \lean{Questions.decidePC_comp}\\
+ & \lean{Answers} & \lean{Questions.pc_correct}\\
+Thm.~\ref{thm:B} & \lean{Answers} & \lean{Questions.lupercio}\\
+ & \lean{Answers} & \lean{Questions.site_correct}\\
+ & \lean{Answers} & \lean{Questions.machines}\\
+Thm.~\ref{thm:C} & \lean{Consequences} & \lean{Questions.criticalMass_comp}\\
+ & \lean{Consequences} & \lean{Questions.criticalMass_correct}\\
+ & \lean{Consequences} & \lean{Questions.criticalMass_least}\\
+\S\ref{sec:clock} & \lean{PaperInput} & \lean{Questions.start_eq}\\
+ & \lean{PaperInput} & \lean{Questions.covers}\\
+ & \lean{Runtime} & \lean{Runtime.pcBasis_correct}\\
+Lem.~\ref{lem:clocks} & \lean{Rounds} & \lean{Questions.rounds_eq}\\
+ & \lean{Words} & \lean{words_iff_count}\\
+ & \lean{WordsFair} & \lean{History.fair_iff_cofinal}\\
+Lem.~\ref{lem:least} & \lean{Dynamics} & \lean{least_action}\\
+ & \lean{Dynamics} & \lean{levine_dichotomy}\\
+Prop.~\ref{prop:clock} & \lean{Torus} & \lean{Torus.pc_reduction}\\
+ & \lean{Torus} & \lean{Torus.pc_uniform}\\
+\S\ref{sec:fields} & \lean{Capacity} & \lean{explosive_iff_drop}\\
+Lem.~\ref{lem:local} & \lean{TiltMax} & \lean{Slope.Local.modify}\\
+Lem.~\ref{lem:reg} & \lean{Regularization} & \lean{regular_to_drop}\\
+\S\ref{sec:templates} & \lean{TiltOrbit} & \lean{Slope.tangent_or_integral}\\
+Thm.~\ref{thm:integral} & \lean{TiltIntegral} & \lean{Slope.Member.integer_ge}\\
+\S\ref{sec:link} & \lean{TiltSurround} & \lean{Slope.Linked.normal_exists}\\
+\S\ref{sec:radius} & \lean{TiltRay} & \lean{Slope.double_plane_iff}\\
+Thm.~\ref{thm:radius} & \lean{TiltRadius} & \lean{Slope.Linked.radius_bound}\\
+\S\ref{sec:cylinders} & \lean{TiltTop} & \lean{Slope.Frame.sharp}\\
+\S\ref{sec:games} & \lean{AltPartition} & \lean{Alt.Game.common_region}\\
+ & \lean{AltConfined} & \lean{Alt.Game.confined}\\
+\S\ref{sec:forts} & \lean{PointFront} & \lean{Point.front_alternative}\\
+Thm.~\ref{thm:point} & \lean{Point} & \lean{Point.pointTest_explicit}\\
+\S\ref{sec:test} & \lean{AltCheck} & \lean{Alt.Face.faceTest_sound}\\
+ & \lean{AltBandSearch} & \lean{Alt.Face.testBand_sound}\\
+\S\ref{sec:selection} & \lean{TiltSimple} & \lean{Slope.face_complete}\\
+\hline\end{tabular}\par\medskip
+\endgroup
+
+For the game on the period cell, the confined-motion theorem states
+what is needed for sets satisfying the local quotas. Its proof
+constructs the finite path segments, with bounds, used to explain
+the strategy in \Sect{sec:games}.
+\clearpage
+\subsection*{Completeness, descent and negative certificates}
+
+In \Sect{sec:direction} the formal proof splits redirection into
+the versions needed for simultaneous offers and for a fixed simple
+test. In \Cor{cor:sharp} the equality of convex bodies via support
+functions is an interpretation in the paper. Lean proves the
+directional bounds. In particular \lean{Pinned.hull} concerns the
+genuine capped envelope in the two-dimensional case.
+\begingroup
+\setlength{\tabcolsep}{3.4pt}
+\renewcommand{\arraystretch}{1.065}
+\small
+\par\smallskip\noindent\begin{tabular}{@{}p{23mm}p{46mm}p{\dimexpr\linewidth-69mm-4\tabcolsep\relax}@{}}
+\hline
+\textbf{Paper}&\textbf{Module}&\textbf{Declaration after \lean{Arena.}}\\
+\hline
+
+\S\ref{sec:last} & \lean{PointHistory} & \lean{Point.History.total}\\
+\S\ref{sec:direction} & \lean{PointRedirect} & \lean{Point.redirect}\\
+ & \lean{PointCommon} & \lean{Point.Pool.both}\\
+\S\ref{sec:sectors} & \lean{PointSector} & \lean{Point.CornerPremise.decline}\\
+Thm.~\ref{thm:fall} & \lean{AltResult} & \lean{Alt.Face.violationD_of_falls}\\
+\S\ref{sec:decision} & \lean{TiltComplete} & \lean{Alt.solve_iff}\\
+ & \lean{Levine} & \lean{levine_primrec}\\
+Cor.~\ref{cor:sharp} & \lean{PointSharp} & \lean{Point.Covers.wings}\\
+ & \lean{PointSharp} & \lean{Point.SegmentTests.sharp}\\
+ & \lean{PinRoof} & \lean{Pinned.hull}\\
+\S\ref{sec:pins} & \lean{FinitePinsOracle} & \lean{Finite.PinnedEnvelope.possible_iff}\\
+Thm.~\ref{thm:atlas} & \lean{AltAtlasResult} & \lean{Alt.repair_all}\\
+ & \lean{FiniteAtlasDecision} & \lean{Finite.atlasYes_iff}\\
+\S\ref{sec:cuts} & \lean{FiniteShapeClosure} & \lean{Finite.PinnedEnvelope.shape}\\
+ & \lean{FiniteMaskTest} & \lean{Finite.maskRequestTest_iff}\\
+Lem.~\ref{lem:pump} & \lean{PointTubeEscape} & \lean{Point.shoots_of_reach}\\
+ & \lean{PointConeDone} & \lean{Point.coneShot_either}\\
+Thm.~\ref{thm:changes} & \lean{FiniteMaskNo} & \lean{Finite.noChangeTest_sound}\\
+ & \lean{FiniteMaskNo} & \lean{Finite.noChangeTest_complete}\\
+\S\ref{sec:strip} & \lean{PointPlateau} & \lean{Point.SideInfo.plateau}\\
+ & \lean{PointStripTrim} & \lean{Point.no_simple_fort}\\
+Prop.~\ref{prop:segno} & \lean{PointStripDone} & \lean{Point.strip_iff}\\
+\S\ref{sec:shape} & \lean{PinRigid} & \lean{Pinned.rigid}\\
+ & \lean{PinFan} & \lean{Pinned.plane_shape}\\
+Lem.~\ref{lem:cyltest} & \lean{PinWindow} & \lean{Alt.Face.pairLimit_sound}\\
+ & \lean{PinCylTest} & \lean{Alt.Face.cylTest_iff}\\
+\S\ref{sec:jump} & \lean{PinJumpProof} & \lean{Pinned.JumpProof.sound}\\
+Prop.~\ref{prop:trace} & \lean{AltTracePrimitive} & \lean{Alt.Trace.primitive}\\
+ & \lean{AltTraceCounter} & \lean{Alt.Trace.capped_counterexample}\\
+\S\ref{sec:walls} & \lean{PointWallEntry} & \lean{Pinned.WallData.raised}\\
+Prop.~\ref{prop:wall} & \lean{PointWallConsistent} & \lean{Pinned.WallData.consistent}\\
+\S\ref{sec:tail} & \lean{PinTail} & \lean{Pinned.TailLocal.recover}\\
+ & \lean{PointCatalog} & \lean{Pinned.totalBits_local}\\
+\S\ref{sec:traces} & \lean{AltTraceComplete} & \lean{Alt.Trace.Coded.glue}\\
+\hline\end{tabular}\par\medskip
+\endgroup
+
+The cylinder comparison at a trial gradient and exactness of a
+certified gradient are separate implications. In \Thm{thm:changes}
+completeness uses valid data at infinity. Its application to the
+specific clipping of a proposed envelope is in \lean{FiniteFinal}.
+\clearpage
+\subsection*{Assembly, further decisions and examples}
+
+The polygon theorem is applied under the residual hypotheses, after
+the preliminary reductions in \Sect{sec:computation}. The two later
+decision functions have their own statements and proofs in
+\lean{WorkDecision} and \lean{WorkRobustDecision}. The first concerns
+a specified request, the second quantifies over all finite additions.
+\begingroup
+\setlength{\tabcolsep}{3.4pt}
+\renewcommand{\arraystretch}{1.065}
+\small
+\par\smallskip\noindent\begin{tabular}{@{}p{23mm}p{46mm}p{\dimexpr\linewidth-69mm-4\tabcolsep\relax}@{}}
+\hline
+\textbf{Paper}&\textbf{Module}&\textbf{Declaration after \lean{Arena.}}\\
+\hline
+
+Thm.~\ref{thm:polygon} & \lean{PinSound} & \lean{Finite.PolygonNo.sound}\\
+ & \lean{PinComplete} & \lean{Finite.PolygonNo.complete}\\
+\S\ref{sec:computation} & \lean{RunPins} & \lean{Runtime.Verifier.pinned_iff}\\
+ & \lean{RunPins} & \lean{Runtime.Verifier.residual_iff}\\
+ & \lean{RunDecision} & \lean{Runtime.Verifier.effective}\\
+\S\ref{sec:work} & \lean{WorkWords} & \lean{Work.finite_iff_certificate}\\
+ & \lean{WorkWords} & \lean{Work.finite_iff_word}\\
+ & \lean{WorkGround} & \lean{Work.finite_iff_time}\\
+Lem.~\ref{lem:workpump} & \lean{WorkEscape} & \lean{Work.escape}\\
+Cor.~\ref{cor:work} & \lean{WorkLevels} & \lean{Work.infinite_iff_pump}\\
+ & \lean{WorkTests} & \lean{Work.success_iff}\\
+ & \lean{WorkTests} & \lean{Work.endless_iff}\\
+Cor.~\ref{cor:work} & \lean{WorkDecision} & \lean{Questions.decideWork_comp}\\
+ & \lean{WorkDecision} & \lean{Questions.work_correct}\\
+ & \lean{WorkDecision} & \lean{Questions.work_machine}\\
+Cor.~\ref{cor:robust} & \lean{WorkRobust} & \lean{Work.direction_iff}\\
+ & \lean{WorkRobust} & \lean{Work.robust_iff}\\
+Cor.~\ref{cor:robust} & \lean{WorkRobustDecision} & \lean{Questions.decideRobust_pr}\\
+ & \lean{WorkRobustDecision} & \lean{Questions.robust_correct}\\
+\S\ref{sec:examples} & \lean{Contrasts} & \lean{Contrasts.separate}\\
+ & \lean{Contrasts} & \lean{Contrasts.together}\\
+ & \lean{Contrasts} & \lean{Contrasts.board_threshold}\\
+ & \lean{Contrasts} & \lean{Contrasts.reversed_threshold}\\
+ & \lean{Contrasts} & \lean{Contrasts.first_round}\\
+ & \lean{Contrasts} & \lean{Contrasts.alternating_criterion}\\
+\S\ref{sec:examples} & \lean{SixOne} & \lean{Six.exact_one}\\
+ & \lean{SixResult} & \lean{Six.first_mass}\\
+ & \lean{PaperExamples} & \lean{Six.original_answers}\\
+ & \lean{FigureCheck} & \lean{LowerCertificate.Figure.segment}\\
+ & \lean{PaperExamples} & \lean{LevineFigure.figure_threshold}\\
+\hline\end{tabular}\par\medskip
+\endgroup
+
+\subsection*{Reading the outputs}
+
+The names \lean{Questions.pc90336} and \lean{Questions.lupercio} use
+opposite output conventions. The latter is the site question in
+\cite[\S9]{Lupercio}. The public function \lean{Questions.criticalMass} converts the
+periods as explained in \Sect{sec:formal}. In the
+six-site example the critical mass is taken after centring the
+table at the source. In the sublattice example only an upper bound
+on the critical mass is asserted.

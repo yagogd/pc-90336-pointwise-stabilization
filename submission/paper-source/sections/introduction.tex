@@ -1,0 +1,212 @@
+\section{Two decision problems}\label{sec:intro}
+
+A grain added to a periodic sandpile can start an avalanche which never
+ends and yet topples no site twice. For example, put three grains on the
+even horizontal rows of the square lattice and none on the odd rows.
+Add one grain at the origin. Successive topplings run in both directions
+along its row. Exactly that row topples, once per site. Indeed, the indicator
+of the row bounds the toppling counts by least action. If instead all
+heights are three, the same addition forces every site to topple, and
+then every site topples infinitely often. The distinction between these
+two forms of unbounded activity is central to the questions considered
+here. The first example is a period-two variation on the active
+row in \cite[p.~2]{Lupercio} and \cite{PC}.
+
+Write $\N=\{0,1,\ldots\}$. A configuration $\eta\colon\lat\to\N$ evolves by
+sending one grain from a site of height at least four to each of its four
+axial neighbours. In parallel time each enabled site does this once per
+round, according to its height at the start of the round. Write
+$u_\eta(x)\in\N\cup\{\infty\}$ for the limiting number of topplings at $x$.
+This agrees with the supremum over finite legal histories and with the
+counts in any fair execution (\Sect{sec:clock}). We say that $\eta$
+\emph{explodes} if $u_\eta(x)=\infty$ at every site and that it
+\emph{stabilizes pointwise} if all these counts are finite.
+
+A background is periodic under a full-rank sublattice. An input table gives
+positive periods $p,q$ and values on $[0,p)\times[0,q)$ at integral sites.
+Periods need not be minimal. We also allow a basis of a full-rank
+sublattice with a table of representatives. A finite list
+$A=((s_j,n_j))_{j=1}^k$ denotes the addition
+$\sigma_A=\sum_j n_j\delta_{s_j}$, where $s_j\in\lat$ and $n_j\in\N$.
+The list may be empty and may repeat sites. The table repeats across the
+plane. Each entry of the list is applied only at its specified site.
+
+\begin{mainthm}[Levine's problem]\label{thm:A}
+There is a primitive recursive Boolean function of a stable periodic
+table $b\colon\lat\to\{0,1,2,3\}$ which decides
+\begin{equation}\label{eq:E}
+  \lev(b)\quad\Longleftrightarrow\quad
+  \exists m\in\N_{>0}\ \forall x\in\lat\quad u_{b+m\delta_0}(x)=\infty .
+\end{equation}
+We call a background satisfying \eqref{eq:E} \emph{explosive}.
+If the answer is negative, for each $m>0$ the odometer is finite
+everywhere and vanishes at some site.
+\end{mainthm}
+
+\begin{mainthm}[Pointwise stabilization]\label{thm:B}
+There is a total computable Boolean function of a nonnegative periodic
+table $a$ and a finite list $A$ which decides
+\begin{equation}\label{eq:S}
+    \sett(a,A)\quad\Longleftrightarrow\quad u_{a+\sigma_A}(0)<\infty .
+\end{equation}
+In the affirmative case a single finite bound holds for all sites and
+all times of this instance. In the negative case every site topples
+infinitely often. In particular, infinite activity at a supplied site
+is decidable. The table $a$ may itself have unstable sites.
+\end{mainthm}
+
+\begin{mainthm}[Critical mass]\label{thm:C}
+There is a total computable function $\theta$ of a stable periodic table.
+It returns zero if \eqref{eq:E} fails. Otherwise it returns the least
+positive mass causing explosion at the origin. For every $m>0$,
+\[
+ b+m\delta_0\text{ explodes}\quad\Longleftrightarrow\quad
+                    0<\theta(b)\le m .
+\]
+\end{mainthm}
+
+The two input quantifiers serve different purposes. An algorithm for a
+specified addition would allow a search for a positive answer to
+\eqref{eq:E}. It would give no stopping rule for a negative answer.
+Conversely an explosive background can admit many stabilizing additions.
+\Thm{thm:C} follows by first applying \Thm{thm:A}, then searching in
+increasing order using \Thm{thm:B} and using monotonicity. The primitive
+recursive assertion concerns the Boolean function in \Thm{thm:A}. We make
+no comparable complexity assertion for the other two functions.
+
+Two further consequences concern total activity. For the input
+of \Thm{thm:B}, it is decidable whether only finitely many topplings
+occur in the entire plane (\Cor{cor:work}). For the stable tables of
+\Thm{thm:A}, whether this holds for every finite addition is itself
+primitive recursively decidable (\Cor{cor:robust}).
+
+\subsection{Context and scope}\label{sec:context}
+
+Levine's problem note \cite{LevineProblem} asks for \eqref{eq:E}. It
+records, among other criteria, that a background of heights two and three
+is explosive if every row and column contains a three. The growth
+arguments of Fey, Levine and Peres \cite{FLP}, in particular their
+Theorem~4.1, give important sufficient conditions. Their term
+\emph{robust} requires finite support of the odometer after every finite
+addition at the origin. The first example above fails robustness although
+no mass causes explosion, as we show in
+\Sect{sec:clock}. Compare the line criterion in \cite[\S10]{ZCPins}. We use the
+least-action principle, the existence of an untoppled site in the
+stabilizing case and the abelian property in their usual forms
+\cite{FMR,FLP,Cairns}. We include the arguments needed on the infinite
+lattice.
+
+Cairns \cite{Cairns} proved undecidability results for periodic
+sandpiles with finite modifications in dimension three, including local
+halting. The planar periodic problem is also discussed in
+\cite[\S1.5]{HJL}. The variant allowing removals in Cairns's
+\S2.5 (arXiv version) is broader than \eqref{eq:S}. In two dimensions the nearest-neighbour geometry places a strong
+constraint on signal propagation. We use planarity twice in different
+ways. It forces certain periodic edge constraints to have integral
+extreme slopes, and it makes the set of states from which a path can be
+forced independent of a transverse tilt. Integer-valued superharmonic
+functions and cylindrical geometry have also appeared in the study of
+sandpile solitons \cite{KS}. Prescribed source counts occur, for example,
+in the waves of Bou-Rabee \cite[\S3.1]{BouRabee}, for which we
+also refer to the author's corrected manuscript \cite{BouRabeeCorrected}.
+The terminology there is different. In \cite{BouRabee} failure of
+robustness already qualifies as explosive. We reserve this term for
+\eqref{eq:E}.
+Almost-sure finiteness for random recurrent configurations, as in
+\cite{BouRabeeStationary,Pei}, concerns a different quantifier. In
+particular, a periodic graph need not carry periodic sample heights.
+The halting criterion for finite abelian networks \cite{BL} cannot be
+applied simply by folding our input onto the period cell, as that
+would repeat each addition.
+
+Lupercio \cite{Lupercio} proves, for the nonnegative setting of his
+Theorem~1.1, the bounded-or-infinite dichotomy together with Presburger
+definability of the bounded odometer. His Corollary~1.2 decides whether a
+specified site topples at least a supplied number of times. Together
+with the zero criterion of his Proposition~2.3, this gives a search
+that stops on every pointwise stabilizing input. The first
+question of his \S9 asks for the answer at \emph{all} positive thresholds
+simultaneously. Zhang and Cui formulated the finiteness version as
+Physics Commons problem PC-90336 \cite{PC}. \Thm{thm:B} answers precisely
+the Physics Commons question. The answer to the first question
+of \S9 at any specified site is the negation of \eqref{eq:S}.
+Our contribution here is the uniform decision. The bound in the
+affirmative case is part of the earlier dichotomy. We do not allow grain removals or signed initial
+heights. Signed auxiliary functions will be indispensable.
+
+Several related restricted decisions are available. Zhang and
+Cui \cite{ZCPins} give, using results of \cite{Lupercio}, an effective
+description of the least stabilizing function subject to given lower
+bounds on the toppling counts. They also give a decision for additions
+on backgrounds of twos and threes, and show that an imposed count cannot
+in general be left as a variable in a single Presburger description.
+For stable periodic tables they decide finiteness of total work
+when some finite seed has infinite binary closure, and pointwise
+stabilization when some finite seed fills the entire plane
+\cite[\S\S12--13]{ZCPins}. Their further work \cite{ZCFront} treats
+arbitrary additions on a six-site moving front and on the family
+obtained by independent switches of its three-row bands. It also
+decides the existence of an upper solution invariant under a specified
+nonzero period vector. Kim \cite{Kim} gives a Lean formalization of a
+bounded-distance decision at a supplied stage of the wave induction
+under its geometric hypotheses. In these comparisons we distinguish
+specified counts from physical grains, an assertion about a cylinder
+from one about the whole plane, and a valid intermediate stage from the
+original input. The six-site example of \cite{Lupercio} and the lattice
+in Levine's figure are used here as formal checks of known outcomes.
+
+More specifically, the pin in \cite[Theorem~1.3]{Lupercio} and
+\cite[Result~A]{ZCPins} imposes a lower bound on firing counts.
+The true values at the sources would allow reconstruction of the
+odometer \cite[Proposition~2.2]{Lupercio}. For a physical addition those values are unknown, and a
+search over increasing counts need not stop on an exploding input.
+Similarly the fixed-period test of \cite[Theorem~B]{ZCFront} concerns
+a barrier invariant under a supplied translation. Failure on one
+cylinder does not rule out a planar barrier. Our uses of periodic
+strips, binary growth and bounded windows build on this body of
+ideas. The contributions claimed here are the uniform decisions,
+the bounds and complete certificate arguments that make them possible,
+and the formal development accompanying them. We found no proof of
+either decision in full generality in the sources reviewed through
+21 December 2026. This is a bounded literature comparison.
+
+\subsection{How the two quantifiers are removed}\label{sec:plan}
+
+It is useful to reverse the sign of a stabilizing function. This gives
+integer functions $h$ satisfying $\Delta h\ge b-3$, closed under maxima.
+Existence of an explosive mass is equivalent to a common bound on
+the gradients of all such functions bounded above. That bound, if it
+exists, is initially unknown.
+
+For the first decision, study affine functions with a periodic correction
+which can be reproduced on every finite disk. Their increments over the
+periods are the coordinates in a second plane. Starting at zero, link
+increments through systems of edge inequalities. Under \eqref{eq:E}, the
+linked integral increments lie in an explicit box depending only on the
+periods. Their hull may be a point, a segment or a polygon. We can
+therefore try every candidate without having to recognize which
+increments are linked. The essential converse is that a candidate
+passing finite tests forces a common gradient bound. The tests examine
+how a function can touch an affine comparison at a vertex and what can
+happen along an edge where two slopes tie. Regularization allows the
+tests to use a known gradient constant.
+
+The second decision uses the first. On a nonexplosive stable background
+every finite addition stabilizes. In the remaining case we prescribe
+\emph{relative} values on the sources. The positive certificate is a
+function given by finitely many residues and truncated projections.
+A negative certificate supplies an upper bound for all physical
+competitors respecting the caps. For completeness take the largest
+locally realizable function under these caps. A violation of the
+proposed bound yields a gain of one unit on a set of sites satisfying
+local neighbour requirements. Such a set may extend to infinity.
+If any competitor violates the bound in the polygon case, one can
+select a competitor whose contact set admits an enlargement of one
+of finitely many forms outside a finite set. We certify the
+impossibility of each form. The search never has to decide whether
+the proposed hull or proposed maximal function is the true one.
+
+The proofs below derive these criteria without using a sandpile
+classification theorem as an oracle. \Sect{sec:computation} summarizes
+the algorithms and their dependencies. The correspondence with the
+formalization is in Appendix~\ref{sec:correspondence}.

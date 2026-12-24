@@ -1,0 +1,128 @@
+{
+  "01-git": {
+    "command": "git --version",
+    "start_UTC": "2026-12-21T20:11:29+00:00",
+    "end_UTC": "2026-12-21T20:11:29+00:00",
+    "wall_seconds": 0.027,
+    "exit": 0,
+    "sampled_cpu_seconds_lower_bound": 0.031,
+    "largest_sampled_sum_working_sets_bytes": 6668288
+  },
+  "02-python": {
+    "command": "python --version",
+    "start_UTC": "2026-12-21T20:11:29+00:00",
+    "end_UTC": "2026-12-21T20:11:29+00:00",
+    "wall_seconds": 0.049,
+    "exit": 0,
+    "sampled_cpu_seconds_lower_bound": 0.016,
+    "largest_sampled_sum_working_sets_bytes": 5120000
+  },
+  "03-lean": {
+    "command": "lean --version",
+    "start_UTC": "2026-12-21T20:11:29+00:00",
+    "end_UTC": "2026-12-21T20:11:29+00:00",
+    "wall_seconds": 0.052,
+    "exit": 0,
+    "sampled_cpu_seconds_lower_bound": 0.0,
+    "largest_sampled_sum_working_sets_bytes": 15011840
+  },
+  "04-lake": {
+    "command": "lake --version",
+    "start_UTC": "2026-12-21T20:11:29+00:00",
+    "end_UTC": "2026-12-21T20:11:29+00:00",
+    "wall_seconds": 0.07,
+    "exit": 0,
+    "sampled_cpu_seconds_lower_bound": 0.016,
+    "largest_sampled_sum_working_sets_bytes": 4001792
+  },
+  "05-inventory": {
+    "command": "python -B verify.py --integrity-only",
+    "start_UTC": "2026-12-21T20:11:29+00:00",
+    "end_UTC": "2026-12-21T20:11:29+00:00",
+    "wall_seconds": 0.121,
+    "exit": 0,
+    "sampled_cpu_seconds_lower_bound": 0.016,
+    "largest_sampled_sum_working_sets_bytes": 7782400
+  },
+  "06-download": {
+    "command": "python -B fetch.py",
+    "start_UTC": "2026-12-21T20:11:30+00:00",
+    "end_UTC": "2026-12-21T20:11:51+00:00",
+    "wall_seconds": 21.646,
+    "exit": 0,
+    "sampled_cpu_seconds_lower_bound": 7.219,
+    "largest_sampled_sum_working_sets_bytes": 71872512
+  },
+  "07-dependencies": {
+    "command": "lake exe cache get Mathlib.Computability.PartrecCode",
+    "start_UTC": "2026-12-21T20:11:51+00:00",
+    "end_UTC": "2026-12-21T20:14:06+00:00",
+    "wall_seconds": 134.602,
+    "exit": 0,
+    "sampled_cpu_seconds_lower_bound": 53.938,
+    "largest_sampled_sum_working_sets_bytes": 587591680
+  },
+  "08-lock": {
+    "command": "python -B fetch.py --check",
+    "start_UTC": "2026-12-21T20:14:06+00:00",
+    "end_UTC": "2026-12-21T20:14:07+00:00",
+    "wall_seconds": 0.753,
+    "exit": 0,
+    "sampled_cpu_seconds_lower_bound": 0.109,
+    "largest_sampled_sum_working_sets_bytes": 25849856
+  },
+  "09-build": {
+    "command": "lake --wfail --no-cache --fail-fast build Arena",
+    "start_UTC": "2026-12-21T20:50:29+00:00",
+    "end_UTC": "2026-12-21T21:01:27+00:00",
+    "wall_seconds": 657.091,
+    "exit": 0,
+    "sampled_cpu_seconds_lower_bound": 460.172,
+    "largest_sampled_sum_working_sets_bytes": 2022793216
+  },
+  "10-verify": {
+    "command": "lake env python -B verify.py --batch 12",
+    "start_UTC": "2026-12-21T21:01:27+00:00",
+    "end_UTC": "2026-12-21T21:12:01+00:00",
+    "wall_seconds": 634.584,
+    "exit": 0,
+    "sampled_cpu_seconds_lower_bound": 583.969,
+    "largest_sampled_sum_working_sets_bytes": 3297435648
+  },
+  "11-graph": {
+    "command": "lake env lean -j1 Dependencies.lean",
+    "start_UTC": "2026-12-21T21:12:02+00:00",
+    "end_UTC": "2026-12-21T21:12:18+00:00",
+    "wall_seconds": 16.663,
+    "exit": 0,
+    "sampled_cpu_seconds_lower_bound": 8.672,
+    "largest_sampled_sum_working_sets_bytes": 1863700480
+  },
+  "12-recheck": {
+    "command": "python -B fetch.py --check",
+    "start_UTC": "2026-12-21T21:12:19+00:00",
+    "end_UTC": "2026-12-21T21:12:19+00:00",
+    "wall_seconds": 0.472,
+    "exit": 0,
+    "sampled_cpu_seconds_lower_bound": 0.0,
+    "largest_sampled_sum_working_sets_bytes": 1998848
+  },
+  "13-integrity": {
+    "command": "python -B verify.py --integrity-only",
+    "start_UTC": "2026-12-21T21:12:19+00:00",
+    "end_UTC": "2026-12-21T21:12:19+00:00",
+    "wall_seconds": 0.12,
+    "exit": 0,
+    "sampled_cpu_seconds_lower_bound": 0.016,
+    "largest_sampled_sum_working_sets_bytes": 7843840
+  },
+  "14-fresh": {
+    "command": "lake env leanchecker --fresh --verbose Arena",
+    "start_UTC": "2026-12-21T21:12:19+00:00",
+    "end_UTC": "2026-12-21T21:15:15+00:00",
+    "wall_seconds": 175.187,
+    "exit": 0,
+    "sampled_cpu_seconds_lower_bound": 167.484,
+    "largest_sampled_sum_working_sets_bytes": 3237888000
+  }
+}

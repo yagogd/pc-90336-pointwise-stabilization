@@ -1,0 +1,149 @@
+\partline{I\quad The two reductions}
+\section{Counts, comparison and the periodic clock}\label{sec:clock}
+
+Write $x\sim y$ for adjacency on the square lattice, $e_1,e_2$ for the
+coordinate vectors and $|x|=\rad{x}$ for graph distance to the origin.
+Our Laplacian and the count update are
+\[
+  \Delta f(x)=\sum_{y\sim x}(f(y)-f(x)),\qquad
+  T_\eta f(x)=f(x)+\1_{\{\eta(x)+\Delta f(x)\ge4\}} .
+\]
+For $c_t^\eta=T_\eta^t0$, the height at time $t$ is
+$\eta_t=\eta+\Delta c_t^\eta$. Indeed, each increase of the count
+subtracts four grains at its centre and adds one at each neighbour.
+The heights stay nonnegative. The map $(\eta,f)\mapsto T_\eta f$ is
+order preserving on integer inputs. If the count at the centre has
+increased, it already covers the old possible increment. At equal
+central counts, increasing the neighbouring counts can only help.
+
+\subsection{Which infinite dynamics?}
+
+A word of sites is legal if each site is enabled at its turn. For an
+infinite history we allow successive finite batches of such moves,
+including empty batches. Fairness requires that an enabled site at any
+finite prefix eventually be fired. Prefixes include those inside a
+batch. A site once enabled stays enabled until fired.
+
+\begin{lemma}[Comparison of clocks]\label{lem:clocks}
+The supremum of the counts over finite legal words equals
+$u_\eta=\sup_t c_t^\eta$ site by site. Fair histories exist. A legal
+history is fair exactly when its prefixes eventually dominate the
+count vector of each finite legal word.
+\end{lemma}
+\begin{proof}
+A word of length $n$ has counts at most $c_n^\eta$, by monotonicity of
+$T_\eta$ and induction. For the other direction, fix a finite observation
+set $F$ and $t$. From parallel rounds $j=1,\ldots,t$ retain just the
+firings within distance $t-j$ of $F$. Run the retained events in order
+of round, breaking ties arbitrarily. Each event retains the earlier
+firings at its centre and its neighbours, and gains at most additional
+help from events of its own round. The resulting legal word attains the
+prescribed counts on $F$. This argument allows infinitely many enabled
+sites at time zero.
+
+For a fair history apply induction on a word. Once a prefix dominates
+the counts before its last letter, the count at that letter either
+already suffices or is equal to the old count. In the latter case the
+letter is enabled and fairness supplies the increase. Conversely, append
+an enabled letter to the actual prefix and use domination of that word.
+Scanning increasing squares, firing enabled sites as they are visited,
+gives fairness.
+\end{proof}
+
+The all-three configuration with one extra grain at the origin
+illustrates why fairness matters. Firing $0,e_1,2e_1,\ldots$ is legal and fires each site at
+most once. This history leaves enabled sites unattended.
+
+\begin{definition}
+A \emph{stabilizer} for $\eta$ is a function $w\colon\lat\to\N$ with
+$\eta+\Delta w\le3$. We impose no lower bound on $\eta+\Delta w$.
+\end{definition}
+
+\begin{lemma}[Least action and propagation]\label{lem:least}
+Either all the counts $u_\eta(x)$ are infinite, or they are all finite.
+In the finite case $u_\eta$ is the least stabilizer, has a zero and
+gives final heights between zero and three. The infinite case occurs
+exactly when no stabilizer exists.
+\end{lemma}
+\begin{proof}
+Each stabilizer is a fixed point of $T_\eta$ and bounds all the iterates
+from zero. If a neighbour of $x$ fires infinitely often while $x$ has
+stopped firing, the height at $x$ eventually exceeds three, a
+contradiction. Use connectedness. In the finite case the five counts at
+a given site and its neighbours have all attained their final values
+after some finite time, so that the resulting height is stable. This
+proves least action. If every count were positive, subtracting one
+everywhere would give a smaller stabilizer.
+\end{proof}
+
+In particular the all-three example explodes. Forcing one toppling
+forces one at each neighbour, and so on, contradicting the zero in
+\Lem{lem:least}. In the row example from \Sect{sec:intro}, the
+indicator of the even row through zero is a stabilizer for one grain
+and every point on it must fire. In fact no mass explodes there. For
+each grain choose a distinct positive odd row $j$ and add to the
+stabilizer the function
+\[
+   (x,y)\longmapsto (j-\max(0,y))_+,\qquad t_+=\max(t,0).
+\]
+Its Laplacian is $-1$ on row zero, $+1$ on row $j$ and zero elsewhere.
+Summing gives a stabilizer for the whole mass. Thus even a
+nonexplosive background can admit infinite spatial propagation.
+
+\subsection{Reducing only the periodic part}\label{sec:periodic}
+
+Let $P=\operatorname{diag}(p,q)$, $\Lambda=P\lat$, $N=pq$ and
+$r=p+q$. Write $x=r_i+Pn$ with $r_i$ the representative of residue
+$i=[x]$ in the input rectangle and $n\in\lat$. For a supplied
+independent pair of periods let $d$ be the absolute determinant.
+The adjugate identity gives periods $de_1,de_2$. To fill this square
+from a list of representatives, test each difference for divisibility
+of both Cramer numerators by $d$. Coverage and agreement are finite
+tests. Thus the representation by an arbitrary period basis reduces
+effectively to a rectangular one. Nothing in this reduction changes the
+physical edges or the positions of the sources.
+
+\begin{proposition}[Periodic prefix]\label{prop:clock}
+Run the background $a$ alone until it stops or for $N4^r+1$ rounds.
+If it is still active, $a+\sigma$ explodes for every $\sigma\ge0$.
+If it stops after $T$ rounds with stable table $b$, then
+\[
+              u_{a+\sigma}=c_T^a+u_{b+\sigma}
+\]
+in the extended nonnegative integers. With finite $\supp\sigma$, the
+odometer in the stabilizing case is uniformly bounded in space.
+\end{proposition}
+\begin{proof}
+For the unperturbed periodic evolution, all counts are periodic.
+If $a$ stabilizes, start at a zero of $u_a$. At adjacent sites,
+\[
+                 u_a(y)+1\le4(u_a(x)+1)
+\]
+by the stabilizer inequality and nonnegativity. Each class can be
+reached within $r$ steps, so every final count is less than $4^r$.
+Every active round increases the sum of the $N$ counts by at least
+one. This proves the time bound. A repeated active table likewise
+forces explosion. The four physical incidences must be counted with
+multiplicity on the torus, even when they become loops.
+
+Put $B=c_T^a$. For any $n$,
+\begin{equation}\label{eq:sandwich}
+  c_n^{a+\sigma}\ \le\ B+c_n^{a_T+\sigma}\
+                \le\ c_{T+n}^{a+\sigma}.
+\end{equation}
+Indeed, apply $T_{a+\sigma}^n$ to $0\le B\le c_T^{a+\sigma}$ and use
+$T_{a+\sigma}(B+f)=B+T_{a_T+\sigma}f$. Take suprema.
+Finally, for stable $b$, cap any stabilizer for $b+\sigma$ at a
+constant at least its values on $\supp\sigma$ (zero suffices for
+empty support). Wherever the centre is lowered all neighbours are
+now at most the new central value and there is no addition.
+Elsewhere the change only helps. This gives a bounded stabilizer,
+and $B$ is bounded as well.
+\end{proof}
+
+This reduction uses the comparison with the periodic evolution
+also used in \cite[\S2]{Lupercio} and \cite[\S11]{ZCPins}.
+The added grains in \eqref{eq:sandwich} remain at their original
+positions throughout the reduction. In particular it would be
+incorrect to replace the raw heights by their residues modulo four.
+Henceforth $b$ denotes a stable periodic background.

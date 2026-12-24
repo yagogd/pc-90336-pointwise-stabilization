@@ -1,0 +1,123 @@
+\partline{IV\quad Specified additions and local upper bounds}
+\section{Reducing additions to prescribed relative values}\label{sec:pins}
+
+We now turn to \Thm{thm:B}. By \Prop{prop:clock} we may assume $b$
+stable. If the answer to \Thm{thm:A} is negative, \Lem{lem:transport}
+settles every finite list affirmatively. Suppose henceforth that $b$
+is explosive.
+
+\subsection{The point branch}
+
+If \Thm{thm:point} accepts, run two searches in parallel. Look for an
+origin count exceeding $D_{\rm pt}$ in the dynamics with additions,
+or for a stabilizer equal off a finite patch to a periodic stabilizer
+of $b$ with the given periods. A fixed clock observation needs only
+a finite backward cone. Check the unmodified stabilizer on one common
+period cell with $b$. Check the modified function at the added sites
+and on the patch with its neighbour collar. The two
+answers are incompatible. A stabilizing odometer is a stabilizer
+of $b$ with a zero, hence bounded by $D_{\rm pt}$. If the instance
+explodes the count search succeeds.
+
+Compare the case of a finite seed filling the plane in
+\cite[\S13]{ZCPins}. Here the key property can hold on a
+different periodic representative. For completeness of the patch
+search, use the representative
+$c=b+\Delta v$ from the point test. Stabilization with the same
+addition transfers both ways by the shifts in \Sect{sec:forts}.
+On $c$ the stabilizing odometer $w$ has finite support. To see this,
+its zero set is a fort for $c$. Every period translate of a fixed
+square meets this fort. Each component of its complement has bounded
+diameter, uniformly in the fort. Indeed there are no half-plane forts
+in any direction by \Lem{lem:smallnormal} and translation. By
+\Cor{cor:strip} from every point of the fort there are fort paths
+to arbitrarily large positive and negative second coordinates within
+fixed transverse error. If a complementary path had a sufficiently
+large first-coordinate span, choose a point of the fort near its
+middle abscissa using a translated square. The two paths together
+cross the complementary path, by taking their ends beyond its
+vertical range. Interchange the axes. Finally every component with
+$w>0$ meets a source, by tracing the first toppling of a site back
+through earlier topplings until a source is reached. This proves
+finite support, so $v+w$ is the required patch witness. This
+conclusion about $w$ is on the representative $c$. The patch for $b$
+may have a nonzero periodic part.
+
+\subsection{The fixed-value problem}\label{sec:pin}
+
+In the remaining case the point test fails, so the linked set has a
+nonzero member by \Sect{sec:zero}. In particular $Q$ is a segment
+or a polygon. Write $S_0$ for the set consisting of zero and all sites
+of the list, including any with zero mass. A \emph{pin table} $\mathbf a=(a_s)_{s\in S_0}$ assigns
+a natural number $a_s$ to each $s\in S_0$. Consider
+\begin{equation}\label{eq:pin}
+ \pin(\mathbf a)\quad\Longleftrightarrow\quad
+ \exists h\text{ physical for }b,\quad
+      h|_{S_0}=\mathbf a,\qquad b+\sigma_A-\Delta h\le3 .
+\end{equation}
+Equivalently there is a stabilizer $w$ for $b+\sigma_A$ satisfying
+$w(s)+a_s=C$ on $S_0$ for one constant $C$. Thus the pins prescribe
+relative values. The physical masses still enter through $\sigma_A$.
+
+\begin{lemma}[Removing the pins]\label{lem:remove}
+On the explosive branch outside the point case a uniform decision
+of \eqref{eq:pin}, with no supplied gradient bound, suffices to decide
+\eqref{eq:S}.
+\end{lemma}
+\begin{proof}
+For the addition $m\delta_0$ a single pin of value zero is feasible
+exactly when the mass stabilizes, by normalization. Search for the first
+failure. It exists since $b$ is explosive. By \Prop{prop:cap} we may
+now use the computable gradient bound $D_1=4^r(m+1)-1$. Put
+$L=\sum_j|s_j|$. A stabilizer $w$ for the actual list also stabilizes
+$b$, so $h=w(0)+D_1L-w$ has all its pin values in $[0,2D_1L]$.
+Try all tables in this finite range, using \eqref{eq:pin}. Any success
+gives stabilization. This includes $L=0$ and repeated positions.
+\end{proof}
+
+The proof of termination of the fixed-value decision may use the
+\emph{existence} of a gradient bound. The verifier below never asks
+for its value. This order of dependence is essential.
+
+\subsection{The largest local function under the caps}
+
+Use $H_*$ for the true envelope and $H$ for an arbitrary proposal.
+When working exclusively with the true envelope we will write
+$H=H_*$. Define
+\begin{equation}\label{eq:H}
+ H_*(x)=\max\{h(x):h\text{ physical for } b,\quad
+                         h(s)\le a_s\ (s\in S_0)\}.
+\end{equation}
+Zero is eligible. The gradient bound $D_*$ and the cap at zero make
+the maximum finite and it is attained by integrality. By
+\Lem{lem:local}, $H_*\ge0$ is local. It dominates also every local
+function respecting the caps, by simultaneous realization at the pins
+and one other point. It may be unbounded above.
+For a proposed $H$ the \emph{star test} requires
+\begin{equation}\label{eq:star}
+ H(s)=a_s,\qquad b(s)+\sigma_A(s)-\Delta H(s)\le3
+                                       \quad(s\in S_0).
+\end{equation}
+
+\begin{lemma}[Pin criterion]\label{lem:star}
+For \eqref{eq:H}, feasibility is equivalent to \eqref{eq:star}.
+For any function respecting the caps and dominating every capped
+physical function, failure of \eqref{eq:star} implies infeasibility.
+\end{lemma}
+\begin{proof}
+A feasible witness touches the proposed majorant at each pin.
+Increasing only the neighbours helps the inequality. Conversely, for
+the true $H$, realize it physically at the pins and their neighbours.
+Away from the pins no further inequality is required beyond goodness
+for the background.
+\end{proof}
+
+We will enumerate positive and negative certificates concurrently.
+For a positive answer we need a bounded stabilizer described by finite
+data. For a negative one we guess a function $H$ under the caps which
+fails \eqref{eq:star}, together with a proof that no capped physical
+competitor exceeds it. Soundness does not require the proposal to
+be local. For a segment we will require only a shape bounded below,
+the caps, star failure and the specified end tests. For a polygon we
+also require a nonnegative good shape. In the proof of completeness
+we may choose the true nonnegative good envelope \eqref{eq:H}.

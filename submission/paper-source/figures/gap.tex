@@ -1,0 +1,22 @@
+\begin{tikzpicture}[x=1.13cm,y=1cm,>=Stealth,font=\small]
+\coordinate (o) at (0,0);
+\coordinate (x) at (10.4,2.27);
+\coordinate (v) at (6.4,2.64);
+\coordinate (w) at (5.5,-.88);
+\coordinate (a) at (3,.24);
+\fill[sky] (o)--(v)--(w)--cycle;
+\draw[ink!40] (v)--(o)--(w);
+\draw[->,semithick,ink] (o)--(10.9,.872) node[right] {$u$};
+\draw[sea,very thick] (o)--(x);
+\draw[very thick,ink] (w)--(v);
+\draw[dim,densely dashed] (3.4,2.4)--(2.5,-1.12);
+\draw[dim,->] (3.62,2.05)--node[above,sloped,inner sep=2pt] {$+\,kLu$} (5.97,2.238);
+\fill[ink] (o) circle (1.55pt) node[left] {$0$};
+\fill[ink] (v) circle (1.7pt) node[above] {$v$};
+\fill[ink] (w) circle (1.7pt) node[below] {$w$};
+\fill[sea] (x) circle (1.7pt) node[right] {$x$};
+\fill[white] (a) circle (3.65pt);
+\draw[rust,thick] (a) circle (3pt);
+\draw[rust] (a)++(-.068,-.077)--++(.136,.154) (a)++(-.068,.077)--++(.136,-.154);
+\node[rust,below left=5pt] at (a) {$Lu$};
+\end{tikzpicture}

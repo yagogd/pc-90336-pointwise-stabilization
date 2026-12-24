@@ -1,0 +1,88 @@
+pc90336 : PC90336
+pc_correct : ∀ (z : Request),
+  0 < z.1.1 →
+    0 < z.1.2.1 →
+      (decidePC z = true ↔ finiteAt (initial z) (0, 0)) ∧
+        (decidePC z = true ↔ ∃ B, ∀ (x : Point) (t : ℕ), (rounds (initial z) t).2 x ≤ B) ∧
+          (decidePC z = false ↔ ∀ (x : Point), infiniteAt (initial z) x)
+decidePC_comp : Computable decidePC
+machines : (∃ c,
+    ∀ (a : Rectangle),
+      ∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode a) = some (Encodable.encode (decideLevine a))) ∧
+  (∃ c, ∀ (z : Request), ∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode z) = some (Encodable.encode (decidePC z))) ∧
+    ∃ c,
+      ∀ (z : Request × Point),
+        ∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode z) = some (Encodable.encode (decideSite z))
+'Arena.Questions.PC90336' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.pc90336' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.pc_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.decidePC_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.decidePC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.machines' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Arena.Questions.PC90336 : Prop :=
+∃ d,
+  And
+    (@Computable Request Bool
+      (@Primcodable.prod Rectangle (List (Prod Point Nat))
+        (@Primcodable.prod Nat (Prod Nat (List (List Nat))) (@Primcodable.ofDenumerable Nat Denumerable.nat)
+          (@Primcodable.prod Nat (List (List Nat)) (@Primcodable.ofDenumerable Nat Denumerable.nat)
+            (@Primcodable.list (List Nat) (@Primcodable.list Nat (@Primcodable.ofDenumerable Nat Denumerable.nat)))))
+        (@Primcodable.list (Prod Point Nat)
+          (@Primcodable.prod Point Nat
+            (@Primcodable.prod Int Int (@Primcodable.ofDenumerable Int Denumerable.int)
+              (@Primcodable.ofDenumerable Int Denumerable.int))
+            (@Primcodable.ofDenumerable Nat Denumerable.nat))))
+      Primcodable.bool d)
+    (∀ (z : Request),
+      @LT.lt Nat instLTNat (@OfNat.ofNat Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+          (@Prod.fst Nat (Prod Nat (List (List Nat))) (@Prod.fst Rectangle (List (Prod Point Nat)) z)) →
+        @LT.lt Nat instLTNat (@OfNat.ofNat Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+            (@Prod.fst Nat (List (List Nat))
+              (@Prod.snd Nat (Prod Nat (List (List Nat))) (@Prod.fst Rectangle (List (Prod Point Nat)) z))) →
+          And
+            (Iff (@Eq Bool (d z) true)
+              (finiteAt (initial z)
+                (@Prod.mk Int Int (@OfNat.ofNat Int (nat_lit 0) (@instOfNat (nat_lit 0)))
+                  (@OfNat.ofNat Int (nat_lit 0) (@instOfNat (nat_lit 0))))))
+            (And
+              (Iff (@Eq Bool (d z) true)
+                (∃ B, ∀ (x : Point) (t : Nat), @LE.le Nat instLENat (@Prod.snd Grid Grid (rounds (initial z) t) x) B))
+              (Iff (@Eq Bool (d z) false) (∀ (x : Point), infiniteAt (initial z) x))))
+== Arena.Questions.PC90336: 4202 constants in the transitive closure
+   by package: [(Batteries, 16), (Init, 3456), (Mathlib, 716), (Arena, 14)]
+   axioms: #[Quot.sound, Classical.choice, propext]
+   opaque constants: #[Lean.opaqueId, String.Internal.append]
+   unsafe/partial constants: #[]
+   names not found: #[]
+   Arena constants with implemented_by/extern: #[]
+   Arena constants: 14
+     Arena.Questions.Request  [Arena.Questions]
+     Arena.Questions.initial  [Arena.Questions]
+     Arena.Questions.after  [Arena.Questions]
+     Arena.Questions.rounds.match_1  [Arena.Questions]
+     Arena.Questions.fires  [Arena.Questions]
+     Arena.Questions.tiled  [Arena.Questions]
+     Arena.Questions.rounds._f  [Arena.Questions]
+     Arena.Questions.finiteAt  [Arena.Questions]
+     Arena.Questions.Grid  [Arena.Questions]
+     Arena.Questions.rounds  [Arena.Questions]
+     Arena.Questions.Rectangle  [Arena.Questions]
+     Arena.Questions.PC90336  [Arena.Questions]
+     Arena.Questions.Point  [Arena.Questions]
+     Arena.Questions.infiniteAt  [Arena.Questions]
+== Arena.Questions.pc90336: 16877 constants in the transitive closure
+   by package: [(Batteries, 23), (Init, 5038), (Mathlib, 1385), (Arena, 10431)]
+   axioms: #[Quot.sound, Classical.choice, propext]
+   opaque constants: #[Lean.opaqueId, String.Internal.append]
+   unsafe/partial constants: #[]
+   names not found: #[]
+   Arena constants with implemented_by/extern: #[Arena.Runtime.Term.ctorIdx, Arena.Alt.Dir.ctorIdx]
+   Arena constants: 10431
+== Arena.Questions.decidePC: 15100 constants in the transitive closure
+   by package: [(Batteries, 22), (Init, 4721), (Mathlib, 847), (Arena, 9510)]
+   axioms: #[Quot.sound, Classical.choice, propext]
+   opaque constants: #[Lean.opaqueId, String.Internal.append]
+   unsafe/partial constants: #[]
+   names not found: #[]
+   Arena constants with implemented_by/extern: #[Arena.Runtime.Term.ctorIdx, Arena.Alt.Dir.ctorIdx]
+   Arena constants: 9510

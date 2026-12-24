@@ -1,0 +1,163 @@
+\partline{III\quad Paths, obstructions and finite tests}
+\section{Forcing a path in a strip}\label{sec:games}
+
+To compare integer functions one often knows only that sufficiently
+many neighbours of a contact are contacts. Which neighbours these are
+can depend on the entire function. We need a single strip width that
+works regardless of those choices. There are two ingredients. Planarity
+gives the same set of usable starting rows for all transverse tilts.
+A slowly varying tilt then keeps the path in a strip.
+
+\subsection{The finite alternative}
+
+Take a finite state set $I$ of size $n>0$. At each state $i$ there
+are finitely many outgoing incidences $e$ to states $j=j(e)$, with
+labels $(a_e,b_e)\in\lat$. At $i$ an adversary offers any set of
+incidences from an upward-closed family containing the full set.
+A walker must choose one offered incidence. The empty set may be
+allowed, in which case there is no reply to that offer. We call this
+system planar if any two closed walks using disjoint sets of states
+have parallel total displacements (determinant zero). The quotient of
+our lattice has this property for labels given by two integral linear
+coordinates of physical steps or by two linear coordinates of the
+period shifts. Indeed closed walks lift to paths between translates.
+Independent displacement vectors would give intersecting repeated
+walks by the planar fact in \Sect{sec:templates}. This remains valid
+when the coordinate map is singular, since independent images then
+cannot occur.
+
+The scalar case is the threshold-zero alternative for finite
+mean payoff games \cite{EM,ZP}. Insert a state for each offer,
+give the move to it weight zero and give the reply the weight
+of the chosen incidence. Send an empty offer to an absorbing
+state of weight zero. This preserves the sign of a cycle mean.
+Lupercio uses a related game with offers prescribed by local
+quotas for finite forts \cite[Proposition~3.2 and Appendix~A]{Lupercio}.
+We give a direct proof in order to track what happens as a
+transverse tilt varies.
+
+\begin{lemma}[Scalar alternative]\label{lem:scalar}
+Assign an integral weight $w_e$ to each edge $e$. Then there is a
+partition into $L_0$ and $H_0$ with the following properties.
+\begin{enumerate}
+\item On $L_0$ each state admits an offer staying in $L_0$ with
+$w_e+p_j\le p_i$ on all its edges, for one integer potential $p$.
+\item On $H_0$ there is a relation of internal replies meeting every
+offer such that every nonempty cycle of replies has strictly positive
+weight.
+\end{enumerate}
+A set admitting offers as in (i) is called slow. Every slow set is
+contained in $L_0$.
+\end{lemma}
+\begin{proof}
+Put $A=n+1$ and start with $v^0=0$. Let $v_i^{k+1}$ be the least
+integer $u\ge0$ for which the edges satisfying
+$Aw_e+v_j^k\le u+1$ form an offer. These values increase weakly with
+$k$. The bounded coordinates $L_0$ eventually become constant. At a
+sufficiently late common time $k$, the offers defining those constants
+stay inside $L_0$. On a simple cycle of these offers,
+$A\sum w_e\le n$, hence $\sum w_e\le0$. The maximum weight of a walk
+starting at $i$, allowing length zero, is finite by cycle deletion.
+It gives $p_i$ in (i).
+
+By then each remaining $v_i^k$ can be taken positive and so large that
+$Aw_e+v_j^k\le v_i^k$ for every edge from it to a bounded coordinate.
+Minimality at the next step implies every offer contains an edge with
+$Aw_e+v_j^k>v_i^k$. Such edges stay in $H_0$ and telescope to strict
+positivity on cycles. Finally if a slow set met $H_0$, respond to its
+internal offers inside $H_0$. Repetition of a state would give an
+impossible cycle.
+\end{proof}
+
+\subsection{Independence of the transverse tilt}
+
+Use weights $a_e+\lambda b_e$ for rational $\lambda$, clearing
+denominators by a positive multiplier. Write $L_\lambda,H_\lambda$
+for the two parts.
+
+\begin{lemma}[Common starting set]\label{lem:common}
+In a planar system, suppose that no rational tilt admits a slow set
+equal to $I$. Then $H_\lambda$ is the same nonempty set $H$ for all
+rational $\lambda$. If no nonempty slow set exists at any such tilt,
+$H=I$.
+\end{lemma}
+\begin{proof}
+Suppose some state lies in $L_\lambda\cap H_\mu$. Use the slow offers
+for $\lambda$ and the replies for $\mu$ there. A repeated state gives
+a closed walk of displacement $w$ with
+$w_1+\lambda w_2\le0<w_1+\mu w_2$, hence $w_2\ne0$.
+There is also a nonzero cycle displacement in $H_\lambda$, by using
+its replies to the full sets. By planarity every cycle displacement in
+$L_\lambda$ is parallel to that vector and hence to $w$. Put
+$\rho=-w_1/w_2$. A state in $L_\lambda\cap H_\rho$ would give, by
+the same combined play, a cycle in $L_\lambda$ positive at $\rho$.
+Consequently $L_\lambda\subset L_\rho$. Now a positive cycle in
+$H_\rho$ must also be parallel to $w$, again impossible.
+\end{proof}
+
+\begin{theorem}[Confined path]\label{thm:confined}
+Under the hypotheses of \Lem{lem:common}, from a state of $H$ at
+$(0,0)$ the walker can force arbitrarily large first coordinate while
+remaining in
+\[
+                        x\ge -B,\qquad |y|\le B ,
+\]
+where $B$ depends only on the finite system. It suffices that offers
+are available at the reached positions inside this half-strip. In
+particular, for any set of labelled positions containing the start
+and offering at each of its positions there the edges staying in the
+set, the first coordinates of its points in the half-strip are
+unbounded.
+\end{theorem}
+\begin{proof}
+Here are explicit bounds. Let an integer $C_1\ge1$ bound the absolute step sizes
+in both coordinates, and put
+\[
+ T_0=n C_1,\quad D_0=2T_0+1,\quad M=T_0+1,\quad
+ l=(n+1)\big(D_0(M+1)T_0+2\big),\quad J_0=lC_1 .
+\]
+For every rational $|\lambda|\le M$ there is a reply relation in $H$
+such that every simple cycle gains at least $1/D_0$ in $x+\lambda y$.
+To see this, if there is no rational $u/v$, $1\le v\le T_0$, with
+$|\lambda v-u|<1/D_0$, use the replies at $\lambda$.
+A cycle of displacement $(a,b)$ with $b\ne0$ otherwise contradicts
+this condition by taking $v=|b|$. When such a rational exists use the
+replies at $u/v$. Their gain at $\lambda$ is at least
+$(1-T_0/D_0)/v\ge1/D_0$. At $\lambda=\pm M$ we use the exact
+endpoint replies. Fix one reply relation for each endpoint and keep
+it throughout each excursion on that side. At $-M$ all cycles of
+that relation have $b\le0$, and at $+M$
+all have $b\ge0$, by the bound on simple cycles.
+
+With a fixed such relation, a block of $l$ moves gains at least
+$1/D_0$ in the selected coordinate. Erasing simple cycles leaves
+fewer than $n$ edges and loses at most $(M+1)T_0$ in that remainder,
+while each erased cycle has length at most $n$. At the endpoint
+strategies, every prefix of any length moves outwards by at most
+$T_0$, by the same erasure argument.
+
+Set $h=D_0J_0^2+1$ and let $\phi(0)=0$,
+$\phi'(y)=\max(-M,\min(M,y/h))$. At the start of each block choose
+$\lambda=-\phi'(y)$. It is rational. Over the block the gain in
+$x-\phi(y)$ is at least
+\[
+               1/D_0-J_0^2/(2h)>0 ,
+\]
+since $\phi'$ is $1/h$-Lipschitz. Thus $x$ is nonnegative at block
+boundaries and grows without bound there. The excursion within each
+block is at most $J_0$ per coordinate. Once a block starts above $hM$,
+consecutive such blocks use the same endpoint replies and can go at
+most $T_0$ farther out from the first such start. The lower side works
+identically. Hence $B=hM+2J_0+T_0$ suffices for every prefix. These
+estimates also justify construction by induction when the offer rule
+is guaranteed only in the half-strip.
+\end{proof}
+
+Two applications will use opposite readings of the same result. If
+offers keep a path inside a bounded contact set from every required row,
+some tilt must admit a slow offer system on all rows. Conversely, when
+the relevant slow systems are excluded, neighbour requirements force
+long paths even if the choices vary from site to site. Statements about
+unbounded sets can be used for connected paths by applying the theorem
+to reachable positions, with one extra edge collar if the path is
+stopped at a cut.

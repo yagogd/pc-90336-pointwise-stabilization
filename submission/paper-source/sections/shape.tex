@@ -1,0 +1,228 @@
+\partline{VI\quad The polygon and its boundary directions}
+\section{Rigidity of the true envelope in a polygon}\label{sec:shape}
+
+Suppose now that $Q$ has interior. Three tasks remain. We must describe
+the true envelope $H$ by a shape, turn arbitrary competitors into
+finitely many patterns at infinity, and prove that the patterns actually
+tested are harmless for the true envelope. In this section we work
+\emph{only} with the true data. Later a proposed shape will be tested
+without an oracle for these data.
+
+Fix a vertex and its phase $f$ from \Sect{sec:selection}. Use its
+normal sector $X,Y\ge0$. Say that $X$ has \emph{positive cost} if
+the coefficient of $X$ in \eqref{eq:cost} is positive. Both coefficients
+are nonnegative. In a quadrant $X>i,\ Y>j$ an upper bound on $f$
+bounds each positive-cost coordinate above. The residual $c_0=c_f$
+is stable and recurrent. From \eqref{eq:sharpH}, $H-f$ is bounded
+below everywhere and bounded above in each such quadrant. Moreover
+for each $l$ there are $i,j$ with
+\begin{equation}\label{eq:inside}
+               H-f<l\quad\Longrightarrow\quad X>i,\ Y>j .
+\end{equation}
+Indeed, compare with the two adjacent slopes. Their differences
+from the chosen one are negative multiples of $X$ and $Y$.
+
+Let $m$ be the greatest integer for which $H-f\ge m$ arbitrarily
+deep in the quadrant, meaning with $\min(X,Y)$ arbitrarily large.
+Thus $H-f\le m$ in $X,Y\ge R$ for some $R\ge0$, with equality
+arbitrarily deep. Set
+\[
+           C=\{H-f\ge m\},\qquad C^+=\{H-f>m\}.
+\]
+An \emph{arm towards the $X$ cut} is a path decreasing the coordinate
+as far as a requested $X\le i$, while keeping $Y$ above a prescribed
+level. Monotonicity along the path is not required. The other arm
+interchanges $X,Y$.
+
+\subsection{Removing strict excess along an arm}
+
+Fix $i,A$. Call a site of a set trapped if its component in the
+set restricted to $Y\ge A$ avoids $X\le i$. The following condition
+will allow us to choose the cut $i$ freely.
+\begin{equation}\label{eq:free}
+    \text{There is no full front for $c_0$ of normal $X$,
+            or $Y$ has positive cost.}
+\end{equation}
+
+\begin{lemma}[Strict excess]\label{lem:excess}
+Under \eqref{eq:free} no sufficiently high site in $Y$ of $C^+$ is
+trapped in $C^+$. Equivalently, for each $i,A$, every sufficiently
+high strict excess has an arm of strict excess to $X\le i$ in $Y\ge A$.
+\end{lemma}
+\begin{proof}
+Suppose there are trapped sites arbitrarily high. On these sites
+$X>i$, so there is a largest $n>m$ attained by $H-f$ arbitrarily
+high there. Beyond some height all trapped sites satisfy $H-f\le n$
+and $i<X<R$. At a sufficiently high exact-$n$ site each neighbour
+in $C^+$ is trapped too. Hence every neighbour has $H-f\le n$ and
+the trapped exact-$n$ sites pay their $c_0$-quota there by the
+maximum comparison. If there is no full front of normal $X$, this
+contradicts \Lem{lem:stripe} on the fixed strip.
+
+Otherwise $Y$ has positive cost. Realize $H$ physically at one
+arbitrarily high trapped exact-$n$ site $z$ and all pins, obtaining
+$g\le H$. Keep the high trapped sites with $g-f=n$. They pay the
+same quota above the threshold plus a one-step margin. The two
+bounds on $X$ persist, and now $Y$ is bounded above by the physical
+bound on $g$. Take $z$ high enough to apply \Lem{lem:toparm} with
+its full budget $b_Y$. We get both kinds of offer, contradicting
+the test for $(X,Y)$. The zero vertex always falls under the first
+alternative of \eqref{eq:free}, by strong polarity.
+\end{proof}
+
+\subsection{The two arms}
+
+\begin{lemma}[Arms from a common equality]\label{lem:arms}
+There is a fixed $K$ with the following property. For every $A$, from
+every sufficiently deep equality $H(z)=f(z)+m$ there is an arm in $C$
+to $X\le K$ within $Y\ge A$. Under \eqref{eq:free}, $K$ can be
+replaced by any prescribed $i$. In this case the depth may depend
+on both $A$ and $i$. The corresponding statements with the axes
+interchanged hold from the same $z$ once it is sufficiently deep
+for both requests.
+\end{lemma}
+\begin{proof}
+Use first a nonzero vertex. The controls in \Sect{sec:sectors}
+apply to physical $g\le H$ since the genuine edge bounds hold with
+$D_*$. For a double test at $(X,Y)$ we have \eqref{eq:gap} in
+$X,Y\ge R$ for contacts $g=f+m$, and for a simple test $Y$ has
+positive cost and there is no full front of normal $Y$. The
+corresponding facts hold for the swapped test. Normalizing $g$ shifts
+the ceiling by a constant and does not change the contacts.
+
+Take $K$ above $R$ by both gap margins and one-step collars. Realize
+$H$ at $z$ and the pins by a physical $g\le H$. Take the component
+through $z$ of
+\[
+         \{g=f+m,\ X,Y\ge R,\ Y\ge Y(z)-b_Y\},
+         \qquad Y(z)-b_Y\ge\max(A,K).
+\]
+If it misses $X\le K$, the quota holds on its sites above the
+bottom level plus $J_Y$. For a double $(X,Y)$ test, $X$ is bounded
+above by \eqref{eq:gap}. To bound $Y$, a double $(Y,X)$ test gives
+the swapped gap bound since $X>K$. A simple $(Y,X)$ test makes $X$
+of positive cost and excludes a full front of normal $X$, so one
+uses \Lem{lem:stripe}. Thus \Lem{lem:toparm} gives the forbidden
+offer of the indicated mode. This proves the fixed-cut assertion.
+
+For the free cut, suppose $z$ trapped in $C$ for $i,A$. All sufficiently
+high sites in its trapped component have $H-f=m$. Otherwise such a
+site is trapped in $C^+$ as well, contradicting \Lem{lem:excess}.
+Choose $z$ so deep that the cutoff $Y(z)-b_Y$ is already above this
+threshold and $K$. Use now the component through $z$ of $g=f+m$
+above this cutoff, without imposing $X,Y\ge R$. It lies in the
+trapped component and has $X>i$. At the heights needed in
+\Lem{lem:toparm} a neighbour with $H-f>m$ would also be trapped
+in $C$, so again the quota holds. A double $(X,Y)$ test still bounds
+$X$ since only points with $X\ge K$ need the gap bound.
+
+If $Y$ has positive cost, its upper bound follows from boundedness
+of $g$. Otherwise there is no full front of normal $X$. For a simple
+swapped test use the $X$ cost and \Lem{lem:stripe} as before.
+For a double swapped test $Y$ is bounded on $X\ge K$ by the gap bound.
+Any remaining unbounded tail would therefore be in $i<X<K$ with its
+quota valid sufficiently high, contradicting \Lem{lem:stripe}. This
+again gives the forbidden offer.
+
+At zero both cuts are free. In a trapped component of $C$ the strict
+excess is again absent sufficiently high. Its high sites therefore pay
+the quota by comparison with $f+m$. From $z$ use the all-starts
+retreat in $-X$ of \Cor{cor:strip} with transverse coordinate $Y$.
+For $z$ sufficiently high it stays above the threshold and contradicts
+trapping.
+\end{proof}
+
+\subsection{Separation and finite modification}\label{sec:arcs}
+
+Here is the separation argument used below. Work in the drawing in
+$(X,Y)$ coordinates (\Fign{fig:arc}). Put $D_{ij}=\{X>i,\ Y>j\}$ and
+$B_M=D_{ij}\cap\{X\le M,\ Y\le M\}$. Take a grid path joining
+$X\le i$ to $Y\le j$. Require
+\[
+             X>M\quad\text{or}\quad Y>M
+\]
+at \emph{every point} of the polygonal drawing, including points
+outside $D_{ij}$. This holds, for instance, for two arms with a
+common endpoint, one entirely in $Y>M$ and the other in $X>M$.
+Then any path inside $D_{ij}$ from $B_M$ to beyond either upper
+coordinate extreme of the first path meets it. We may assume $B_M$
+is nonempty, so $M>\max(i,j)$. Erase loops and take the subarc
+between the last crossing of $X=i$ and the first subsequent crossing
+of $Y=j$. Its interior is in $D_{ij}$. In a sufficiently large
+rectangle with lower left corner $(i,j)$ it separates that corner
+from the top and right sides by the Jordan curve theorem. Join the
+initial point to the corner inside $\{X\le M,\ Y\le M\}$. A point
+beyond either extreme can be joined directly to the top or right
+side without meeting the subarc. Thus the paths intersect, and a
+crossing of the two grid paths gives a common site by planarity.
+
+\begin{figure}[tb]
+\centering
+\input{figures/arc}
+\caption{Separation in sector coordinates. A hypothetical escape from
+the shaded box is dashed. Two arms bound both coordinates. If one
+arm can instead climb arbitrarily high in a strip, the same crossing
+bounds $X$ by taking the upper end after the escaping path is fixed.
+The second case will occur for a competitor.}
+\label{fig:arc}
+\end{figure}
+
+In particular let $g$ be good, $\{H<g\}\subseteq D_{ij}$, and suppose
+such arcs avoiding $\{H<g\}$ exist for arbitrarily large $M$. Then
+$H\ge g$ off a disk. Every component of the deficit is finite by
+using an arc beyond any one of its points. Only finitely many
+components meet pins. On any other component we could raise $H$ to
+$g$, a good finite edit by the boundary comparison and hence local.
+This contradicts maximality. We have used no locality of $g$.
+
+\begin{theorem}[Rigidity]\label{thm:rigid}
+At every vertex there is a phase $f$ chosen as above and an integer
+$m$ with $H=f+m$ throughout a sufficiently deep sector. If both cuts
+are free, $H\ge f+m$ off a disk. Whenever $X$ has positive cost,
+$H\ge f+m$ for all sufficiently large $X$, without restriction on $Y$.
+The corresponding assertion holds for $Y$. The true $H$ is a shape,
+and every one of these phases is local.
+\end{theorem}
+\begin{proof}
+If both cuts are free, use \eqref{eq:inside} and \Lem{lem:arms} with
+the two endpoints $i,j$ for the deficit of $f+m$. For any large $M$
+choose a sufficiently deep equality and keep each arm above $M$ in
+the other coordinate. The two arms form the required arc in $C$.
+The preceding argument gives $H\ge f+m$ off a disk.
+
+At most one cut is restricted. At zero this follows from strong
+polarity. At any other vertex full fronts in both normals would force
+$X(u)=Y(u)=0$ for the nonzero polar $u$ in the closed sector.
+Suppose it is the $X$ cut that is restricted. Then $c_0$ has a full
+front of normal $X$, $Y$ has zero cost and $X$ has positive cost.
+Let $n$ be the greatest integer such that $H\ge f+n$ for all
+sufficiently large $X$. It exists by the global lower bound and
+$n\le m$ by the deep equalities.
+
+If $n<m$, translate a full-front fort in normal $X$ so that it is
+empty for $X\le L$ and full for all sufficiently large $X$. Choose
+$L\ge K$ beyond the onset of the bound $H\ge f+n$ by one neighbour
+margin. Let $g$ be the maximum of $H$ and $f+n$ plus the indicator
+of this fort on the latter function, taking this maximum only in
+$X>L$ and keeping $H$ elsewhere. In formulas, for the translated
+fort $F$,
+\[
+  g(x)=
+  \begin{cases}
+    \max(H(x),f(x)+n+\1_F(x)),&X(x)>L,\\
+    H(x),&X(x)\le L .
+  \end{cases}
+\]
+It is good by the fort quota and the collar bound. Its excess over
+$H$ is confined to $X>K,\ Y>j$ for some $j$, by \eqref{eq:inside}
+and $n+1\le m$. It misses $C$. Use the fixed $K$ arm and the free
+$j$ arm to obtain $H\ge g$ off a disk. Thus $H\ge f+n+1$ for all
+large $X$, a contradiction. This proves the one-sided assertion.
+The other restriction is symmetric.
+
+Combining either lower bound with the deep upper bound proves equality.
+Apply \Lem{lem:twoseams} to the lines of the normal sectors to obtain
+the shape. Finally translate a requested disk by a period deep into
+the equality sector and realize $H$ there. Translate back and remove
+the additive shift to realize $f$.
+\end{proof}

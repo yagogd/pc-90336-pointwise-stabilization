@@ -1,0 +1,189 @@
+\section{Sharp growth rates on cylinders}\label{sec:cylinders}
+
+A boundary direction of $Q$ through zero requires a more precise
+comparison than \Lem{lem:cyl1}. We develop it in a form that also gives
+a test on an arbitrary stable background, before explosiveness is known.
+For comparison, \cite[\S\S11--12]{ZCFront} study minima on orbits
+and give examples of the dependence on the chosen cylinder.
+
+Fix a positively oriented unimodular frame $(t,s)$ in period coordinates,
+so $\det(t,s)=1$. Write
+\[
+  x=r_i+zT+yS,\qquad T=Pt,\quad S=Ps,\quad z=z(x),\quad y=y(x).
+\]
+In this frame the incidence $e$ from row $i$ to row $j$ has integer
+shifts $(\alpha_e,\beta_e)$ in $z,y$. A profile of increment $v$ reads
+$F_i+(v\cdot t)z+(v\cdot s)y$. Write $\nu=(-t_2,t_1)$, so a profile
+of increment $c\nu$ has longitudinal increment zero and transverse
+rate $c$. In this section a row means a site of the period cell, with
+its four outgoing incidences.
+
+Call a function \emph{band-realizable} if on every band $|y|\le W$ it
+agrees with a physical $T$-periodic function. This requires agreement
+on the entire infinite band. The witness must be invariant under
+translation by $T$, even if it has a smaller period. Write $\BB_T$ for the class. Its members are local and
+$T$-periodic. An attained rate $c$ means there is an $f\in\BB_T$ with
+$f(x)=c\,y(x)+O(1)$. The zero rate is attained.
+
+\begin{lemma}[Cutting bands]\label{lem:bands}
+The following rules hold without the assumption $\lev(b)$.
+\begin{enumerate}
+\item Suppose $f\in\BB_T$ has rate $c$ and $g$ is a $T$-periodic
+integer function of rate $c'>c$, $c'\ge0$. If they fit a common valid
+template, then $g\in\BB_T$.
+\item Between two attained rates every good $T$-periodic integer
+function of strictly intermediate rate is band-realizable.
+More generally any good integer function bounded above by
+$cy+O(1)$ for such an intermediate rate $c$ is local. Locality also holds
+for an integer function sharing a valid template with a profile of
+this intermediate rate and longitudinal increment zero.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+For (i) take $\min(g,f+A)$ with $A$ large enough to keep $g$ on the
+requested band. This is good, bounded above towards $-\infty$ and
+equals $f+A$ sufficiently far to the right. On a collar there of
+width greater than twice $\max_e|\beta_e|$ it agrees with a physical
+cylindrical representative of $f+A$. Switch to the representative
+across the middle of the collar. Every neighbourhood is read from
+one of the two good functions.
+
+For (ii) take the maximum $F$ of two witnessing functions. It is
+band-realizable by taking maxima on each band. For any fixed $A$,
+$F-A$ dominates the target at both ends. Choose $A$ to put $F-A$
+below the target on a requested finite set, or on a requested band
+in the cylindrical case. Take the maximum with a physical
+representative of $F-A$ inside a larger band on whose end collars
+it dominates, and keep only that representative outside. The target
+is bounded above on the larger band, so this is physical. For the last
+assertion first take the minimum with a sufficiently high translate
+of the rounded profile and apply what was just proved.
+\end{proof}
+
+\subsection{When can a rate be passed?}
+
+For rational $c\ge0$, say that \emph{passage} holds at $c$ if there
+is a rational profile $F$ of increment $c\nu$ satisfying both conditions
+below.
+\begin{enumerate}
+\item It fits a valid template also admitting a profile of increment
+$c'\nu$ with $c'>c$.
+\item If $c>0$, it fits a possibly different valid template also
+admitting a profile of increment $c''\nu$ with $0\le c''<c$.
+\end{enumerate}
+The same $F$ must work in the two tests. If $c=n/k$, $k>0$, one can
+require $kF$ integral by replacing $F$ by $\floor{kF}/k$. Call $c$
+\emph{stopped} if passage fails. At an attained rate, passage gives a
+larger attained rate. Indeed, for $c>0$ the lower profile rounded down
+is band-realizable by \Lem{lem:bands}(ii) applied to zero and $c$,
+or directly if $c''=0$. Part (i) carries this property to $\floor F$
+and then to the higher profile rounded down. At $c=0$ start directly
+with $\floor F$.
+
+\begin{lemma}[Contact test]\label{lem:rise}
+If $c\ge0$ is stopped, then for every given $D$ there is $B$ such that
+every physical $T$-periodic $g$ of gradient at most $D$ satisfies
+\begin{equation}\label{eq:rise}
+                   g(x+jS)-g(x)\le cj+B
+                    \qquad(x\in\lat,\ j\in\N).
+\end{equation}
+\end{lemma}
+\begin{proof}
+If the excess is unbounded, translate by periods to put the starting
+point at some $r_i$ and subtract the starting value. For each row $a$
+set
+\[
+           F_a=\max_{n\ge0}\{g(r_a+nS)-cn\}.
+\]
+The maxima exist by discreteness and boundedness above. They are all
+arbitrarily large together, since the oscillation at any fixed $n$
+between representatives is at most $Dr$. At bounded $n$ the scores
+are bounded uniformly by the gradient. We can therefore arrange that
+every contact $n$ exceeds $\max_e|\beta_e|$. Extend $F$ with increment
+$c\nu$.
+
+Choose the first contact $n_a$ in each row. Sample the four
+differences of $g$ at that contact as the outgoing labels at $a$.
+The resulting template is valid and $F$ fits it, by comparison at
+$n_a+\beta_e\ge0$ in the destination row $j$. For a tight edge this
+comparison is an equality, so $n_j\le n_a+\beta_e$. The profile
+$G_a=-n_a$ extended with rate $+1$ has nonnegative difference on
+every tight edge. Therefore $F+\epsilon G$ still fits for sufficiently
+small rational $\epsilon>0$. If $c>0$, contacts have a last element
+as well. Repeat the sampling at the last contacts. This time
+$n_j\ge n_a+\beta_e$, and the profile with entries $n_a$ and rate
+$-1$ gives a downward perturbation. These are precisely the two
+conditions for passage, a contradiction.
+\end{proof}
+
+\begin{proposition}[Sharp endpoints]\label{prop:top}
+Under $\lev(b)$ there are attained rational rates $c_-\le0\le c_+$
+which bound all attained rates. The upper rate is stopped, as is
+$-c_-$ in the frame $(-t,-s)$. At either endpoint there is a rational
+profile whose floor is band-realizable at that rate. At an integral
+endpoint this floor is itself an integral profile on the original cell.
+\end{proposition}
+\begin{proof}
+Consider valid templates with a fitting profile of some nonnegative
+rate whose floor is band-realizable. These include the zero template
+with the zero profile. Along the line of increments $c\nu$ take the
+rightmost feasible rate for each such template. It is rational by
+bounded rational linear optimization. A fitting profile at that
+rate has band-realizable floor by \Lem{lem:bands}(i) if the rate
+has increased, and we retain the original witness otherwise.
+There are only finitely many relevant templates. Indeed the rounded
+profile has gradient at most $D_*$ and fits the labels, so each label
+is at most $D_*$ and at least $-3-3D_*$ by validity. Take the largest
+right endpoint $c_+$. Passage there would, by the two-step argument
+above, produce a template with a larger attained rounded rate.
+Thus \Lem{lem:rise} applies with $D_*$. The estimate extends to
+every band-realizable function by taking a witness on a band containing
+the two compared points. Letting $j$ tend to infinity proves the upper
+bound. Reverse the frame for the lower bound. Floors preserve integral
+increments.
+\end{proof}
+
+\subsection{A finite list with no unknown constants}\label{sec:ratelist}
+
+The preceding proof used $D_*$ only for existence. Here is how to
+list candidates for $c_+$ given any proposed integer upper bound $M$.
+This will be used with an endpoint of a proposed edge. For every
+profile $F$ fitting a valid template, its periodic correction
+$G(x)=F(x)-\widehat v\cdot x$ satisfies $\Delta G\ge-3$. Starting at
+a maximum of $G$, the deficit from the maximum grows by at most
+$u\mapsto4u+3$ in one step. Thus
+\begin{equation}\label{eq:osc}
+ \osc G\le A_0=4^r-1,\qquad
+ |F(x)-F(y)|\le A_0+|v|\quad(x\sim y).
+\end{equation}
+When $|v|\le V$ all labels of a valid fitting template have absolute
+value at most $3+3(A_0+V)$, again by the row sum.
+
+\begin{procedure}{A finite list of candidates for the upper attained rate}
+\item Include zero. Enumerate valid templates with labels in the
+preceding bound for
+$V=M|\nu|$, and for each edge choose whether to require equality
+or just its lower bound.
+\item For every feasible system with $v=c\nu$, $0\le c\le M$, take
+one rational solution and list its rate.
+\item Keep rates where passage fails. Test passage by enumerating one
+or two valid templates within the bound for $c\nu$, imposing the common
+profile and the separate strict comparisons by rational elimination.
+\end{procedure}
+
+\enlargethispage{2\baselineskip}
+At a true rightmost template rate, prescribe equality at all tight
+edges. If another solution of these equalities had a different rate,
+their difference with the appropriate sign would increase the original
+rate by a small step, preserving those equalities and all slack
+inequalities. Thus every solution in that branch lists the correct
+rate. The same procedure in the reversed frame gives lower candidates.
+The list need not contain every stopped rate. For example, on the
+constant three table with unit periods, take the coordinate frame.
+A fitting profile on the one-row quotient would have to meet each
+integer label with equality, since the four differences sum to zero.
+Thus every nonintegral rate between zero and one fails passage,
+whereas only zero and one can be listed for $M=1$.
+Conversely a listed stopped pair need not be attained. For soundness only the two
+bounds \eqref{eq:rise} at a prescribed $D$ will be used. For completeness
+the actual extrema will be available.

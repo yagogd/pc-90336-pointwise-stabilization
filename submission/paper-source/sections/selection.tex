@@ -1,0 +1,335 @@
+\section{Completeness of the geometric search}\label{sec:selection}
+
+Assume throughout this section that $b$ is explosive. Use $\VV,Q$
+from \Sect{sec:link} and the actual attained rates of
+\Prop{prop:top}. We first identify the edges to test. We then prove the
+existence of a single admissible phase at each vertex. The latter is the
+reason for the distinction between simple and double offers.
+
+\subsection{The edges in dimension two}\label{sec:edgecomplete}
+
+Assume $Q$ has area and take an edge \eqref{eq:face}. If $m=0$,
+the actual rates satisfy
+\begin{equation}\label{eq:boundsactual}
+                 a_-\le c_-\le0\le c_+\le a_+ .
+\end{equation}
+Indeed, if $c_+>a_+$ then passage must hold at $a_+$, by
+\Lem{lem:rise} with $D_*$. The template in its increasing direction
+has a profile at $a_+\nu$. If $a_+>0$ this is strictly between the
+attained rates zero and $c_+$, so all integral members of the template
+are accessible by \Lem{lem:bands}. If $a_+=0$ use
+\Lem{lem:transfer}. The anchor $a_+\nu\in Q$ makes them all linked.
+By \Thm{thm:integral} the whole cell lies in $Q$, contradicting the
+larger rate on the same line. Reverse the frame for the lower bound.
+It follows that the finite lists contain representatives of both
+actual rates.
+
+\begin{lemma}\label{lem:noob}
+For these choices there is no obstruction $\mathcal O$ on a genuine
+edge of a two-dimensional $Q$.
+\end{lemma}
+\begin{proof}
+Suppose $F$ witnesses one. Write $f=\ceil F$. It is good by the
+outward template. We show that it is local. In case (ii) this follows
+from the constant rate zero or the strict intermediate-rate rule.
+In case (i) move from $F$ a small rational distance towards the inward
+profile, within their common cell. The new increment is in
+$\inter Q$ since the relative interior of the edge has just one
+active facet. Apply the proof of \Lem{lem:transfer} to $f$.
+
+In case (iii) make the same movement in the partial template, and
+let $h$ be the floor of the resulting interior profile. Put
+$g=\ceil G\le f$, which is local by band realizability. On a given
+disk arrange $d-B\le f\le h+A$. Consider
+\[
+           W=\max\{d-B,g,\min(f,h+A)\}.
+\]
+Where the minimum strictly beats $g$ we have $G<F$, so the outgoing constraints
+at that centre satisfy the row condition. The minimum preserves all
+its edge bounds, including
+those leading to omitted rows. Elsewhere the maximum has a good
+constituent at the centre whenever that row is needed. Thus $W$ is
+good. It equals $f$ on the disk and $\max(d-B,g)$ off a finite set
+by the strict interior gap. This proves locality. In all cases the
+no-exit property following \Lem{lem:surround} now contradicts the
+outward perturbation.
+\end{proof}
+
+\subsection{Choosing endpoints in dimension one}\label{sec:linecomplete}
+
+Suppose the linked increments are collinear and not all zero. The first
+nonzero one shares a valid cell with zero. Write it as $a\nu$ with
+$\nu$ primitive and $a>0$, and choose $t,s$ as in
+\Sect{sec:coordinates}. By \Lem{lem:bands}(i) the rate $a$ is attained
+from the flat profile of that cell.
+
+In each orientation take the largest integer $j\ge0$ for which $j\nu$
+is linked and $j$ is attained, using the corresponding oriented $\nu$.
+It exists by finiteness. It is the true upper rate in that orientation.
+Indeed, otherwise passage at $j$ gives a larger attained rate $a'$ and
+a template with both rates, with the primary rounded profile at $j$
+band-realizable. Every integral member is then accessible, by transfer
+at $j$ between zero and $a'$ or by flat transfer. All are linked and
+therefore lie on the line. By integrality some member has rate at
+least $a'$. Its integral profile shares the template with the rounded
+primary one and hence attains this larger integer rate, a contradiction.
+
+Use the segment joining these two signed endpoints. No assertion that
+it contains every collinear linked increment is needed. An outward
+perturbation at any interior rate alone would, by transfer between
+the endpoint rates and integrality, give a linked increment off the
+line. Thus both edge tests pass. Each nonzero endpoint has an integral
+band-realizable profile by \Prop{prop:top}. All required vertices and
+frames in either dimension are within the search bounds by
+\Thm{thm:radius} and the coordinate construction.
+
+\subsection{Excluding total offers}\label{sec:total}
+
+In the following selection argument we allow intermediate integral good
+profiles $f$ of the specified increment $v$ whose residual $c_f$ may
+be negative. In \eqref{eq:offer}, use the signed quota
+$c_f(x)+\#\{\text{omitted incidences}\}\le3$. If a total offer exists,
+define a template by taking the differences of $f$ on its chosen
+edges and one less on all omitted edges. It is valid by this quota.
+The common primary profile
+\begin{equation}\label{eq:lex}
+                  F(x)=f(x)+\delta(H_i-Y(x))
+\end{equation}
+fits for small positive rational $\delta$, since chosen edges have
+nondecreasing correction and other edges have slack. Its increment
+lies in the relative interior of the incident edge. Indeed its value
+on $t$ is unchanged and its value on $s$ moves by $\mp\delta N$
+from the upper or lower endpoint. Now add
+$\epsilon(X(x)-L_i)$ for still smaller rational $\epsilon>0$.
+This fits by the tie condition and is outward because $X(T)>0$.
+In double mode the other offer gives an inward perturbation of the
+same $F$ using $-X$.
+
+Thus no total double offer is possible on a polygon by \Lem{lem:noob}.
+At $m=0$ and a nonzero endpoint equal to the corresponding actual rate,
+even a total simple offer is impossible by case (ii) of that lemma.
+On the segment no total simple offer is possible in either orientation.
+
+At a nonzero polygon vertex choose double mode whenever $m>0$ or
+the rate gap is strict. Otherwise take simple mode. The numerical
+tests permit these choices by \eqref{eq:boundsactual}. At most one
+choice can be simple, since two independent zero-cost edges intersect
+at zero. If both are double work in the family of all local integral
+profiles of increment $v$. With a simple choice work in the family of
+all band-realizable integral profiles at its oriented endpoint, taking
+that test first. Use the same band family at segment endpoints. These
+families are nonempty. Every family is finite modulo addition of
+constants, by \eqref{eq:osc}. We must pass from exclusion of total
+offers to simultaneous exclusion of partial ones.
+
+\subsection{Raising profiles and taking the last increase}\label{sec:last}
+
+For an offer on $I$, let $P_I$ be the union of the corresponding
+residue classes. A \emph{rise} replaces $f$ by $f+\1_{P_I}$.
+This preserves goodness by the quota. It preserves the increment.
+We prove the additional closure properties needed below.
+
+\begin{lemma}[Closure under rises]\label{lem:rises}
+In the two-double case the local family is closed under rises from
+either test. The band family is closed under rises from the first test.
+\end{lemma}
+\begin{proof}
+Write $A(x)=H_i-Y(x)$ and $B_\pm(x)=\pm X(x)-L_i^\pm$ on $P_I$.
+On a chosen edge $A$ does not decrease and on a tie the appropriate
+$B_\pm$ does not decrease.
+
+In the band case use $M=P_I\cap\{A\ge-k\}$. This set satisfies quotas.
+It is $T$-periodic and agrees with $P_I$ on any requested band for
+large $k$. Use the orientation in which the endpoint rate is positive,
+so $Y$ increases along the transverse coordinate. The function
+$f+\1_M$ is bounded above towards the negative end and agrees with
+$f$ sufficiently far towards the positive end. Cut to a physical
+representative of $f$ on a collar there, as in \Lem{lem:bands}.
+
+For a double offer choose an integer $B\ge1$ bounding the absolute
+secondary labels and the absolute one-edge changes of both $B_\pm$
+between rows in $I$. Put $s(a)=(4B+1)(a+k)+2B$ and take
+\[
+        M=P_I\cap\{s(A)+B_+\ge0,\quad s(A)+B_-\ge0\}.
+\]
+It agrees with $P_I$ on a requested disk for $k$ large. At a member
+one has $A+k\ge0$, since $|B_++B_-|\le2B$ and $A+k$ is integral.
+Thus the two slacks sum to at least $2B$. One slack is at least $B$.
+Use the chosen edges for the \emph{other} sign. The large slack can
+lose at most $B$, and the other cannot be lost, by its tie condition
+or the jump in $s$. This proves the quota on $M$. Also $Y$ is bounded
+above there and where $Y$ is bounded below both inequalities bound
+$|X|$. In particular the part with both coordinates bounded below is
+finite.
+
+The opposite endpoints on the incident edges give local profiles
+$g_X,g_Y$ with $f-g_X=\alpha X+O(1)$ and $f-g_Y=\beta Y+O(1)$,
+$\alpha,\beta>0$. Lower them by constants to lie below $f$ on the
+requested disk. Then
+\[
+                 \max(f+\1_M,g_X,g_Y)
+\]
+is good and differs from the local $\max(f,g_X,g_Y)$ only where
+$x\in M$ and both coordinates are bounded below. This is a finite
+modification, proving the required locality.
+\end{proof}
+
+\begin{lemma}[Last increase]\label{lem:last}
+In a nonempty family finite modulo constants and closed under the rises
+of one test, if no member admits a total offer for that test, some
+member admits no offer for it.
+\end{lemma}
+\begin{proof}
+If every member admits an offer, continue rising until a normalized
+profile repeats. In the intervening history $f_0,\ldots,f_s$ we have
+$f_s=f_0+K$ with $K>0$. For each residue take the labels from the
+step at which its increase over $f_0$ first reaches $K$. Subtract
+$C$ times this arrival time from the primary label, with $C$ larger
+than all pairwise label differences in the history plus $|Y|$.
+Earlier arrivals now strictly outrank later ones across an edge.
+Use this same primary table for both signs if applicable.
+
+At a centre just before its last step write $\delta=f_{\rm before}-f_0$,
+so $\delta(x)=K-1$. Let $B_s(y)$ be the indicator of an omitted
+incidence in that step, and $B_f(y)$ the indicator of a failed
+comparison with the new labels, for the sign under consideration.
+For every neighbour,
+\[
+              B_f(y)+\delta(y)\le B_s(y)+K-1 .
+\]
+If $\delta(y)=K$ the neighbour could not rise in this step and is
+accepted now by its earlier priority. If $\delta(y)=K-1$ a chosen
+neighbour arrives simultaneously, preserving the comparisons. Smaller
+values are automatic. Sum the four inequalities and use
+$c_{\rm before}(x)=c_{f_0}(x)+4(K-1)-\sum_{y\sim x}\delta(y)$.
+The quota holds for the new labels at $f_0$, giving a total offer.
+\end{proof}
+
+A finite nonempty set satisfying the signed quotas of $c_f$ supplies a
+reverse offer of every mode. In each occupied row maximize $Y(x)$
+and, among these sites, minimize $\pm X(x)$ separately. Use these
+extrema for $H_i,L_i^\pm$ and the neighbours in the set at the
+corresponding sites. They satisfy \eqref{eq:offer}. The same proof
+works if every upper slice $\{x:Y(x)\ge l\}$ of the set is finite.
+In particular a profile with no offer has stable recurrent residual,
+since a negative entry would permit a singleton.
+
+\subsection{Polar directions and a common phase}\label{sec:direction}
+
+Suppose $f$ in the selected family has stable residual. A period
+direction $i$ supporting $v$ against every companion of $f$ gives
+$Pi\in\PP_{c_f}$. Indeed a full front with normal $n$ gives labels
+$p_j$ by \Lem{lem:frontlabels}. On the selected edges
+$G(x)=n\cdot x-p_{[x]}$ is nondecreasing. As in \eqref{eq:lex}
+there is a valid template fitting both $f$ and $f+\epsilon G$ for
+small $\epsilon>0$. If $n\cdot Pi>0$, \Thm{thm:integral} gives a
+companion violating support.
+
+By \Lem{lem:surround} there is a nonzero integral direction $i$
+supporting $v$ against the linked points and all companions. In the
+polygon this puts $Pi$ in the required sector. At a simple test orient
+$t,s$ so that $v$ is the upper endpoint of positive attained rate,
+$Y=\mathcal Y$. Support against zero gives $Y(Pi)\ge0$. If this is
+an equality, $i$ is parallel to $t$. Replace $i$ by $Bi+s$ for a large
+positive integer $B$. Every strict comparison persists by finiteness.
+On a tie each companion lies on the line $w\cdot t=0$ and has
+$w\cdot s\le v\cdot s$, since a higher integral profile in the common
+cell would be band-realizable by \Lem{lem:bands}(i), exceeding the
+maximum rate. Polygon ties among linked points obey the same inequality
+by the endpoint condition. Thus polarity and the sector conditions
+persist and now $Y(Pi)>0$ for the new direction. In the segment case
+only the companion comparisons are needed after the perturbation.
+This proves existence of an admissible direction at every stable
+member of the family.
+
+\begin{lemma}[Changing the tested direction]\label{lem:redirect}
+Use integral linear forms throughout. Let $c_0$ be stable and recurrent
+and $0\ne u\in\PP_{c_0}$.
+Suppose there is a simple offer for $(X,Y)$ with $Y(u)>0$, or a
+double offer with $X(u),Y(u)\ge0$ and $X,Y$ independent. Then either
+there is a total offer for this same test, or there are offers of
+both modes for every pair of integral forms $(X',Y')$ with $Y'(u)>0$.
+\end{lemma}
+\begin{proof}
+Let $P_I$ be the periodic set supporting the offer. If its complement
+has no nonzero winding, the complementary components are uniformly
+bounded. In each such component set $H_i$ equal to $Y(x)$ minus the
+minimum of $Y$ there. Do the same for the secondary labels with
+$\pm X$. These prescriptions are periodic, and all comparisons
+within a component hold with equality. Add a large constant to the
+original primary labels to make the comparisons entering $P_I$ from
+outside strict. This gives a total offer.
+
+Otherwise both sides wind, by recurrence on $P_I$. As in
+\Lem{lem:completion} the components on both sides are narrow in a
+common nonzero transverse direction $m$ and there are full fronts
+with normals $m,-m$. Thus $m\cdot u=0$. In $P_I$ take a nonempty
+cut $\{A\ge-k\}$ in the simple case or the two-inequality cut $M$ of
+\Lem{lem:rises} in the double case. A component of this cut satisfies
+quotas and lies in a fixed strip parallel to $u$. Its part with
+$Y'(x)\ge l$ is finite. Indeed within the strip this condition bounds
+the coordinate along $u$ below. In the simple case $Y$ is bounded
+above and $Y(u)>0$, giving the other bound. In the double case both
+$X,Y$ are bounded below on this part, so the finiteness assertion of
+\Lem{lem:rises} applies. The extremum construction following
+\Lem{lem:last} gives the required offers.
+\end{proof}
+
+If a simple test has been selected, choose a profile without offers
+for it using Lemmas~\ref{lem:rises} and~\ref{lem:last}. It has a
+recurrent stable residual and an admissible $u$. An offer for the
+other test would be total or would give an offer for the first test
+by \Lem{lem:redirect}. Both are impossible. This covers segment ends
+as well, since $Y$ is unchanged when $X$ is negated.
+
+For two double tests choose $f,g$ independently without offers for the
+first and second test, respectively. If $g-f$ is constant, the
+residuals agree. Otherwise the periodic sets of maxima and minima of
+$g-f$ are disjoint nonempty forts for $c_f$ and $c_g$, respectively.
+For example at a maximum the number of neighbours outside the
+maximum set is at most $-\Delta(g-f)=c_g-c_f\le3-c_f$. Both sets
+wind by recurrence. All windings of either are parallel by crossing,
+and so are the windings of each \emph{complement}, by crossing with
+the corresponding set. Two-sided filling as in \Lem{lem:completion}
+therefore gives the same opposed front normals for both residuals.
+Their polar directions $u_f,u_g$ lie on a common line. Consequently
+$Y(u_f)>0$ or $X(u_g)>0$, since failure of both would put that line
+in two independent kernels. In the first case use $f$ and
+\Lem{lem:redirect} to exclude the second offer. In the second use
+$g$ with roles reversed. We have obtained one phase and one direction
+meeting both tests.
+
+\subsection{Zero vertices and the point case}\label{sec:zero}
+
+Suppose $v=0$ is a vertex of the polygon, an endpoint of the chosen
+segment or the only linked point. Write $U$ for its sector, the
+whole plane in the last case. For any periodic integral good $f$ all
+its companions are linked by flat transfer. Thus for every such
+companion $w$,
+\begin{equation}\label{eq:zeromate}
+                      \widehat w\cdot u\le0\qquad(u\in U).
+\end{equation}
+For the segment this needs a further observation. Every companion
+is collinear with the segment, and one strictly beyond the zero end
+would be obtained at a positive rate from $f$ by band propagation
+in that orientation. The actual upper rate there is zero.
+
+There is a periodic $f$ with stable recurrent residual. Otherwise,
+starting at zero, at every step a negative entry or a finite fort
+supplies a finite quota set. Raise on its periodic residue footprint.
+This is a good periodic rise for \emph{every} choice of the two test
+forms and mode, by the finite-set extremum argument. By
+\eqref{eq:osc} a profile repeats modulo constants. On that same
+history the proof of \Lem{lem:last} yields total offers at the earlier
+profile for every test. In particular, choose an integral nonzero
+$u\in U$, take $Y(x)=-u\cdot x$ and use the primary comparison alone.
+As in \eqref{eq:lex}, $f+\delta(H_i+u\cdot x)$ fits a valid template
+with $f$. An integral companion with strictly positive projection on
+$u$ follows by \Thm{thm:integral}, contradicting \eqref{eq:zeromate}.
+
+For the resulting stable recurrent phase, the full-front argument of
+\Sect{sec:direction} and \eqref{eq:zeromate} give $U\subseteq\PP_{c_f}$.
+Since $U$ has interior, \Lem{lem:completion} gives
+$U\subseteq\PP_{c_f}^{\,*}$. In the point case no half-plane fort
+exists at all, and the potential $\max f-f$ qualifies for
+\Thm{thm:point}. This concludes all three cases of completeness.

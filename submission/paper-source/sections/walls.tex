@@ -1,0 +1,357 @@
+\section{Extending a hit in a sector}\label{sec:walls}
+
+The difficult case is a tie along a zero-cost edge where the cylinder
+rate falls strictly short of the adjoining vertex rate. A path along
+the edge can then escape to infinity in place of providing one of the
+two finite arms in \Fign{fig:arc}. We will call a sector using this
+alternative a \emph{wall}. The part of the argument involving a
+single sector is given first, including its finite input conditions.
+
+\subsection{Data and finite tests at a proposed sector}\label{sec:panel}
+
+Specify independent integral forms $X,Y$, an integral phase $f$
+with stable residual $c_0$ on the supplied period cell, integers
+$m,i,j$, and levels $R\ge0,M,L$. An equality, excess or deficit means
+respectively $H=f+m$, $H>f+m$ or $H<f+m$. Require
+\begin{equation}\label{eq:panel}
+ \begin{aligned}
+  H\le f+m&\ \Longrightarrow\ X>i,\ Y>j,\\
+  X,Y\ge R&\ \Longrightarrow\ H=f+m,\\
+  X(s),Y(s)&\le M\quad(s\in S_0),\qquad
+  M\ge R,\quad L\ge M+J_X+J_Y+1.
+ \end{aligned}
+\end{equation}
+From every excess with $X\ge L$ require a path of excess to $Y\le j$
+in $X\ge M+J_X$. All path requirements on the data in this subsection
+come with a supplied finite length bound for each requirement, uniform
+over the starting sites. Thus they can be checked by enumerating the
+possible strings of steps and testing a universal clipped predicate.
+A common depth $n_*$ is chosen for all sectors. Set
+$b_Z=(N+1)(J_Z+1)$.
+
+\stepname{Ordinary sector}
+Require every deficit to satisfy $X,Y\le M$. From every excess with
+$Y\ge L$ require a path of excess to $X\le i$ in $Y\ge M+J_Y+1$.
+For $(X,Y)$ require any one of the following.
+\begin{enumerate}
+\item All starts allow confined retreat in $-X$ at transverse
+coordinate $Y$ with width $B$, tested as after \Lem{lem:fixed}.
+\item $X$ has positive cost, there is no double offer for $(X,Y)$,
+and either $Y$ has positive cost or there is no full front of normal $X$.
+\item $Y$ has positive cost, there is no full front of normal $Y$
+and no simple offer for $(X,Y)$.
+\end{enumerate}
+The cost condition used here can be checked directly on the linear
+part of $f$. For example, for $X$ it suffices to have a strictly
+positive coefficient of $X$ and a nonnegative one of $Y$. It is
+equivalent to boundedness of $X$ on every upper sublevel of $f$ in
+the closed quadrant, by invertibility and rationality. Require the
+corresponding choice for $(Y,X)$ with width $B'$. Take unused widths
+zero and
+\[
+           n_*\ge L+b_X+b_Y+J_X+J_Y+B+B'.
+\]
+
+\stepname{Wall}
+Supply a unimodular frame $(t,s)$ and put $T=Pt$, $S=Ps$.
+Check that $X(x)=\pm\det(T,x)$ with a fixed sign, $Y(T)>0$,
+$f(x+T)=f(x)$ and that the linear part of $f$ is a strictly
+positive multiple of $X$. Require the cylinder tests of
+\Sect{sec:jump}, including \eqref{eq:jump} for the supplied
+multiple of $S$, and one forbidden mode of offer per orientation. If the prohibited $(Y,X)$
+offer is simple, require also no full front of normal $X$.
+Require $M\ge R+d$ and $n_*\ge L+b_X+b_Y$. Replace the second
+crossing and deficit conditions of the ordinary case by the following.
+\begin{enumerate}
+\item Every deficit has $X\le M$, and if $Y>M$ there is a path of
+deficits to a strictly smaller $Y$.
+\item From every excess with $Y\ge L$ there is a path of excess in
+$Y\ge M+J_Y+1$ ending at $X\le i$ or at strictly larger $Y$.
+\end{enumerate}
+Iteration connects every deficit to $X,Y\le M$. It connects each
+indicated excess to the $X$ cut or to arbitrarily high $Y$.
+
+\begin{lemma}[Availability of sector data]\label{lem:panel}
+For a genuine polygon, one may take one such sector at each vertex.
+\end{lemma}
+\begin{proof}
+Use \Thm{thm:rigid} and \eqref{eq:inside} with $l=m+1$.
+At zero take an ordinary sector with all-starts retreats. Otherwise
+if every double test in \Sect{sec:selection} uses a positive-cost
+coordinate, take an ordinary sector. Indeed if $Y$ costs zero the
+test for $(Y,X)$ is then simple and excludes a full front of normal
+$X$. This supplies the remaining condition for (ii) at $(X,Y)$.
+The simple tests themselves have (iii). Both cuts are free. If a
+double test uses a strict gap at a zero-cost edge, orient the axes
+so this test is at $(Y,X)$ and take a wall. The other axis has
+positive cost. \Sect{sec:jump} supplies the jump. At a wall every
+deficit has $X$ bounded above by \Thm{thm:rigid}, and the $Y$ cut
+is free because $X$ has positive cost.
+
+For a free cut \Lem{lem:excess} supplies all required high crossings.
+Their lengths can be uniformly bounded after raising the starting
+threshold. Indeed a high excess with $X>i$ has $X<R$ by deep equality.
+For the crossing to $X\le i$ ask first that it remain so high that
+on this strip with one-step collars the clipped comparison has become
+periodic in positive $Y$. Stop at first crossing. There are finitely
+many classes modulo this translation in the strip. Take a sufficiently
+high occurrence and a finite path for each occurring class and translate
+forward, treating $X\le i$ starts trivially. Interchange the axes for
+the other crossing.
+
+For the additional wall paths consider the limiting periodic pattern
+of deficits or excesses in the positive $Y$ direction, obtained by
+translating by multiples of a common period tangent to $X=0$. Such a
+limit exists by clipping and agrees with the actual pattern sufficiently
+far forward in every fixed-width strip. It has no finite component of
+deficits. Copying one with a collar far forward would give an actual
+finite deficit component away from the pins, impossible by a finite
+edit to $f+m$. Nor does it have a finite component of excesses.
+Otherwise a finite actual component yields a finite fort for $c_0$
+on the sites maximizing $H-f$ in that component, contradicting
+recurrence.
+
+The limiting deficits lie in a fixed strip $i<X\le M_0$. An excess
+component failing to reach $X\le i$ lies in $i<X<R$. In either case
+an infinite component contains two points differing by a nonzero
+multiple of the period and so is invariant by that multiple. From
+any point it has paths to larger and to smaller $Y$. As above take
+one path per class and translate forward, in the excess case allowing
+instead the finite path to $X\le i$. Choose first $M$ large enough
+for the deficit condition and pins. Then choose the high-excess paths
+and $L$, and finally $n_*$. These choices give exactly the bounded
+tests stated above.
+\end{proof}
+
+\subsection{The enlargement forced by an active sector}
+
+For a competitor $h$ as in \Sect{sec:exterior}, call a proposed sector
+\emph{active} if it contains a hit $z\in\mathcal T$ with
+$X(z),Y(z)\ge n_*$. Set
+\[
+  P_+=\{G>f+m\},\qquad P_-=\{G\le f+m\},\qquad
+  U=P_-\setminus D_M,
+\]
+where $D_M$ is the union of the components of $P_-$ meeting
+$X,Y\le M$. At the hit $h(z)=G(z)=f(z)+m+1$.
+
+\begin{lemma}[Arms of an active sector]\label{lem:active}
+At an ordinary active sector $D_M$ is finite. At an active wall its
+$X$-coordinate is bounded above.
+\end{lemma}
+\begin{proof}
+\stepname{Ordinary sector}
+We show that $z$ has a path in $P_+$ to $X\le i$ at
+$Y\ge A=M+J_Y+1$. Suppose the corresponding component fails to
+reach this cut. At all its sites with $Y\ge L$,
+\begin{equation}\label{eq:trap}
+                        G=f+m+1 .
+\end{equation}
+Indeed, a larger value implies $H>f+m$ since $h\le H+1$,
+and the verified crossing of excess would give the path.
+
+Under alternative (i) the component pays the $c_0$-quota sufficiently
+high, by comparing $G$ with $f+m+1$. At $Y\ge L+J_Y$ all neighbours
+in $P_+$ are in the same component and satisfy \eqref{eq:trap}.
+The depth margin lets the retreat from $z$ use just these sites,
+contradicting the lower bound on $X$.
+
+Under (ii) or (iii) use the component through $z$ of
+$h=f+m+1$ at $Y\ge Y(z)-b_Y$. This component is in the trapped
+one. Its sites at $Y\ge Y(z)-b_Y+J_Y$ pay the quota by comparison
+of $h$ with $f+m+1$ using \eqref{eq:trap} at all neighbours in $P_+$.
+The coordinate $X$ is bounded below. In (iii) $Y$ is bounded above
+by the cost and physical boundedness, giving a forbidden simple
+offer by \Lem{lem:toparm}. In (ii) $X$ is bounded above by cost.
+Then $Y$ is bounded above either by cost or by \Lem{lem:stripe},
+since exclusion of a double offer implies recurrence. This gives
+the forbidden double offer.
+
+The same argument reaches $Y\le j$ in $X\ge M+J_X$. Since
+$P_-\subseteq D_{ij}$ by \eqref{eq:panel}, the two arms bound
+$D_M$ by \Sect{sec:arcs}.
+
+\stepname{Wall}
+The path to $Y\le j$ at $X\ge M+J_X$ is again forced. If trapped,
+use the same contact component of $h=f+m+1$, this time truncated at
+$X(z)-b_X$. It has $X$ bounded above by cost and $Y>j$.
+For the double $(Y,X)$ test we also need $Y$ bounded above.
+Sites with $Y<R$ are harmless and for the others $X\ge R+d$.
+On $X,Y\ge R$, $h\le f+m+1$ by deep equality. Thus the jump
+consequence in \Sect{sec:jump} gives that bound. The corresponding
+offer is impossible.
+
+For the other path, suppose the component in $P_+$ at
+$Y\ge M+J_Y+1$ does not reach $X\le i$. It has $X$ bounded above
+by a constant $K_h$ since at $X\ge R$ we have deep equality
+and hence $h>f+m$ there. If also bounded in $Y$, it can contain
+no excess at $Y\ge L$ by iterating the wall test. Thus
+\eqref{eq:trap} holds there. Use the component of $P_+$ through
+$z$ above $Y(z)-b_Y$ and the quota for $G$ as in (i). Both bounds
+give both offers by \Lem{lem:toparm}, a contradiction. So the
+component reaches arbitrarily high in $Y$ with $i<X\le K_h$.
+
+It follows that $D_M$ has bounded $X$ even in this last case.
+If a path in $P_-$ from the box ended to the right of $K_h$ and
+of the entire finite arm, choose the upper end of the climbing path
+\emph{after} fixing this escape. Take it above the maximum of $Y$
+on the escape. Extend the start of the escape to the left at constant
+$Y$, in the region $X,Y\le M$, and the end to the right beyond both
+arms. The extensions miss the arms. In a sufficiently wide rectangle
+with bottom $Y=j$ and top at the chosen height, the two arms give
+a bottom-to-top crossing and the extended escape gives a left-to-right
+crossing. As in \Sect{sec:arcs}, an intersection on the original
+paths is forced. This is impossible since $P_+$ and $P_-$ are disjoint.
+See \Fign{fig:arc}.
+\end{proof}
+
+Every deficit of $H$ is in $D_M$. In fact $h\le H+1$ puts all deficits
+in $P_-$, and the deficit conditions connect them to the box there.
+Consequently
+\begin{equation}\label{eq:patch}
+ \begin{split}
+ x\in U&\ \Longrightarrow\ X(x)>i,\ Y(x)>j,\quad
+                       h(x)\le H(x)=f(x)+m,\quad x\notin S_0,\\
+ x\in U,\quad y\sim x,\ y\notin U
+       &\ \Longrightarrow\ G(y)\ge f(y)+m+1 .
+ \end{split}
+\end{equation}
+The second assertion holds because every $P_-$ neighbour is in the
+same component. Hence adding $U$ to $\mathcal T$ preserves the
+$c_H$-quota. At a newly raised site compare with $f+m+1$, and at an
+old one use monotonicity. The same applies to the union over all
+active sectors. For an ordinary sector
+$\mathcal T\cup U$ agrees off a disk with
+$\mathcal T\cup\{H=f+m\}$ by finiteness of $D_M$.
+
+\subsection{Uniformly many possibilities at a wall}\label{sec:uniformwall}
+
+Take one clipped system containing all the comparison predicates
+$H\le f+m$ and $H=f+m$, and the correction in \eqref{eq:shape}.
+Write $p_0,q_0$ for its periods. Include all sector forms and use
+a clipping depth $D_0$ strictly larger than $n_*$ and every
+$|i|,|j|$. Take a common positive axial period $W_0$ divisible by
+$p_0q_0$ and by $p_0q_0(T\cdot T)$ for every wall tangent $T$.
+Since the normalized $X$ is a quarter-turn of $T$, one can use
+$X\cdot X$ in this formula.
+
+\begin{proposition}[Wall patterns]\label{prop:wall}
+At an active wall, outside a disk $h\le H$ in the deep sector
+$X,Y\ge n_*$. Moreover $U$ agrees off a disk with one of finitely
+many sets $C_e$ obtained by taking a bit table on the stated forms
+with periods $W_0,W_0$ and depth $D_0$, and including the entire
+deep sector. The table family is fixed independently of $h$.
+\end{proposition}
+\begin{proof}
+Throughout $X\ge R+d$ and for sufficiently large $Y$ all sites
+are in $P_-$, by deep equality and the jump bound for the contacts
+of $h$ with $f+m+1$. The box components cannot reach arbitrarily
+high there. Otherwise, starting sufficiently high, repeatedly take
+a step increasing $X$ until past their upper $X$ bound. This requires
+only a bounded number of steps depending on that bound and so remains
+in $P_-$, a contradiction. For $Y$ bounded above and $H=f+m$ we
+have $Y>j$. Remote sites in this range with $X\ge R+d$ have large
+$X$, so are in $P_-$ by cost and past the box components. Thus in
+$X\ge R+d$ the set $U$ agrees off a disk with the equality set.
+This proves also the assertion about $h$.
+
+Only the fixed strip $i<X<R+d$ remains. Connectivity to the box may
+use a much wider strip depending on $h$. On any fixed-width $X$-strip,
+$P_-$ has a periodic limit at large $Y$ with period $t'=p_0q_0 T$,
+by \Prop{prop:trace} and clipping. Indeed membership requires $H\le f+m$
+and $h\le f+m$, and $f$ is $T$-periodic. Choose a strip containing
+all of $D_M$ and the fixed strip, using \Lem{lem:active} and $X>i$.
+Restrict the limit to that wider strip.
+
+If $x+nt'$ is box-connected for arbitrarily large $n$, take a
+connecting path and retain its last portion above the onset of
+periodicity, chosen higher than $M$. Its first site is within one
+step of that level. Translate this portion by $-nt'$. The limiting
+component of $x$ is infinite, since the translated first sites are
+unbounded. By \Lem{lem:loop} it connects $x$ to $x+t'$. Copy that
+finite path far forward. From any sufficiently late box-connected
+occurrence all subsequent occurrences are now box-connected.
+Otherwise only finitely many occurrences were box-connected anyway.
+This proves eventual periodicity with period $t'$, simultaneously
+over the finitely many classes of the fixed strip.
+
+There $X$ is recorded exactly since $D_0>n_*\ge R+d$ and $D_0>|i|$.
+Two sites with the same $X$ and congruent coordinates modulo $W_0$
+differ by a multiple of $t'$, by taking their difference's scalar
+product with $T$ and dividing by $T\cdot T$. Since only $Y>j$ is
+relevant, sufficiently remote sites of the strip there have large
+positive $Y$. Thus the clipped keys determine membership outside
+a disk. Together with the equality test on $X\ge R+d$ and
+\eqref{eq:patch} this proves the claim. Forcing the deep sector into
+the table preserves eventual agreement.
+\end{proof}
+
+\subsection{Which wall patterns are safe for the true envelope?}\label{sec:tail}
+
+For a proposed base set of bits $\beta$, test a selected wall pattern
+$C_e$ by requiring the following off some disk.
+\begin{equation}\label{eq:fits}
+ \begin{aligned}
+ x\in C_e&\ \Longrightarrow\
+       X(x)>i,\ Y(x)>j,\ H(x)=f(x)+m,\\
+ x\in C_e,\quad y\sim x,\ y\notin C_e
+   &\ \Longrightarrow\ H(y)+\1_\beta(y)\ge f(y)+m+1 .
+ \end{aligned}
+\end{equation}
+This is an integer linear test with a quantified radius. For the
+patterns of \Prop{prop:wall} it holds whenever $H+\1_\beta\ge G$
+off a disk, by \eqref{eq:patch} after one neighbour enlargement.
+
+For the converse, a function $F$ will be called \emph{local at infinity}
+if some fixed radius $R_0$ has the following property. For every $k$
+there is a function good outside $R_0$ which equals $F$ on
+$R_0<|x|\le k$ and equals a local function outside some larger disk.
+This last radius and local function may depend on $k$.
+The property is preserved by finite edits and finite maxima, by
+enlarging the fixed disk and taking maxima of the witnesses. It implies
+goodness outside a disk by testing the stars. If $F$ is also good
+everywhere it is local. For any requested disk paste $F$ inside a
+larger disk to a witness outside, with the seam and its collar in
+the annulus of agreement. The result is a good finite edit of a local
+function and realizes $F$ on the requested disk.
+
+\begin{lemma}[Finite contacts at a wall]\label{lem:finitepeak}
+For a genuine wall, any integer $l$, any disk and any lower level $A$
+there is a good function equal to $f+l$ on the disk, at most $f+l$
+on $X,Y\ge A$, and equal there at only finitely many sites.
+\end{lemma}
+\begin{proof}
+Translate both the disk and the lowered quadrant by one sufficiently
+large period in the interior of the sector, so both lie in the true
+equality quadrant with $X\ge R+d$. Realize $H$ physically at all pins
+and throughout the translated disk. This witness lies below $H$.
+Its contacts with $f+m$ in the translated quadrant are bounded in
+$X$ by cost and in $Y$ by \Sect{sec:jump}. Translate back and adjust
+the additive constant.
+\end{proof}
+
+\begin{lemma}[Joining wall patterns]\label{lem:joinwall}
+For true data suppose $H+\1_\beta$ agrees with a local function off
+a disk. Add any finite number of wall patterns passing \eqref{eq:fits}
+and put $M'=\beta\cup\bigcup_e C_e$. Then $H+\1_{M'}$ is local at
+infinity.
+\end{lemma}
+\begin{proof}
+Let $F$ be the given local function. For a single wall use
+\Lem{lem:finitepeak} with $l=m+1$, a disk covering the requested
+annulus and $A$ low enough to include all exterior $C_e$ sites and
+their neighbours in the lowered quadrant. On $C_e$ take the maximum
+of $F$ and this witness and keep $F$ elsewhere. Outside a fixed disk
+this is good. At a centre using the witness, every neighbour outside
+$C_e$ dominates the required neighbour by the second line of
+\eqref{eq:fits}. All other comparisons follow by monotonicity.
+The function agrees with $H+\1_{\beta\cup C_e}$ on the requested
+annulus. It differs from $F$ only finitely, since at exterior sites
+of $C_e$ we have $F\ge f+m$ and the witness attains $f+m+1$ only
+finitely often there. This proves locality at infinity. Take the
+maximum for all selected walls.
+\end{proof}
+
+This is why the test \eqref{eq:fits} concerns the neighbours of
+each individual pattern and the \emph{base} field. We have not
+assumed that an arbitrary infinite good increase can be made locally.

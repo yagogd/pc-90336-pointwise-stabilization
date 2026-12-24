@@ -1,0 +1,223 @@
+\section{A peak above an edge produces an obstruction}\label{sec:faces}
+
+For a candidate passing the geometric tests, define the maximum
+excess on its rays by
+\[
+           M(h)=\max_{f_{\rm e},\ j\ge0}\{h(jT)-mj\},
+\]
+where $f_{\rm e}$ runs over the chosen edge frames and $j$ is an
+integer. The maximum exists by integrality and boundedness above,
+and is nonnegative. At any vertex with phase $f$ there is a uniform
+constant $K$ such that
+\begin{equation}\label{eq:ceiling}
+                  h-f\le M(h)+K\quad\text{on }U_0 .
+\end{equation}
+Indeed, the sector maximum of $h-f$ exists. If it exceeds $A$ in
+\eqref{eq:decay}, it must be attained outside $U_C$. There the site
+is within bounded distance of a nonnegative integer multiple of an
+incident ray. For example, in the cone write
+$x=X(x)T/X(T)+Y(x)T'/Y(T')$ and round the coefficient of the ray
+along which the point lies up to bounded error. Use both signs of
+the boundary line for a half-plane. The gradient bound on $h$ and
+the bounded edge differences of $f$ prove \eqref{eq:ceiling} by
+$f(jT)=f(0)+mj$.
+
+\subsection{From sectors to transverse decay}
+
+Suppose $M(h)$ is unbounded on normalized bounded good functions
+of gradient at most $D$. One fixed frame then realizes arbitrarily
+large maxima. For this fixed frame there are $C_0$ and $\kappa>0$
+such that for every width $W$ and every lower bound on $M$, some
+such $h$ has $M=M(h)$ above that bound, attained on the frame's ray,
+and
+\begin{equation}\label{eq:falls}
+ h(r_i+zT+yS)-mz-M
+   \le \max(a_-y,a_+y)+C_0-|y|/\kappa
+        \qquad(z\ge0,\ |y|\le W).
+\end{equation}
+To see this use the upper endpoint for $y\ge0$, the lower for $y\le0$.
+At $x_0=zT+yS$ one has $Y(x_0)=N|y|$ in that endpoint's sector.
+For a cone, $X(x_0)\ge |y|$ once $z\ge W(1+|X(S)|)$. Thus apply
+\eqref{eq:iter} at depth $|y|$ to the ceiling \eqref{eq:ceiling}.
+For $M\ge A(W+1)+W$ and $K\ge0$ the first term in the maximum
+suffices. The exact phase at $x_0$ is
+$f(0)+mz+\max(a_-y,a_+y)$. It costs at most $Dr$ to pass to the
+representative, and one unit to remove the floor in \eqref{eq:iter}.
+For smaller $z$ there are only finitely many sites for that $W$.
+Use $h(x)\le D|x|$ and increase the requested lower bound on $M$.
+This proves \eqref{eq:falls} with fixed constants, taking the larger
+ones for the two sectors.
+
+\begin{theorem}[Edge obstruction]\label{thm:fall}
+Fix the frame of the edge. Suppose some $C_0$ and $\kappa>0$ have
+the following property. For every $W,L\in\N$ there are a good
+integer function $h$ bounded on both sides, with $h(0)=0$ and
+gradient at most $D$, and an integer $j\ge0$ such that
+\[
+           M(h)=h(jT)-mj\ge L
+\]
+and \eqref{eq:falls} holds with $M=M(h)$. Then $\mathcal O_D$
+holds for that edge. When $m=0$ we use any proposed pair of
+rational bounds with common denominator $k$ satisfying
+\eqref{eq:rise} with gradient $D$ in their two orientations.
+\end{theorem}
+
+We give an elementary compactness proof. Its limits serve only to
+prove that a finite detector must succeed. The formal proof uses
+finite windows and simultaneous rational approximation instead.
+The difficulty is that a column maximum may persist arbitrarily far
+along the ray. Its limiting trace accounts exactly for the rows that
+can be omitted in a shadow.
+
+\begin{proof}
+\stepname{A supporting slope}
+Take $W=n^2$, $M_n\ge n^3$ and write $h_n$ for the resulting fields.
+For each residue and each $y\in\Z$ set
+\[
+ U_n(i,y)=\max_{z\ge0}\{h_n(r_i+zT+yS)-mz\}.
+\]
+This is finite, $U_n(0,0)=M_n$ with $r_0=0$, and
+\begin{equation}\label{eq:columns}
+ |U_n(i,y)-U_n(j,y')|\le D|r_i-r_j+(y-y')S|.
+\end{equation}
+If $m=0$ also set
+$H_n(i,y)=\limsup_{z\to+\infty}h_n(r_i+zT+yS)$.
+This trace is integer because each $h_n$ is bounded on both sides.
+Extended with period $T$, it is physical with gradient at most $D$,
+satisfies \eqref{eq:columns} and is bounded above by $U_n$.
+For goodness take a subsequence realizing the upper limit at a
+centre, as in \Thm{thm:plane}.
+
+Choose $0<\delta<\min(1/\kappa,(a_+-a_-)/2)$ and put
+$A_1=a_-+\delta$, $A_2=a_+-\delta$. Use a comparison
+$\phi_n$ with $\phi_n(0)=0$ whose Lipschitz derivative is $A_1$ to the left
+of $-n$, $A_2$ to the right of $n$ and linear in between. Direct
+integration gives
+\[
+ \begin{split}
+  0&\le\max(A_1y,A_2y)-\phi_n(y)\le (A_2-A_1)n,\\
+ |\phi_n(y+h)-\phi_n(y)-h\phi_n'(y)|&\le (A_2-A_1)h^2/(4n).
+ \end{split}
+\]
+Maximize $U_n(0,y)-\phi_n(y)$ over integral $|y|\le n^2$, at $y_n$.
+Comparison with zero in \eqref{eq:falls} shows
+$(1/\kappa-\delta)|y_n|\le C_0+(A_2-A_1)n$. In particular $y_n=O(n)$.
+
+Translate both arrays by $y_n$ and subtract $U_n(0,y_n)$ from both.
+Along a subsequence $\phi_n'(y_n)\to c\in[A_1,A_2]$ and the translated
+first array stabilizes at each entry to an integer array $U$, by
+\eqref{eq:columns} and diagonal extraction. When $m=0$ the translated
+second array either tends to $-\infty$ at every entry or stabilizes
+entrywise to an integer $H\le U$, after further extraction. This
+follows by first treating its nonpositive entry at $(0,0)$ and using
+\eqref{eq:columns}. Use $H\equiv-\infty$ also when $m>0$.
+The maximizing inequality and the curvature estimate give
+$U(0,y)\le cy$ for every fixed $y$. Thus, putting
+\begin{equation}\label{eq:BC}
+ B_i=\sup_y(U(i,y)-cy),\qquad C_i=\sup_y(H(i,y)-cy),\qquad
+ I=\{i:C_i=B_i\},
+\end{equation}
+all $B_i$ are finite by \eqref{eq:columns}, and $C_i\le B_i$.
+For now $F(r_i+zT+yS)=mz+cy+B_i$ is real.
+
+\stepname{Exact contacts without attaining a real supremum}
+Fix a row $i$ and any finite width $w$. Choose $\epsilon>0$ smaller
+than every positive finite gap $B_j-C_j$ and than all the numbers
+\[
+          \floor d+1-d,\qquad d=c\beta+B_j-B_i,\quad
+                       |\beta|\le w,\quad\beta\in\Z .
+\]
+They are positive even for integral $d$. Take $l$ with
+$U(i,l)>cl+B_i-\epsilon$. Then
+\[
+        U(j,l+\beta)-U(i,l)<d+\epsilon,\quad\text{hence}\quad
+        U(j,l+\beta)-U(i,l)\le d
+\]
+by integrality. For $j\notin I$ we also have
+$H(j,l+\beta)-U(i,l)<d$. On this finite window both comparisons hold
+for the translated arrays for all sufficiently large $n$. Returning
+to the original coordinates and putting $l'=y_n+l$, there is a
+constant $d_0=U_n(i,l')-cl'-B_i$ (using the original array)
+such that
+\begin{equation}\label{eq:contact}
+   h_n(r_j+zT+yS)\le F(r_j+zT+yS)+d_0
+          \qquad(z\ge0,\ |y-l'|\le w)
+\end{equation}
+with equality somewhere in row $i$ at $y=l'$.
+
+Every equality in \eqref{eq:contact} is arbitrarily far from the
+cut $z=0$ if $n$ is large. Indeed it is a column maximum, which by
+\eqref{eq:columns} is at least $M_n-O(n)$, while values at bounded
+$z$ are $O(n)$ by normalization and the gradient bound. Moreover
+in rows $j\notin I$ the equality positions have $z$ bounded above
+for this witness and window. For $m>0$ use boundedness above of $h_n$.
+For $m=0$ this follows from strict inequality for the trace on
+finitely many row-column pairs. Neither bound needs to be uniform
+in the witness for this last conclusion.
+
+\stepname{Forcing perturbations}
+Use the game of \Sect{sec:games} twice. For $\sigma=1$ require all
+rows, and for $\sigma=-1$ require just the rows outside $I$. At a
+required row allow as an offer any set containing the tight incidences
+of some integer row $\ell_e\le F(x+d_e)-F(x)$ with
+$\sum\ell_e\ge b_i-3$. Elsewhere allow the empty offer as well.
+Such a row always exists at a required state by taking actual
+differences of $h_n$ at the contact just constructed, leaving an edge
+margin in the window. Assign displacement
+$(-\sigma\alpha_e,\beta_e)$ to incidence $e$. This system is planar.
+
+If no rational tilt admitted a total slow choice, \Thm{thm:confined}
+would give a starting state in the common reply set. This set consists
+only of required rows because empty offers are permitted elsewhere.
+The replies in \Lem{lem:scalar} stay in that set, which by
+\Lem{lem:common} is the same at every rational tilt. Hence the
+controlled path never leaves the required rows.
+After obtaining its strip width choose \eqref{eq:contact} with larger
+width by at least the maximum transverse jump, for that starting
+state. Take $n$ so large that every such contact is farther
+from $z=0$ than the backward excursion bound plus the largest
+longitudinal jump. At a reached equality offer the tight edges of
+the actual row. The next site is again an equality by
+\eqref{eq:contact}. The forced
+unbounded increase of $-\sigma z$ contradicts either $z\ge0$ for
+$\sigma=1$ or the upper bound for equality positions in required rows
+for $\sigma=-1$. Thus a total slow choice exists. If no rows are
+required the same conclusion follows from empty offers.
+
+Its potential gives a profile $P(r_i+zT+yS)=-\sigma z+\lambda y+p_i$
+nonincreasing on all chosen tight edges, for rational $\lambda,p_i$.
+Use the corresponding integer rows, choosing strictly lower labels
+on unrequired rows. For sufficiently small $\eta>0$, $F-\eta P$
+fits the template by finiteness of the remaining positive slacks.
+The longitudinal increment is $m+\sigma\eta$. We have produced both
+perturbations with the same primary profile, for now over the reals.
+
+\stepname{The trace and the prescribed denominator}
+If $I$ is empty, the two full perturbations give case (i) by rational
+elimination with the templates fixed, preserving the strict comparisons
+and a common primary profile. Otherwise $m=0$ and $H$ is integer.
+Put $G(r_i+zT+yS)=cy+C_i$. Then
+\begin{equation}\label{eq:shadow}
+        \ceil{cy+C_i}
+        =\max_{j\in\Z}\{H(i,y+j)-\floor{cj}\}.
+\end{equation}
+Indeed the ceiling of a finite supremum is the least integer bounding
+every term, and the resulting integer supremum is attained.
+On a given band choose finitely many shifts realizing the maxima,
+one per row-column pair. At a single sufficiently large $n$ the
+translated and normalized $H_n$ agrees with $H$ at all combinations
+of these shifts and the band. The corresponding finite maximum of
+translated traces in \eqref{eq:shadow} is physical, $T$-periodic and
+of gradient at most $D$. It realizes $\ceil G$ on the band.
+
+The two stopped bounds applied on arbitrarily long bands give
+$\lambda_-\le c\le\lambda_+$. At zero or in the strict interior
+we get case (ii) by rationalizing the outward system while retaining
+the appropriate equality or strict inequalities. Otherwise $kc$
+is an integer for the very denominator $k$ of the proposed pair.
+All $kB_i,kC_i$ are integers by \eqref{eq:BC}, since the suprema are
+finite and now taken in a discrete set. With $F,G$ fixed rational,
+rationalize the auxiliary profiles. We have $G\le F$, equality exactly
+on $I$, and the inward perturbation on all remaining rows. This is
+precisely the gradient-bounded version of (iii).
+\end{proof}

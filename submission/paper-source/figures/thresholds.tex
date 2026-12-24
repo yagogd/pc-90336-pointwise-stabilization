@@ -1,0 +1,24 @@
+\begin{tikzpicture}[x=8.6mm,y=8.6mm,font=\small]
+\foreach \x/\a/\b/\c/\lab/\desc in
+  {0/2/4/0/{2+2}/{one firing},
+   5.05/3/3/3/{3+4}/{one firing},
+   10.1/3/4/0/{3+5}/{two firings}}{
+ \begin{scope}[shift={(\x,0)}]
+ \node[ink,above] at (0,1.66) {Origin $\lab$};
+ \foreach \i in {-1,0,1}{\foreach \j in {-1,0,1}{
+    \pgfmathtruncatemacro{\d}{abs(\i)+abs(\j)}
+    \ifcase\d\def\n{\c}\or\def\n{\b}\else\def\n{\a}\fi
+    \ifnum\n=4\fill[rust!13] (\i-.5,\j-.5) rectangle ++(1,1);
+        \node[rust,font=\normalsize\bfseries] at (\i,\j) {\n};
+    \else
+        \ifnum\d=0\fill[sky] (\i-.5,\j-.5) rectangle ++(1,1);\fi
+        \node[ink] at (\i,\j) {\n};
+    \fi
+ }}
+ \draw[step=1,ink!55] (-1.5,-1.5) rectangle (1.5,1.5);
+ \foreach \d in {-.5,.5}{\draw[ink!45] (\d,-1.5)--(\d,1.5)
+                        (-1.5,\d)--(1.5,\d);}
+ \draw[thick,ink] (-.5,-.5) rectangle (.5,.5);
+ \node[dim,below,font=\small\sffamily] at (0,-1.65) {After \desc};
+ \end{scope}}
+\end{tikzpicture}

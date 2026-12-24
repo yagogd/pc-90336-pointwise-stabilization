@@ -1,0 +1,134 @@
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[english]{babel}
+\usepackage[a4paper,textwidth=154mm,textheight=238mm,headheight=14pt,headsep=6.5mm,footskip=11mm,top=30mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage[shortlabels]{enumitem}
+\usepackage{array}
+\usepackage{xcolor,tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,patterns}
+\usepackage{xurl}
+\definecolor{ink}{HTML}{183C52}
+\definecolor{sea}{HTML}{066B71}
+\definecolor{rust}{HTML}{A64127}
+\definecolor{dim}{HTML}{526573}
+\definecolor{pale}{HTML}{E8F2F1}
+\definecolor{sky}{HTML}{E6EEF4}
+\usepackage[unicode,colorlinks,linkcolor=ink,citecolor=sea,urlcolor=sea,bookmarksopen=false,bookmarksdepth=2,bookmarksnumbered,pdfdisplaydoctitle]{hyperref}
+\hypersetup{
+  pdftitle={Deciding Explosiveness and Pointwise Stabilization for Periodic Abelian Sandpiles on the Square Lattice},
+  pdfauthor={Yago García-Argüelles},
+  pdfsubject={Mathematics. Preprint, version 1.0},
+  pdfkeywords={abelian sandpile, chip-firing, square lattice, decidability, periodic background, Lean 4},
+  pdfcreator={LaTeX},
+  pdfproducer={pdfTeX}}
+\urlstyle{same}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{1.35em}
+\setlist{itemsep=1.8pt,parsep=0pt,topsep=4pt,leftmargin=*}
+\setlist[enumerate,1]{label=\textup{(\roman*)}}
+\setlist[itemize,1]{label=\textcolor{sea}{\raisebox{.18ex}{\scriptsize$\blacktriangleright$}}}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\allowdisplaybreaks[1]
+\interfootnotelinepenalty=10000
+\clubpenalty=8000
+\widowpenalty=8000
+\displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {-3.5ex \@plus -1ex \@minus -.2ex}{1.8ex \@plus .2ex}%
+  {\normalfont\large\bfseries\color{ink}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {-2.7ex \@plus -.8ex \@minus -.2ex}{1.1ex \@plus .2ex}%
+  {\normalfont\normalsize\bfseries\color{ink}}}
+\renewcommand\@seccntformat[1]{\csname the#1\endcsname.\enspace}
+\def\ps@sand{%
+  \def\@oddhead{\small\color{dim}\sffamily Periodic sandpiles on the square lattice\hfil\upshape\thepage}%
+  \def\@evenhead{\small\color{dim}\sffamily\thepage\hfil Yago García-Argüelles}%
+  \let\@oddfoot\@empty\let\@evenfoot\@empty}
+\makeatother
+\pagestyle{sand}
+\newtheoremstyle{result}{7pt plus 1pt minus 1pt}{7pt plus 1pt minus 1pt}{\itshape}{}{\bfseries\color{ink}}{.}{.45em}{}
+\theoremstyle{result}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\DD}{\mathcal D}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\CC}{\mathcal C}
+\newcommand{\SSS}{\mathcal S}
+\newcommand{\EE}{\mathcal E}
+\newcommand{\FF}{\mathcal F}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\VV}{\mathcal V}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\1}{\mathbf 1}
+\newcommand{\oo}{\mathbf 0}
+\newcommand{\lat}{\Z^2}
+\newcommand{\spn}{\operatorname{span}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\relint}{\operatorname{relint}}
+\newcommand{\inter}{\operatorname{int}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\clip}{\operatorname{clip}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\res}{\operatorname{res}}
+\newcommand{\cod}{\operatorname{code}}
+\newcommand{\cost}{\operatorname{cost}}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\rad}[1]{\norm{#1}_1}
+\newcommand{\dotp}[2]{\langle #1,#2\rangle}
+\newcommand{\lev}{\mathsf{E}}
+\newcommand{\sett}{\mathsf{S}}
+\newcommand{\pin}{\mathsf{Pin}}
+\newcommand{\yes}{\mathsf{yes}}
+\newcommand{\no}{\mathsf{no}}
+\newcommand{\Sect}[1]{Section~\ref{#1}}
+\newcommand{\Lem}[1]{Lemma~\ref{#1}}
+\newcommand{\Thm}[1]{Theorem~\ref{#1}}
+\newcommand{\Prop}[1]{Proposition~\ref{#1}}
+\newcommand{\Cor}[1]{Corollary~\ref{#1}}
+\newcommand{\Fign}[1]{Figure~\ref{#1}}
+\newcommand{\Def}[1]{Definition~\ref{#1}}
+\newcommand{\lean}[1]{{\small\ttfamily\detokenize{#1}}}
+\newcommand{\stepname}[1]{\par\smallskip\noindent\textit{#1.}\enspace\ignorespaces}
+\newenvironment{procedure}[1]{\par\medskip\noindent{\color{sea}\rule{\linewidth}{.65pt}}\par\nobreak
+  \noindent\textbf{\color{ink}#1}\par\nobreak
+  \begin{enumerate}[label=\textsf{\color{sea}\arabic*.},leftmargin=2em,itemsep=3pt]}
+  {\end{enumerate}\nobreak\noindent{\color{sea}\rule{\linewidth}{.4pt}}\par\smallskip}
+% Keep a part line together with the section heading and text below it.
+\newcommand{\keeproom}{\par\begingroup\dimen0=\pagegoal\advance\dimen0 by-\pagetotal
+  \ifdim\dimen0<9\baselineskip\newpage\fi\endgroup}
+\newcommand{\partline}[1]{\keeproom\phantomsection\addcontentsline{toc}{section}{\protect\textcolor{sea}{#1}}%
+  \par\bigskip\noindent{\color{sea}\sffamily\bfseries\small #1}\par\nobreak\vspace{-1.4ex}}
+\pdfstringdefDisableCommands{\def\quad{ }\def\qquad{  }}

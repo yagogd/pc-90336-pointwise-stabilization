@@ -1,0 +1,64 @@
+\section{Decision of explosiveness}\label{sec:decision}
+
+\begin{proof}[Proof of \Thm{thm:A}]
+Use the following finite procedure on the supplied stable table.
+\begin{procedure}{Existence of an explosive mass}
+\item Test the periodic representatives and small normals of
+\Thm{thm:point}. Return true on acceptance.
+\item Compute $R_*$ by \eqref{eq:radius} and $D(R_*)$ by \eqref{eq:D}.
+Enumerate the two-dimensional candidates of \Sect{sec:coordinates}.
+Return true if all edge and vertex tests of one candidate pass.
+\item Test the segments, including both oriented edges of each.
+Return true on success and false if the enumeration ends.
+\end{procedure}
+The point branch gives bounded gradients directly. In either other
+successful branch \Thm{thm:fall} and \eqref{eq:detector} contradict
+\eqref{eq:falls}. Therefore $M(h)$ is uniformly bounded. The sectors
+cover the plane, so \eqref{eq:ceiling} gives
+\begin{equation}\label{eq:support}
+        h(x)-h(0)\le s_K(P^{-1}x)+C'
+                 \le R_*|x|+C'
+\end{equation}
+for every bounded good integer function of gradient at most $D(R_*)$,
+with one constant $C'$. Here $s_K(y)=\max_{v\in K}v\cdot y$.
+Regularization proves explosion. Conversely \Sect{sec:selection}
+proves that one of the searches succeeds under explosion.
+
+All grids, subsets, frames, labels and continuations have bounds given
+by primitive recursive operations on the input. Difference constraints
+and rational systems use finite lists and a number of eliminations
+bounded by the variable count. A step producing a list of all pairs
+of constraints is primitive recursive even when the new list is much
+larger. The nested scans and their Boolean combination are therefore
+primitive recursive. The assertion on negative answers follows from
+\Lem{lem:least}.
+\end{proof}
+
+We record an additional consequence needed for the second question.
+It identifies the shape of the maximal function up to bounded error.
+The identification applies to the candidate constructed in the
+completeness proof. The first accepted candidate need not be given
+to the second decision, which uses only the Boolean answer.
+
+\begin{corollary}[Support estimate]\label{cor:sharp}
+Under $\lev(b)$ the candidate constructed in \Sect{sec:selection}
+has, uniformly for $h\in\HH$,
+\[
+                 h(x)-h(0)\le s_K(P^{-1}x)+O(1).
+\]
+In fact $K=Q$ and $d(x)=s_Q(P^{-1}x)+O(1)$.
+\end{corollary}
+\begin{proof}
+For a point use the oscillation bound. In the other cases the genuine
+edge exclusions were proved for $\mathcal O$, independently of the
+tested gradient, and the vertex data have the same independence.
+Thus repeat the proof of \eqref{eq:support} for $D_*$ instead of
+the regularization constant. To pass to a local $h$ realize it at
+zero and $x$, normalize and take the maximum with zero. This yields
+a bounded function with the same gradient bound and no smaller value
+at $x$. Apply this to $d$ and use \eqref{eq:under}. Since $K\subseteq Q$,
+evaluating along integer multiples of each period vector and dividing
+by the multiplier forces equality of the support functions. This also
+justifies the identification in the segment case \emph{after} the
+decision proof. Bounded residue errors give the asserted estimate.
+\end{proof}

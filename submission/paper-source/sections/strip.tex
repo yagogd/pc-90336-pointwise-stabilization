@@ -1,0 +1,192 @@
+\section{The segment case}\label{sec:strip}
+
+Suppose the true hull is a nontrivial segment. Its support function
+has two linear pieces separated by a line. Although \eqref{eq:sharpH}
+bounds the error, it gives neither constancy of this error in the two
+ends nor a way of realizing $H$ along an entire infinite line. Both
+properties will be needed. We first prove the obstruction used to test
+each end independently of this assumption on the hull.
+
+\subsection{Two kinds of transverse barrier}
+
+Use independent integral forms $X,Y$. For a stable periodic $c_0$ with
+$N_0$ residue classes put
+\[
+ b_Y=(N_0+1)(1+J_Y),\qquad C_Y(r_0)=r_0+1+b_Y .
+\]
+An end in direction $Y$ will have one of the following properties.
+\begin{enumerate}
+\item Neither simple offer for $(X,Y)$ or $(-X,Y)$ exists for $c_0$,
+and the set under consideration is bounded above in $Y$.
+\item The whole half-plane $\{u:Y(u)\ge0\}$ is in $\PP_{c_0}^{\,*}$.
+\end{enumerate}
+
+\begin{lemma}[Barrier at an end]\label{lem:end}
+Suppose $T$ pays the $c_0$-quota at all its sites with
+$Y\ge r_0+J_Y$. If paths outside $T$ go from $Y\le r_0$ to arbitrarily
+large $Y$, either property above implies $Y\le C_Y(r_0)$ throughout $T$.
+\end{lemma}
+\begin{proof}
+Under (i) take a putative $z\in T$ with $Y(z)>C_Y(r_0)$. Take its
+component in $T\cap\{Y\ge Y(z)-b_Y\}$. This component pays every
+quota used in \Lem{lem:toparm}, as those sites have all their
+$T$-neighbours in it. Thus it is unbounded in both signs of $X$.
+Take a complementary path above the upper bound on $Y$ in $T$ and
+then a transverse path in the component beyond both $X$-extrema of
+the former. They must intersect.
+
+Under (ii) use \Cor{cor:strip} from every site, in both signs of $X$
+with transverse coordinate $Y$. From any sufficiently high $T$-site
+these paths cross arbitrarily large intervals in $X$ within bounded
+$Y$-error, so the same crossing first gives some upper bound on $Y$.
+Also (ii) excludes both simple offers. Indeed an offer in
+\eqref{eq:offer} makes
+\[
+                   C(H_i-Y(x))+X(x)-L_i
+\]
+nondecreasing along allowed steps on its classes, for a sufficiently
+large integer $C$. A nonempty superlevel on those classes is a fort
+with normal $X-CY$, positive on a boundary direction of the half-plane.
+For the other sign use $-X$. Thus (i) applies.
+\end{proof}
+
+\subsection{Agreement and physical realization along whole slabs}
+
+Use segment coordinates as in \Sect{sec:coordinates}, orienting $Y$
+towards the end under consideration. By \Sect{sec:selection} this end
+has a phase $f=aY/N+O(1)$ of integral rate $a\ge0$, with stable
+periodic $c_f$. At a positive rate the offers in (i) are excluded and
+there is $u\in\PP_{c_f}$ with $Y(u)>0$. At zero rate we have (ii).
+By \eqref{eq:sharpH}, $H-f$ is bounded above on $Y\ge0$ and bounded
+below everywhere.
+
+\begin{lemma}[Slabs]\label{lem:slabs}
+There are integers $m,L$ such that $H=f+m$ for $Y\ge L$. For every
+$U\ge L$ a single physical $g\le H$ agrees with $H$ on all of
+$L\le Y\le U$.
+\end{lemma}
+\begin{proof}
+Let $m$ be the largest integer for which $H-f\ge m$ arbitrarily high
+in $Y$. Thus $H\le f+m$ on $Y\ge r_0$ for some $r_0$, with equality
+arbitrarily high. For each $R\ge r_0$ there is a physical $g\le H$ and
+a level $L'$ such that every path in $\{g<f+m\}$ from $Y\le R$ ends
+at $Y\le L'$. Indeed realize $H$ at the pins and one equality point
+above $C_Y(R)$. This physical function is capped and hence below $H$.
+Its set of contacts with $f+m$ on $Y\ge R$ pays the quota for $c_f$
+at $Y\ge R+J_Y$. At positive rate the contact set is bounded above
+in $Y$ by physical boundedness, and at zero rate (ii) holds. The
+assertion follows by \Lem{lem:end}.
+
+Choose $R$ above all pins and $L>\max(R,L')$. For any $U\ge L$ take
+a second such barrier starting at $U$, and take the maximum of the
+two physical functions. Both path bounds persist, since taking the
+maximum shrinks the strict deficit set. On each component of that
+deficit set meeting $L\le Y\le U$, raise the maximum to $f+m$.
+These components lie above $R$ and below a common level by the two
+barriers. They avoid the pins, and the new values are bounded above
+since $f=aY/N+O(1)$. The inequality is preserved inside by comparison
+with $f+m$ and outside by the increase of neighbours. The new function
+is physical and capped, hence at most $H$. This forces equality to
+$f+m$ and to $H$ on the whole requested slab.
+\end{proof}
+
+Use both ends of \Lem{lem:slabs}. The bounded correction of $H$ is
+periodic in both tails, hence clipped by \Lem{lem:twoseams}.
+Moreover $c_H=c_f$ on each corresponding tail after a one-step margin.
+
+\begin{lemma}[Trimming a full end]\label{lem:trim}
+For this true $H$ there is no nonempty $c_H$-fort avoiding
+$A_{\rm lock}$ which on each end is either bounded in that direction
+or contains a whole terminal half-plane.
+\end{lemma}
+\begin{proof}
+First suppose the fort $T$ is bounded in every positive-rate direction.
+Choose distant cuts enclosing $T$ on those ends, with no cut on an
+end of rate zero. On the retained region $H$ is bounded above.
+By \Lem{lem:slabs} a maximum of physical functions below $H$ can be
+made equal to it on all the outside neighbour collars of the cuts.
+Inside substitute $H+\1_T$. This is good by the quotas, collar agreement
+and the fact that outside sites see increases only. It is bounded
+above and still capped since the raised sites avoid the locked pins.
+This contradicts \eqref{eq:H}.
+
+If $T$ contains a whole terminal half-plane of positive rate, keep
+a chosen site of $T$ and trim that end. Choose $R$ beyond the site
+with $Y\ge R-J_Y$ already full, and choose a physical $g\le H$
+agreeing with $H$ on $R<Y\le R+J_Y$. Keep all of $T$ at $Y\le R$.
+Above $R$ keep just the contacts $g=H$. No support is lost below
+the cut. Above the cut the contacts pay the $c_H$-quota, and every
+contact neighbour below the cut was retained. The remaining set
+is bounded above in $Y$ because $H$ grows there and $g$ is bounded
+above. Do this for each full positive-rate end. The preceding
+contradiction proves the lemma.
+\end{proof}
+
+\subsection{The negative certificate for a segment}
+
+Guess a shape $H$ under the caps failing \eqref{eq:star}. Its
+lower bound suffices here. There is no test of goodness or of
+nonnegativity of the shape in this branch. Guess
+coordinates $X,Y$, a nonnegative $r_0$ with $|Y|\le r_0$ at the
+locked pins, and two stable tables with common periods agreeing with
+$c_H$ in the respective ends $Y\ge r_0$, $-Y\ge r_0$. For each end
+require (ii), or exclusion of the two offers of (i) together with
+a positive integral multiple of its oriented form in $V$. This last
+check guarantees the remaining condition of (i) for any \eqref{eq:hit}.
+These checks use \Lem{lem:frontlabels} and the finite offer tests.
+Put $C=C_Y(r_0)=C_{-Y}(r_0)$.
+
+\begin{procedure}{Excluding a competitor at both ends and in the middle}
+\item Exhibit a pump towards $+Y$ for $c_H$ from $A_{\rm lock}$.
+\item Exhibit a pump towards $-Y$ for $c_H$ from
+$A_{\rm lock}\cup\{Y>C\}$.
+\item Change the table to $4$ off $|Y|\le C$. From $A_{\rm lock}$
+certify coverage of the remaining strip by two longitudinal pumps
+and a finite middle test.
+\end{procedure}
+
+For the last test use a common level $R\ge0$. At the positive end
+supply \eqref{eq:pump} with form $X$, level $R$, $Y(v)=0$ and $P_0$
+containing the whole section
+$|Y|\le C,\ R\le X\le R+X(v)$. Do the same for $-X$.
+Give finite derivations covering $|Y|\le C,\ |X|\le R$.
+Translations of the two sections and the middle cover all sites in
+the strip.
+
+\begin{proposition}[Segment rejection]\label{prop:segno}
+This decidable certificate implies failure of \eqref{eq:pin}. If $Q$
+is a segment and \eqref{eq:pin} fails, a certificate exists.
+\end{proposition}
+\begin{proof}
+Any competitor gives \eqref{eq:hit}. Its fort avoids the first closure.
+The first pump produces paths from $Y\le r_0$ to arbitrarily high
+$Y$ by tracing predecessors in the stable tail. Thus \Lem{lem:end}
+forces $Y\le C$ on the fort. It now avoids every seed in step two,
+so the same reasoning gives $-Y\le C$. Inside the resulting strip
+the fort also pays the quota for the modified table, contradicting
+step three. Use \Lem{lem:star}.
+
+Conversely choose the true $H$, its shape with denominator $N$ and the
+two actual end phases. Choose $r_0$ large enough for all tail comparisons
+and pins. The closure from $A_{\rm lock}$ must be unbounded towards
+at least one end, since otherwise its complement is a fort full at both
+ends, contrary to \Lem{lem:trim}. Orient $Y$ towards that end.
+The closure from the enlarged seeds must be unbounded towards $-Y$,
+since otherwise its complement is bounded towards $Y$ and full towards
+$-Y$. For each application use \Lem{lem:pump}(i) with the periodic
+region beginning just beyond $r_0$ in its orientation. At a zero rate
+any integral vector pointing strictly into that end is polar.
+These are the two ordered pumps.
+
+On the modified table the closure fills the plane, since a nonempty
+complement would be a fort bounded towards both ends. In a sufficiently
+remote part of $|Y|\le C$ the table repeats along a tangent translation,
+by clipping. Outside this strip the value is constantly four. Take $R$
+beyond the seeds in both longitudinal directions and a tangent period
+$v$ with $X(v)>0$. As pattern take the whole strip section from $R$
+to $R+X(v)+J_X$. It is reached. To derive its translate from it,
+retain derivations above the section and treat section sites as seeds.
+The outside-strip sites there enter freely. No predecessor can skip
+the section. Thus the required pump exists, and the same holds to
+the left. The finite middle also has derivations.
+\end{proof}

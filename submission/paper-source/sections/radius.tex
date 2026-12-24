@@ -1,0 +1,180 @@
+\section{Bounding the linked increments without a gradient oracle}\label{sec:radius}
+
+The diameter of one cell does not bound a chain of cells. We first rule
+out a sparse sublattice in $Q$. A very thin polygon could still reach
+far between excluded points. The additional ingredient will be to slide
+a cell crossing a rational line back towards the origin.
+
+\subsection{Excluding a doubled plane}
+
+For a nonzero integral linear form $\alpha(x)=a\cdot x$ choose a nonzero
+period $t\in\Lambda$ with $\alpha(t)=0$. Cylindrical means invariant
+under translation by $t$. Every strip of bounded $\alpha$-width meets
+only finitely many classes modulo $\Z t$. More precisely, the differences
+$y-x$ with $|\alpha(y)-\alpha(x)|\le k$ have finitely many such classes,
+by reducing the coordinate along $t$ to a bounded interval. A gradient
+bound therefore gives a uniform oscillation bound on all these strips
+for cylindrical functions.
+
+\begin{lemma}[One-sided cylindrical bound]\label{lem:cyl1}
+There is a constant $B$ such that every physical cylindrical $g$ satisfies
+\[
+            g(x)-g(0)\le\alpha(x)+B\qquad(\alpha(x)\ge0).
+\]
+\end{lemma}
+\begin{proof}
+Normalize at zero. Fix $z$ with $\alpha(z)>0$ and choose a normalized
+physical cylindrical $u$ maximizing $u(z)$. This is possible by
+integrality, the gradient bound and the constant competitor. Let $A$
+bound $u$ above. Put $k=\max(|a|,\alpha(z))$ and let $J$ bound the
+oscillation on strips of width $k$. If $g(x)>\alpha(x)+J+|A|+k$ on
+the positive side then $\alpha(x)>\alpha(z)$ and
+$g\ge u+\alpha$ on $\alpha(x)\le\alpha\le\alpha(x)+k$. Below that
+cut replace $g$ by $\max(g,u+\alpha)$. At every changed centre all
+neighbours have at least the values needed for its inequality. At an
+unchanged centre the change only helps. This is a bounded-above
+cylindrical competitor normalized at zero, with value at least
+$u(z)+\alpha(z)$ at $z$. This is impossible.
+\end{proof}
+
+\begin{theorem}[Doubled-plane exclusion]\label{thm:plane}
+There is no constant $C_0$ with $d(x)\ge 2\alpha(x)-C_0$ everywhere.
+Consequently
+\begin{equation}\label{eq:avoid}
+                       Q\cap L\lat=\{0\}.
+\end{equation}
+\end{theorem}
+\begin{proof}
+Suppose such a bound holds. Consider any nonnegative normalized physical
+$h$. We claim that for a constant $M$ independent of $h$ and of the
+finite window $W$, one can find translates $W+nt$ arbitrarily far in
+each direction on which
+\begin{equation}\label{eq:cuts}
+                          h+\alpha\le d+M .
+\end{equation}
+Treat the positive end first. If $d(nt)$ is unbounded on that end, take
+it sufficiently high for the chosen window and the upper bound of $h$,
+and use the gradient bound on $d$. Otherwise $d(nt)\le A$ eventually.
+The function $g(x)=\limsup_{n\to\infty}h(x+nt)$ is physical and
+cylindrical, with $g(0)\le A$. Indeed the values lie in a bounded
+integer interval. At each centre take a subsequence attaining the
+limsup and use the upper limits of all its neighbours. Moreover,
+eventually $h(x+nt)\le g(x)$ simultaneously on $W$. On $\alpha\ge0$
+apply \Lem{lem:cyl1} and the assumed lower bound on $d$. On
+$\alpha<0$ use $h\le d$ directly. This proves \eqref{eq:cuts} with
+$M$ at most $|A|+B+|C_0|$ in this case. Repeat with $-t$ and take
+the larger nonnegative constant.
+
+Now choose $\alpha(z)>M$, and take such an $h$ attaining $d(z)$.
+Put $g=h+\alpha-M$. Then $g\le d$ for $\alpha\le0$, and also for
+$\alpha\ge R_0$ with $R_0$ sufficiently large, by boundedness of $h$
+and the hypothesis. Cut the remaining strip at both ends using
+\eqref{eq:cuts}. Explicitly take $\beta(x)=t\cdot x$ and a window
+$0\le\alpha\le R_0$, $|\beta|\le |t|$. Its two translates provide
+collars of at least one edge jump at cuts $\beta=n_\pm\beta(t)$
+enclosing $z$. Replace $d$ by $\max(d,g)$ inside the resulting finite
+parallelogram. The exterior neighbours of the cut have $g\le d$,
+so the new function is good, and local by finite modification.
+It vanishes at zero and exceeds $d$ at $z$, a contradiction.
+
+If $Lu\in Q$ with $u\in\lat\setminus\{0\}$, \eqref{eq:under} gives the
+forbidden inequality with $a=u^\sharp$ on $\Lambda$, hence everywhere
+with a bounded change of constant.
+\end{proof}
+
+\subsection{A transverse crossing forces a gap}
+
+We give all constants to make explicit the dependence only on $p,q$.
+Write $\det(x,y)=x_1y_2-x_2y_1$ in this section. Put
+\begin{equation}\label{eq:radius}
+\begin{aligned}
+ H&=(L+1)C, & J&=4HL(H+1)+1,\\
+ B(m)&=(2L+C+2)m+C, & U&=B(J),\\
+ X_*&=U+2LUJ, & R_*&=2(X_*+H).
+\end{aligned}
+\end{equation}
+The first nonzero linked point, if any, belongs to a cell through zero
+and has maximum norm at most $C$. All linked points collinear with it
+have maximum norm at most $LC$, by \eqref{eq:avoid} applied in both
+directions. If $Q$ has area, consider the first linked point off this
+line. Its anchor lies in the preceding segment, so its maximum norm
+is at most $H$. Thus in the area case there are two independent linked
+points in the box of radius $H$.
+
+Two more observations will be used. If a linear functional is positive
+at some linked point, the first such linkage and \Thm{thm:integral}
+supply two integral points in a common valid cell on the positive and
+nonpositive sides, respectively. Also, if $Q$ has area, $x\in\VV$
+and a segment between two such cell members cuts transversely across
+the open segment $(0,x)$, then both members are linked. Indeed take
+a linked point off the line through $x$. Part of the cutting segment
+lies in the interior of the triangle with that third vertex and base
+$[0,x]$. Apply \Lem{lem:transfer}.
+
+\begin{lemma}[Angular gap]\label{lem:ang}
+Suppose $Q$ has area and $x\in\VV$, $X=x_1>0$. For any integral $u$
+with $m=u_1>0$ and $B(m)<X$ one has
+\[
+                       X\le |\det(x,u)|B(m).
+\]
+\end{lemma}
+\begin{proof}
+If $\det(x,u)=0$ then $Lu\in[0,x]$, which is excluded. Otherwise choose a
+sign $s$ so that $\delta=s\det(u,x)>0$. Take integral cell members $v,w$
+as in Figure~\ref{fig:gap}, on opposite sides in the sense $s\det(u,v)>0\ge s\det(u,w)$. By translating
+the cell by multiples of $Lu$ put $w_1$ in $(Lm+C,2Lm+C]$. Then
+$Lm<v_1,w_1\le B(m)$ by \Lem{lem:span}. If $\delta B(m)<X$ the identity
+\[
+                 m\,s\det(x,v)=X\,s\det(u,v)-v_1\delta
+\]
+is strictly positive by integrality. The corresponding expression for
+$w$ is strictly negative. Thus $[v,w]$ crosses $(0,x)$ transversely,
+so both points are linked. But their segment meets the ray through $u$
+at a first coordinate greater than $Lm$, forcing $Lu\in Q$.
+\end{proof}
+
+\begin{figure}[tb]
+\centering
+\input{figures/gap}
+\caption{The angular-gap argument in increment coordinates. Translate
+the dashed chord parallel to $u$ to the solid chord $[v,w]$. If the two rays are too close, the
+chord crosses $(0,x)$ as well. Both ends would then belong to $Q$,
+forcing the excluded point $Lu$ into the triangle.}
+\label{fig:gap}
+\end{figure}
+
+\begin{theorem}[Effective radius]\label{thm:radius}
+Every linked increment has $\ell^1$ norm at most $R_*$.
+\end{theorem}
+\begin{proof}
+The collinear case was proved above. In the area case suppose
+$X=x_1>X_*$. From the two independent small points choose $z$ and a
+sign $s$ with $D=s\det(x,z)>0$ and $X\le2HD$. Indeed for the pair $z,z'$
+expand $X\det(z,z')$ using $\det(x,z),\det(x,z')$ and use $|\det(z,z')|\ge1$.
+
+We need a short rational approximation on the side of $z$. Partition
+$[0,1)$ into $J$ equal intervals and compare the $J+1$ fractional parts
+of $j x_2/X$, $0\le j\le J$. Subtraction gives an integral vector $u$
+with $1\le u_1\le J$ and $J|\det(x,u)|<X$. If $s\det(x,u)<0$, put
+$d' = |\det(x,u)|$ and replace $u$ by $\floor{X/d'}u+(0,s)$. The multiplier
+is at most $U$ by \Lem{lem:ang}. The new signed determinant is the
+remainder of $X$ modulo $d'$. In either case
+\[
+                  1\le m=u_1\le UJ,\qquad
+                  0\le E=s\det(x,u)<X/J .
+\]
+Thus $2L(H+1)E<D$ and $2Lm<X$. For $T=s\det(u,z)$ we have
+$XT=mD-z_1E$, so $T\ge0$ and
+\[
+      L(T+E)\le LmD/X+L(H+1)E<D.
+\]
+It follows from $DLu=LT x+LE z$ that $Lu$ belongs to the triangle
+with vertices $0,x,z$, again contradicting \eqref{eq:avoid}. The
+argument is invariant under quarter turns, so all four signed
+coordinates are bounded. The extra $H$ in \eqref{eq:radius} covers
+the collinear case as well.
+\end{proof}
+
+The radius is deliberately coarse. Its role is to turn a structural
+existence argument into a finite search. In particular no numerical
+estimate for the unknown $D_*$ entered \eqref{eq:radius}.

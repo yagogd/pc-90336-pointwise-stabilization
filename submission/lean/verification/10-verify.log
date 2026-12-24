@@ -1,0 +1,2815 @@
+Lean (version 4.37.0, x86_64-w64-windows-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Verified 571 digests in sources.sha256
+Library import closure: 555 modules
+Testing FinalChecks
+'Arena.levine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.lupercio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.rounds_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.levine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.pc90336' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.lupercio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.machines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.LowerCertificate.Figure.checked' does not depend on any axioms
+'Arena.LevineFigure.explosion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.LevineFigure.figure_pc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Six.original_answers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.levine_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.lupercio_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.lupercio_site_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.levine_basis_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.lupercio_basis_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Runtime.decisions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Runtime.machines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Runtime.threshold_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Runtime.threshold_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Six.exact_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Six.pc_answers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Six.first_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Excluded from kernel replay by Lean policy: _private.Arena.AltPlateau.0.Arena.Alt.total._unsafe_rec in Arena.AltPlateau
+Excluded from kernel replay by Lean policy: _private.Arena.AltApprox.0.Arena.Alt.wordCode._unsafe_rec in Arena.AltApprox
+Excluded from kernel replay by Lean policy: Arena.count._unsafe_rec in Arena.Core
+Excluded from kernel replay by Lean policy: Arena.relax._unsafe_rec in Arena.Pins
+Excluded from kernel replay by Lean policy: Arena.price._unsafe_rec in Arena.Lists
+Excluded from kernel replay by Lean policy: Arena.sweeps._unsafe_rec in Arena.WordsFair
+Excluded from kernel replay by Lean policy: Arena.Torus.run._unsafe_rec in Arena.Torus
+Excluded from kernel replay by Lean policy: Arena.Finite.growCount._unsafe_rec in Arena.FiniteGrow
+Excluded from kernel replay by Lean policy: Arena.Finite.Paths.paths._unsafe_rec in Arena.FinitePanelRoute
+Excluded from kernel replay by Lean policy: Arena.LowerCertificate.below._unsafe_rec in Arena.LowerSquare
+Excluded from kernel replay by Lean policy: Arena.Alt.Trace.joined._unsafe_rec in Arena.AltTraceJoin
+Excluded from kernel replay by Lean policy: Arena.Alt.Dir.ctorIdx._impl in Arena.AltGrid
+Excluded from kernel replay by Lean policy: Arena.Runtime.Fast.insertTerm._unsafe_rec in Arena.RunSimplify
+Excluded from kernel replay by Lean policy: Arena.Runtime.Term.ctorIdx._impl in Arena.RunTerm
+Excluded from kernel replay by Lean policy: Arena.Runtime.everyBitTable._unsafe_rec in Arena.RunInnerFold
+Excluded from kernel replay by Lean policy: Arena.Runtime.positiveRead._unsafe_rec in Arena.RunInnerRead
+Excluded from kernel replay by Lean policy: Arena.Runtime.everySelection._unsafe_rec in Arena.RunInnerFold
+Excluded from kernel replay by Lean policy: Arena.Runtime.Place.atlasRead._unsafe_rec in Arena.RunAtlas
+Excluded from kernel replay by Lean policy: Arena.gapCost._unsafe_rec in Arena.Regularization
+Excluded from kernel replay by Lean policy: Arena.Exterior.Run._unsafe_rec in Arena.PinBurn
+Excluded from kernel replay by Lean policy: Arena.toll._unsafe_rec in Arena.Transfer
+Excluded from kernel replay by Lean policy: Arena.deposit._unsafe_rec in Arena.Lists
+Excluded from kernel replay by Lean policy: Arena.sweep._unsafe_rec in Arena.WordsFair
+Excluded from kernel replay by Lean policy: Arena.Slope.accum._unsafe_rec in Arena.TiltSum
+Excluded from kernel replay by Lean policy: Arena.Slope.words._unsafe_rec in Arena.TiltKeys
+Excluded from kernel replay by Lean policy: Arena.labelTables._unsafe_rec in Arena.FortSearch
+Excluded from kernel replay by Lean policy: Arena.Questions.rounds._unsafe_rec in Arena.Questions
+Excluded from kernel replay by Lean policy: Arena.binary._unsafe_rec in Arena.Forts
+Checked 13260 local declarations, including 10750 theorems, in 553 modules with declarations.
+Local unsafe or partial declarations: 28
+Axiom check passed.
+'Arena.Contrasts.separate' depends on axioms: [propext]
+'Arena.Contrasts.together' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Contrasts.first_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Contrasts.alternating_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Contrasts.board_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Contrasts.reversed_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.work_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.work_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.decideWork_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.decideRobust_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.robust_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Work.robust_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Work.direction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.criticalMass_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.criticalMass_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.criticalMass_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.criticalMass_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.criticalMass_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Questions.robust_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Testing RuntimeChecks
+Testing BackendChecks
+Testing SemanticChecks
+'Arena.SemanticChecks.infinite_support_finite_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Testing Smoke
+some false
+some true
+none
+none
+none
+some (0, 0, [[3]])
+some (1, 1, [[0, 2], [2, 0]])
+some (0, 1, [[2, 2]])
+false
+true
+2
+0
+'holesCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'residualFortPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Testing Audit
+Arena.levine : Arena.LevineProblem
+Arena.lupercio : Arena.Torus.PCProblem Arena.Torus.raw
+Arena.levine_primrec : Primrec Arena.Alt.solve ∧ Arena.DecidesLevine Arena.Alt.solve
+Arena.levine_expanded :
+  ∃ d,
+    Computable d ∧
+      ∀ (a : Arena.Input),
+        d a = true ↔
+          ∃ m,
+            0 < m ∧
+              ∀ (x : Arena.Site) (k : ℕ),
+                ∃ w, Arena.Legal (Arena.add (Arena.background a) Arena.O m) w ∧ k ≤ Arena.visits w x
+Arena.levine_original :
+  Primrec Arena.Alt.solve ∧
+    ∀ (a : Arena.Input),
+      (Arena.Alt.solve a = true ↔
+          ∃ m,
+            0 < m ∧
+              ∀ (H : Arena.History (Arena.add (Arena.background a) Arena.O m)),
+                H.Fair → ∀ (x : Arena.Site) (k : ℕ), ∃ t, k ≤ Arena.visits (H.trace t) x) ∧
+        (Arena.Alt.solve a = false ↔
+          ∀ (m : ℕ),
+            0 < m →
+              (∀ (x : Arena.Site),
+                  ∃ B,
+                    ∀ (w : List Arena.Site),
+                      Arena.Legal (Arena.add (Arena.background a) Arena.O m) w → Arena.visits w x ≤ B) ∧
+                ∃ x,
+                  ∀ (w : List Arena.Site),
+                    Arena.Legal (Arena.add (Arena.background a) Arena.O m) w → Arena.visits w x = 0)
+Arena.lupercio_expanded :
+  ∃ d,
+    Computable d ∧
+      ∀ (z : Arena.Torus.Query),
+        have b := Arena.deposit (Arena.Torus.raw z.1) z.2;
+        (d z = true ↔ ∀ (x : Arena.Site), ∃ T, ∀ t ≥ T, Arena.count b t x = Arena.count b T x) ∧
+          (d z = false ↔ ∀ (x : Arena.Site) (k : ℕ), ∃ w, Arena.Legal b w ∧ k ≤ Arena.visits w x)
+Arena.lupercio_site :
+  ∃ d,
+    Computable d ∧
+      ∀ (z : Arena.Torus.Query × Arena.Site),
+        d z = true ↔
+          ∀ (k : ℕ), 1 ≤ k → ∃ w, Arena.Legal (Arena.deposit (Arena.Torus.raw z.1.1) z.1.2) w ∧ k ≤ Arena.visits w z.2
+Arena.levine_machine :
+  ∃ c,
+    ∀ (a : Arena.Input),
+      ∃ r,
+        (∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode a) = some (Encodable.encode r)) ∧
+          (∀ (t y : ℕ), Nat.Partrec.Code.evaln t c (Encodable.encode a) = some y → y = Encodable.encode r) ∧
+            (r = true ↔ Arena.WordExplosive (Arena.background a))
+Arena.lupercio_machine :
+  ∃ c,
+    ∀ (z : Arena.Torus.Query),
+      have b := Arena.deposit (Arena.Torus.raw z.1) z.2;
+      ∃ r,
+        (∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode z) = some (Encodable.encode r)) ∧
+          (∀ (t y : ℕ), Nat.Partrec.Code.evaln t c (Encodable.encode z) = some y → y = Encodable.encode r) ∧
+            (r = true ↔ ∃ B, ∀ (x : Arena.Site) (w : List Arena.Site), Arena.Legal b w → Arena.visits w x ≤ B) ∧
+              (r = true ↔ ∃ B, ∀ (x : Arena.Site) (t : ℕ), Arena.count b t x ≤ B) ∧
+                (r = false ↔ ∀ (x : Arena.Site) (k : ℕ), ∃ w, Arena.Legal b w ∧ k ≤ Arena.visits w x) ∧
+                  (∀ (x : Arena.Site), r = true ↔ ¬∀ (k : ℕ), ∃ w, Arena.Legal b w ∧ k ≤ Arena.visits w x) ∧
+                    (∀ (x : Arena.Site), r = true ↔ ∃ T, ∀ t ≥ T, Arena.count b t x = Arena.count b T x) ∧
+                      ∀ (x : Arena.Site), r = true ↔ ∃ T, ∀ t ≥ T, Arena.Torus.state b t x ≤ 3
+Arena.lupercio_site_machine :
+  ∃ c,
+    ∀ (z : Arena.Torus.Query × Arena.Site),
+      ∃ r,
+        (∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode z) = some (Encodable.encode r)) ∧
+          (∀ (t y : ℕ), Nat.Partrec.Code.evaln t c (Encodable.encode z) = some y → y = Encodable.encode r) ∧
+            (r = true ↔
+              ∀ (k : ℕ),
+                1 ≤ k → ∃ w, Arena.Legal (Arena.deposit (Arena.Torus.raw z.1.1) z.1.2) w ∧ k ≤ Arena.visits w z.2)
+Arena.levine_basis_machine :
+  ∃ c,
+    ∀ (u : Arena.Torus.Skew.Data),
+      ∃ r,
+        (∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode u) = some (Encodable.encode r)) ∧
+          (∀ (t y : ℕ), Nat.Partrec.Code.evaln t c (Encodable.encode u) = some y → y = Encodable.encode r) ∧
+            (r = true ↔
+              ∃ b,
+                Arena.Torus.Skew.Presents u b ∧
+                  Arena.Stable b ∧
+                    ∃ m,
+                      0 < m ∧
+                        ∀ (x : Arena.Site) (k : ℕ), ∃ w, Arena.Legal (Arena.add b Arena.O m) w ∧ k ≤ Arena.visits w x)
+Arena.lupercio_basis_machine :
+  ∃ c,
+    ∀ (z : Arena.Torus.Skew.Request),
+      ∃ r,
+        (∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode z) = some (Encodable.encode r)) ∧
+          (∀ (t y : ℕ), Nat.Partrec.Code.evaln t c (Encodable.encode z) = some y → y = Encodable.encode r) ∧
+            ∀ (b : Arena.Field),
+              Arena.Torus.Skew.Presents z.1 b →
+                (r = true ↔
+                    ∃ B,
+                      ∀ (x : Arena.Site) (w : List Arena.Site),
+                        Arena.Legal (Arena.deposit b z.2) w → Arena.visits w x ≤ B) ∧
+                  (r = false ↔
+                    ∀ (x : Arena.Site) (k : ℕ), ∃ w, Arena.Legal (Arena.deposit b z.2) w ∧ k ≤ Arena.visits w x)
+'Arena.levine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.lupercio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.levine_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.levine_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.levine_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.lupercio_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.lupercio_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.levine_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.lupercio_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.lupercio_site_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.levine_basis_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.lupercio_basis_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Arena.LevineProblem : Prop :=
+∃ d, Computable d ∧ Arena.DecidesLevine d
+def Arena.DecidesLevine : (Arena.Input → Bool) → Prop :=
+fun d => ∀ (a : Arena.Input), d a = true ↔ Arena.WordExplosive (Arena.background a)
+def Arena.WordExplosive : Arena.Field → Prop :=
+fun b => ∃ m, 0 < m ∧ Arena.WordExplodes (Arena.add b Arena.O m)
+def Arena.WordExplodes : Arena.Field → Prop :=
+fun b => ∀ (x : Arena.Site), Arena.WordInfiniteAt b x
+def Arena.WordInfiniteAt : Arena.Field → Arena.Site → Prop :=
+fun b x => ∀ (k : ℕ), ∃ w, Arena.Legal b w ∧ k ≤ Arena.visits w x
+def Arena.Torus.PCProblem : (Arena.Input → Arena.Field) → Prop :=
+fun decode => ∃ d, Computable d ∧ Arena.Torus.DecidesPC decode d
+Arena.target_expanded :
+  Arena.LevineProblem ↔
+    ∃ d,
+      Computable d ∧
+        ∀ (a : Arena.Input),
+          d a = true ↔
+            ∃ m,
+              0 < m ∧
+                ∀ (x : Arena.Site) (k : ℕ),
+                  ∃ w, Arena.Legal (Arena.add (Arena.background a) Arena.O m) w ∧ k ≤ Arena.visits w x
+Arena.full_coverage (b : Arena.Field) : Arena.Stable b ∧ Arena.RankTwo b ↔ ∃ a, Arena.background a = b
+Arena.levine_dichotomy (b : Arena.Field) :
+  Arena.Explodes b ∨ (∀ (x : Arena.Site), ∃ n, ∀ (t : ℕ), Arena.count b t x ≤ n) ∧ ∃ x, ∀ (t : ℕ), Arena.count b t x = 0
+Arena.wordExplosive_iff (b : Arena.Field) : Arena.WordExplosive b ↔ Arena.Explosive b
+Arena.explodes_iff_every_fair_history (b : Arena.Field) :
+  Arena.Explodes b ↔ ∀ (H : Arena.History b), H.Fair → ∀ (x : Arena.Site) (k : ℕ), ∃ n, k ≤ Arena.visits (H.trace n) x
+Arena.solution_has_single_code (h : Arena.LevineProblem) :
+  ∃ c,
+    ∀ (a : Arena.Input),
+      ∃ r,
+        (∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode a) = some (Encodable.encode r)) ∧
+          (∀ (t y : ℕ), Nat.Partrec.Code.evaln t c (Encodable.encode a) = some y → y = Encodable.encode r) ∧
+            (r = true ↔ Arena.WordExplosive (Arena.background a))
+Arena.explosive_iff_drop {b : Arena.Field} (hb : Arena.Stable b) : Arena.Explosive b ↔ ∃ D, Arena.DropBound b Arena.O D
+Arena.all_patches_iff {b : Arena.Field} (hb : Arena.Stable b) :
+  (∀ (r : ℕ) (g : Arena.Signed), Arena.LocalPatch b r g → Arena.Realized b r g) ↔ ¬Arena.Explosive b
+Arena.one_site_obstruction {b : Arena.Field} (hb : Arena.Stable b) :
+  Arena.Explosive b ↔ ∃ x, ¬Arena.Reaches b Arena.O x (2 * Arena.radius x)
+Arena.four_axes {b : Arena.Field} {p q : ℕ} (hp : 0 < p) (hq : 0 < q) (per : Arena.Axial b p q) (hb : Arena.Stable b) :
+  Arena.Explosive b ↔ ∃ T n, Arena.AxisGap b T (Arena.squarePeriod p q n)
+Arena.Single.effective_characterization :
+  ∃ f,
+    Primrec f ∧
+      ∀ (a : Arena.Input),
+        Arena.WordExplosive (Arena.background a) ↔ ∃ k i j, ∀ (m : ℕ), ∃ t, f (a, k, i, j, m, t) = true
+Arena.covered_decider :
+  ∃ d, Computable d ∧ ∀ (a : Arena.Input), Arena.Covered a → (d a = true ↔ Arena.WordExplosive (Arena.background a))
+Arena.screen_correct {a : Arena.Input} {r : Bool} (hr : Arena.screen a = some r) :
+  r = true ↔ Arena.WordExplosive (Arena.background a)
+Arena.screen_none_iff (a : Arena.Input) :
+  Arena.screen a = none ↔
+    Arena.classifyHigh a = none ∧
+      ¬Arena.ColdRepresentative (Arena.background a) (Arena.width a) (Arena.height a) ∧
+        ¬Arena.FortRepresentative (Arena.background a) (Arena.width a) (Arena.height a)
+Arena.Torus.pc_equiv : Arena.Torus.PCProblem Arena.Torus.raw ↔ Arena.Torus.PCProblem Arena.background
+Arena.Torus.pc_uniform (a : Arena.Input) (xs : List (Arena.Site × ℕ)) :
+  ¬Arena.InfiniteAt (Arena.deposit (Arena.Torus.raw a) xs) Arena.O ↔
+    ∃ B, ∀ (x : Arena.Site) (t : ℕ), Arena.count (Arena.deposit (Arena.Torus.raw a) xs) t x ≤ B
+Arena.Bank.run_computable {test : Arena.Input → Arena.Bank.Candidate → Bool} (ht : Computable₂ test) :
+  Computable (Arena.Bank.run test)
+'Arena.Adversarial.checker' does not depend on any axioms
+'Arena.Adversarial.holes' does not depend on any axioms
+'Arena.Adversarial.checker_none' depends on axioms: [propext, Classical.choice]
+'Arena.Adversarial.holes_none' depends on axioms: [propext, Classical.choice]
+'Arena.Adversarial.correction' does not depend on any axioms
+'Arena.Adversarial.checker_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Adversarial.checker_spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Adversarial.checker_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Adversarial.holes_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Adversarial.holes_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Adversarial.no_constant_fallback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Adversarial.highBit_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Adversarial.shielded' does not depend on any axioms
+'Arena.Adversarial.burning' does not depend on any axioms
+'Arena.Adversarial.shielded_none' depends on axioms: [propext, Classical.choice]
+'Arena.Adversarial.burning_none' depends on axioms: [propext, Classical.choice]
+'Arena.Adversarial.burning_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Adversarial.shielded_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Adversarial.lattice' does not depend on any axioms
+'Arena.Adversarial.shielded_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Adversarial.burning_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Adversarial.histogram' depends on axioms: [propext, Classical.choice]
+'Arena.Adversarial.shielded_profile' depends on axioms: [propext, Classical.choice]
+'Arena.Adversarial.burning_profile' depends on axioms: [propext, Classical.choice]
+'Arena.Adversarial.no_histogram_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Lipschitz.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.growth_iff_explosive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Axis' does not depend on any axioms
+'Arena.Axis.rad' depends on axioms: [propext]
+'Arena.squarePeriod' does not depend on any axioms
+'Arena.axis_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Period.minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.long_has_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.AxisGap' does not depend on any axioms
+'Arena.Envelope.short_of_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.axisCost' does not depend on any axioms
+'Arena.gap_to_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.four_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Bank.Point' does not depend on any axioms
+'Arena.Bank.Candidate' does not depend on any axioms
+'Arena.Bank.size' does not depend on any axioms
+'Arena.Bank.q0' does not depend on any axioms
+'Arena.Bank.bound' does not depend on any axioms
+'Arena.Bank.dx' does not depend on any axioms
+'Arena.Bank.dy' does not depend on any axioms
+'Arena.Bank.grid' does not depend on any axioms
+'Arena.Bank.numerator' does not depend on any axioms
+'Arena.Bank.inGrid' does not depend on any axioms
+'Arena.Bank.grid_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Bank.subsets' does not depend on any axioms
+'Arena.Bank.bank' does not depend on any axioms
+'Arena.Bank.subsets_exact' depends on axioms: [propext, Quot.sound]
+'Arena.Bank.all_choices_valid' depends on axioms: [propext, Quot.sound]
+'Arena.Bank.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Bank.bound_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Bank.grid_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Bank.subsets_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Bank.bank_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Bank.visit' depends on axioms: [propext, Classical.choice]
+'Arena.Bank.run' depends on axioms: [propext, Classical.choice]
+'Arena.Bank.visit_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Bank.run_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Bank.run_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Survives' does not depend on any axioms
+'Arena.DropBound' does not depend on any axioms
+'Arena.GradientBound' does not depend on any axioms
+'Arena.stab_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.stable_zero' does not depend on any axioms
+'Arena.stab_truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.stab_add_truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.bounded_of_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.survive_of_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.drop_of_explosion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.explosion_of_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.explosive_iff_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.stab_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.stab_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.combine_drops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Reaches' does not depend on any axioms
+'Arena.capacity_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ColdRow' does not depend on any axioms
+'Arena.ColdCol' does not depend on any axioms
+'Arena.hinge' does not depend on any axioms
+'Arena.hinge_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.SpareRows' does not depend on any axioms
+'Arena.SpareRows.stabilize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ColdRow.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ColdRow.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ColdRow.not_explosive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.reflect' does not depend on any axioms
+'Arena.Stabilizer.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Axial.reflect' does not depend on any axioms
+'Arena.reflect_add' depends on axioms: [propext, Quot.sound]
+'Arena.ColdCol.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ColdCol.not_explosive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.HotRows' does not depend on any axioms
+'Arena.HotCols' does not depend on any axioms
+'Arena.hot_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.hot_explosive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.high_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.hasColdRow' does not depend on any axioms
+'Arena.hasColdRow_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.allHigh' does not depend on any axioms
+'Arena.allHigh_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.hasColdLine' depends on axioms: [propext, Classical.choice]
+'Arena.hasColdLine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.classifyHigh' depends on axioms: [propext, Classical.choice]
+'Arena.classifyHigh_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.classifyHigh_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.classifyHigh_total_on_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Box' does not depend on any axioms
+'Arena.Rim' does not depend on any axioms
+'Arena.box_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.rim_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Plateau' does not depend on any axioms
+'Arena.Deep' does not depend on any axioms
+'Arena.Plateau.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Deep.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.low_on_rim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.deep_rim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.simultaneous_collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ConeMachine.site' does not depend on any axioms
+'Arena.ConeMachine.bg_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ConeMachine.bg_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ConeMachine.period_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ConeMachine.radius_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ConeMachine.seed_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ConeMachine.Grid' does not depend on any axioms
+'Arena.ConeMachine.size' does not depend on any axioms
+'Arena.ConeMachine.make' does not depend on any axioms
+'Arena.ConeMachine.read' depends on axioms: [propext, Classical.choice]
+'Arena.ConeMachine.read_make' depends on axioms: [propext, Classical.choice]
+'Arena.ConeMachine.make_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ConeMachine.read_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ConeMachine.repair' does not depend on any axioms
+'Arena.ConeMachine.initial' depends on axioms: [propext, Classical.choice]
+'Arena.ConeMachine.evolve' depends on axioms: [propext, Classical.choice]
+'Arena.ConeMachine.grid' depends on axioms: [propext, Classical.choice]
+'Arena.ConeMachine.initial_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ConeMachine.evolve_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ConeMachine.grid_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ConeMachine.read_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ConeMachine.checkCell' depends on axioms: [propext, Classical.choice]
+'Arena.ConeMachine.trial' depends on axioms: [propext, Classical.choice]
+'Arena.ConeMachine.trial_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ConeMachine.trial_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ConeMachine.coneTrial_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ConeInput' does not depend on any axioms
+'Arena.coneTrial_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.squareTrial' depends on axioms: [propext, Classical.choice]
+'Arena.squareTrial_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.squareTrial_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.primitive_cone_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.target_by_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.testPeriod' depends on axioms: [propext, Classical.choice]
+'Arena.testPeriod_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.cone' depends on axioms: [propext, Classical.choice]
+'Arena.cone_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.cone_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.axialSites' does not depend on any axioms
+'Arena.axial_mem' depends on axioms: [propext]
+'Arena.coneTrial' depends on axioms: [propext, Classical.choice]
+'Arena.coneTrial_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.coneTrial_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.gap_iff_trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.cone_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.failed_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Site' does not depend on any axioms
+'Arena.Field' does not depend on any axioms
+'Arena.O' does not depend on any axioms
+'Arena.E' does not depend on any axioms
+'Arena.W' does not depend on any axioms
+'Arena.N' does not depend on any axioms
+'Arena.S' does not depend on any axioms
+'Arena.incoming' does not depend on any axioms
+'Arena.enabled' does not depend on any axioms
+'Arena.step' does not depend on any axioms
+'Arena.count' does not depend on any axioms
+'Arena.Stabilizer' does not depend on any axioms
+'Arena.InfiniteAt' does not depend on any axioms
+'Arena.Explodes' does not depend on any axioms
+'Arena.add' does not depend on any axioms
+'Arena.Explosive' does not depend on any axioms
+'Arena.Stable' does not depend on any axioms
+'Arena.incoming_mono' does not depend on any axioms
+'Arena.count_succ_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.count_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.step_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.least_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.site_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.bound_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.propagates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Odometer' does not depend on any axioms
+'Arena.odometer_of_not_explodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.no_explosion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.explodes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Odometer.le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Odometer.has_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.levine_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.width_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.height_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.sample_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.cold_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.high_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.classifyHigh_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Covered' depends on axioms: [propext, Classical.choice]
+'Arena.highBit' depends on axioms: [propext, Classical.choice]
+'Arena.highBit_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.covered_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.covered_decider' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.coverage_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.completeUsing' depends on axioms: [propext, Classical.choice]
+'Arena.residual_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.shift' does not depend on any axioms
+'Arena.Period' does not depend on any axioms
+'Arena.shift_O' depends on axioms: [propext]
+'Arena.O_shift' depends on axioms: [propext]
+'Arena.shift_assoc' depends on axioms: [propext]
+'Arena.shift_comm' depends on axioms: [propext]
+'Arena.radius_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.radius_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.period_zero' depends on axioms: [propext]
+'Arena.Period.plus' depends on axioms: [propext]
+'Arena.Axial.period' does not depend on any axioms
+'Arena.Axial.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.shift_inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.stab_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.min_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Regular' does not depend on any axioms
+'Arena.Envelope' does not depend on any axioms
+'Arena.exists_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Envelope.le' depends on axioms: [propext]
+'Arena.Envelope.bounded' depends on axioms: [propext]
+'Arena.Envelope.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Envelope.stabilizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Signed' does not depend on any axioms
+'Arena.Interior' does not depend on any axioms
+'Arena.LocalPatch' does not depend on any axioms
+'Arena.Realized' does not depend on any axioms
+'Arena.finite_signed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Realized.local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.patch_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.plane_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.all_patches_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.planes_alone_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.labelScale' does not depend on any axioms
+'Arena.dirRadius' does not depend on any axioms
+'Arena.Offers.deslack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.boxSize' does not depend on any axioms
+'Arena.normSq' does not depend on any axioms
+'Arena.offset' does not depend on any axioms
+'Arena.localRange' does not depend on any axioms
+'Arena.fortRadius' does not depend on any axioms
+'Arena.far_fort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Fort.translated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.negativePeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.HalfFort.avoids_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.passesForts' does not depend on any axioms
+'Arena.passesForts_iff_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.passesForts_iff_normals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.passesForts_iff_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.passesForts_iff_activates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.fortTest' depends on axioms: [propext, Classical.choice]
+'Arena.fortBound' does not depend on any axioms
+'Arena.fortTest_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.passesForts_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.fortTest_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Region' does not depend on any axioms
+'Arena.outside' does not depend on any axioms
+'Arena.Fort' does not depend on any axioms
+'Arena.HitsAll' does not depend on any axioms
+'Arena.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Activates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.binary_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.binary_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Fort.avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.activates_iff_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.moveBy' does not depend on any axioms
+'Arena.fortSquare' does not depend on any axioms
+'Arena.mem_fortSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.fourMoves' does not depend on any axioms
+'Arena.testSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.testSquare_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.testSquare_activates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.testSquare_iff_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.OscillationBound' does not depend on any axioms
+'Arena.min_fort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.toll_zero_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.HitsAll.oscillation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.testSquare_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.OscillationBound.gradient' does not depend on any axioms
+'Arena.OscillationBound.explosive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.OscillationBound.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.OscillationBound.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.certifiedSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.certifiedSquare_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.projection' does not depend on any axioms
+'Arena.HalfFort' does not depend on any axioms
+'Arena.badEdge' does not depend on any axioms
+'Arena.Offers' does not depend on any axioms
+'Arena.projection_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.projection_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.HalfFort.offers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Offers.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Offers.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.residuesBox' does not depend on any axioms
+'Arena.repOf' does not depend on any axioms
+'Arena.repOf_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.missing_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.offerLimit' does not depend on any axioms
+'Arena.Offers.halfFort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.labelTables' does not depend on any axioms
+'Arena.table_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.periodicLabels' does not depend on any axioms
+'Arena.periodicLabels_axial' depends on axioms: [propext]
+'Arena.inspectOffers' does not depend on any axioms
+'Arena.inspectOffers_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.hasHalfFort' does not depend on any axioms
+'Arena.hasHalfFort_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Input' does not depend on any axioms
+'Arena.width' does not depend on any axioms
+'Arena.height' does not depend on any axioms
+'Arena.residue' does not depend on any axioms
+'Arena.background' depends on axioms: [propext, Classical.choice]
+'Arena.Axial' does not depend on any axioms
+'Arena.RankTwo' does not depend on any axioms
+'Arena.background_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.background_axial' depends on axioms: [propext, Classical.choice]
+'Arena.axial_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.background_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.determinant' does not depend on any axioms
+'Arena.basis_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.residue_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.residue_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Axial.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.sample' does not depend on any axioms
+'Arena.decode_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.full_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Adj.ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.transfer_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Survives.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.transfer_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.deposit' does not depend on any axioms
+'Arena.price' does not depend on any axioms
+'Arena.deposit_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.transfer_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.explosive_iff_some_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.deposit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.deposit_outside' depends on axioms: [propext]
+'Arena.bounded_of_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.gradient_of_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.explosive_iff_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.NegativeChecks.single_false_at_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.NegativeChecks.single_shortcut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.NegativeChecks.finite_height_cheat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.NegativeChecks.finite_height_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ColdRepresentative' does not depend on any axioms
+'Arena.ColdRepresentative.no_explosion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.normalize_cold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.coldCheck' does not depend on any axioms
+'Arena.coldCheck_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.coldTest' depends on axioms: [propext, Classical.choice]
+'Arena.coldTest_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.screen' depends on axioms: [propext, Classical.choice]
+'Arena.screen_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.screen_none_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.relax' does not depend on any axioms
+'Arena.Majorant' does not depend on any axioms
+'Arena.LeastMajorant' does not depend on any axioms
+'Arena.relax_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.relax_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.relax_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.least_obstacle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.obstacle_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.least_unique' depends on axioms: [Quot.sound]
+'Arena.least_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.pin' does not depend on any axioms
+'Arena.pin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.pin_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.pin_successive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.reaches_iff_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.pyramid' does not depend on any axioms
+'Arena.pyramid_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Encloses' does not depend on any axioms
+'Arena.pyramid_encloses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Encloses.improve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Encloses.no_explosion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.pyramid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.encloses_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ring_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.gapCost' does not depend on any axioms
+'Arena.gapCost_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.gap_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.gap_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.localFloorCost' does not depend on any axioms
+'Arena.regularGradient' does not depend on any axioms
+'Arena.Lipschitz' does not depend on any axioms
+'Arena.Regular.lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Growth' does not depend on any axioms
+'Arena.BoundedField' does not depend on any axioms
+'Arena.RegularGrowth' does not depend on any axioms
+'Arena.returnCost' does not depend on any axioms
+'Arena.Envelope.return_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.regular_to_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.regular_to_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Represents' does not depend on any axioms
+'Arena.FortRepresentative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Axial.incomes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.residualTable' does not depend on any axioms
+'Arena.residual_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Represents.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Represents.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.goodRepresentative' does not depend on any axioms
+'Arena.goodRepresentative_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.representativeTest' does not depend on any axioms
+'Arena.representativeTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.FortRepresentative.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.pointTest' depends on axioms: [propext, Classical.choice]
+'Arena.pointTest_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.pointTest_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.oscillation_iff_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.FullFront' does not depend on any axioms
+'Arena.FullFront.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.finite_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.ring_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.one_site_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.one_pin_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Single.cone_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Single.site_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Single.TestData' does not depend on any axioms
+'Arena.Single.test' depends on axioms: [propext, Classical.choice]
+'Arena.Single.test_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Single.test_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Single.run' depends on axioms: [propext, Classical.choice]
+'Arena.Single.run_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Single.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Single.effective_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.DecidesLevine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.LevineProblem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.target_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.target_by_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.target_by_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.executable_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.solution_has_single_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.plus' does not depend on any axioms
+'Arena.Torus.state' does not depend on any axioms
+'Arena.Torus.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.stable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.step_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.clocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.infinite_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.explosion_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.odometer_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.count_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.state_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.periodic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.cells' does not depend on any axioms
+'Arena.Torus.horizon' does not depend on any axioms
+'Arena.Torus.horizon_eq' depends on axioms: [propext, Quot.sound]
+'Arena.Torus.horizon_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.raw' depends on axioms: [propext, Classical.choice]
+'Arena.Torus.raw_axial' depends on axioms: [propext, Classical.choice]
+'Arena.Torus.raw_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.raw_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.count_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.state_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.state_zero' depends on axioms: [propext, Quot.sound]
+'Arena.Torus.state_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.cycle_explodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.decode_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.atRest' depends on axioms: [propext, Classical.choice]
+'Arena.Torus.atRest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.advance' depends on axioms: [propext, Classical.choice]
+'Arena.Torus.advance_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.reduce_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.reduce_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.infinite_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.explodes_of_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.pointwise_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.reduced_odometer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.deposit_plus' depends on axioms: [propext, Quot.sound]
+'Arena.Torus.pc_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.pc_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.raw_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.advance_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.normalized' depends on axioms: [propext, Classical.choice]
+'Arena.Torus.normalized_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.normalized_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.atRest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.horizon_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.terminal' depends on axioms: [propext, Classical.choice]
+'Arena.Torus.terminal_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.advance_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.terminal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.terminal_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.terminal_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.Query' does not depend on any axioms
+'Arena.Torus.DecidesPC' does not depend on any axioms
+'Arena.Torus.PCProblem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.pc_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.liftPC' depends on axioms: [propext, Classical.choice]
+'Arena.Torus.liftPC_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.liftPC_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.restrictPC' depends on axioms: [propext, Classical.choice]
+'Arena.Torus.restrictPC_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.restrictPC_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.pc_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.pc_by_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Torus.pc_by_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Adj' does not depend on any axioms
+'Arena.Adj.symm' depends on axioms: [propext]
+'Arena.Adj.le_incoming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.radius' does not depend on any axioms
+'Arena.closer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.toll' does not depend on any axioms
+'Arena.toll_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.toll_step' does not depend on any axioms
+'Arena.to_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.positive_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.visits_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.visits_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.visits_le_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.sent' does not depend on any axioms
+'Arena.topple' does not depend on any axioms
+'Arena.chips' does not depend on any axioms
+'Arena.Legal' does not depend on any axioms
+'Arena.incoming_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Legal.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Legal.can_topple_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Legal.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Legal.le_count_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.dependencies' does not depend on any axioms
+'Arena.realize_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.words_iff_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.word_threshold_iff_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.WordInfiniteAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.WordExplodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.WordExplosive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.wordInfiniteAt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.wordExplodes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.wordExplosive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.visits_le_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Legal.of_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Legal.persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Legal.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.History' does not depend on any axioms
+'Arena.History.Fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.History.Cofinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.History.prefix_mono' depends on axioms: [propext]
+'Arena.History.visits_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.History.fair_iff_cofinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.History.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.History.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.History.infiniteAt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.History.explodes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.sweep' does not depend on any axioms
+'Arena.sweep_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.scanSquare' does not depend on any axioms
+'Arena.mem_scanSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.sweeps' does not depend on any axioms
+'Arena.sweeps_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.squareHistory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.squareHistory_fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.fair_histories_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.explodes_iff_every_fair_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Odometer.eventually_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.fair_history_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Testing RadiusCheck
+'Arena.Bank.radius_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arena.Slope.articleRadius_eq' depends on axioms: [propext, Classical.choice]
+Testing WorkedExample
+Testing IndexChecks
+Arena.Alt.Face.cylTest_iff {f : Arena.Alt.Face} {b : Arena.Field} {D : ℕ} (per : Arena.Axial b f.p f.q) :
+  f.cylTest b D = true ↔ Arena.Slope.CylGradient b f.T D
+Arena.Alt.Face.doubleTest_positive {f : Arena.Alt.Face} (b : Arena.Field) (hi : Bool) (hm : 0 < f.m) :
+  f.doubleTest b hi = true
+Arena.Alt.Face.doubleTest_sound {f : Arena.Alt.Face} {b : Arena.Field} {hi : Bool} (D : ℕ) (per : Arena.Axial b f.p f.q)
+  (yes : f.doubleTest b hi = true) :
+  0 < f.m ∨ f.m = 0 ∧ ∃ c, if hi = true then c.right < c.den * f.hi else c.den * f.lo < c.left
+Arena.Alt.Face.doubleTest_zero {f : Arena.Alt.Face} {b : Arena.Field} {D₀ : ℕ} {n k m d : ℤ} {hi : Bool}
+  (per : Arena.Axial b f.p f.q) (stable : Arena.Stable b) (grad : Arena.GradientBound b D₀) (hm : f.m = 0)
+  (upper : Arena.Slope.TopRate b f.p f.q f.t n k) (lower : Arena.Slope.TopRate b f.p f.q (Arena.Point.neg f.t) m d)
+  (high : n ≤ k * f.hi) (low : m ≤ d * -f.lo) (strict : if hi = true then n < k * f.hi else m < d * -f.lo) :
+  f.doubleTest b hi = true
+Arena.Alt.Face.faceTest_positive {f : Arena.Alt.Face} {b : Arena.Field} {D : ℕ} (per : Arena.Axial b f.p f.q)
+  (hm : 0 < f.m) (no : ∀ (c : f.Rates b D), ¬f.Violation c) : f.faceTest b D = true
+Arena.Alt.Face.faceTest_sound {f : Arena.Alt.Face} {b : Arena.Field} {D : ℕ} (per : Arena.Axial b f.p f.q)
+  (yes : f.faceTest b D = true) : Arena.Point.Checked b D f
+Arena.Alt.Face.faceTest_zero {f : Arena.Alt.Face} {b : Arena.Field} {D D₀ : ℕ} {n k m d : ℤ}
+  (per : Arena.Axial b f.p f.q) (stable : Arena.Stable b) (grad : Arena.GradientBound b D₀) (hm : f.m = 0)
+  (upper : Arena.Slope.TopRate b f.p f.q f.t n k) (lower : Arena.Slope.TopRate b f.p f.q (Arena.Point.neg f.t) m d)
+  (high : n ≤ k * f.hi) (low : m ≤ d * -f.lo)
+  (no : ∀ (c : f.Rates b D), c.right * k = n * c.den → c.left * d = -m * c.den → ¬f.Violation c) : f.faceTest b D = true
+Arena.Alt.Face.jumpTest_complete {f : Arena.Alt.Face} {b : Arena.Field} {D : ℕ} {m : ℤ} {w : Arena.Site}
+  (per : Arena.Axial b f.p f.q) (grad : Arena.Slope.CylGradient b f.T D) (jump : f.Jump b w m) :
+  f.jumpTest b D w m = true
+Arena.Alt.Face.jumpTest_sound {f : Arena.Alt.Face} {b : Arena.Field} {D : ℕ} {m : ℤ} {w : Arena.Site}
+  (per : Arena.Axial b f.p f.q) (yes : f.jumpTest b D w m = true) : f.Jump b w m
+Arena.Alt.Face.pairLimit_complete {f : Arena.Alt.Face} {b : Arena.Field} {n : ℤ} {x y : Arena.Site}
+  (per : Arena.Axial b f.p f.q)
+  (all : ∀ (h : Arena.Signed), Arena.Slope.Physical b h → Arena.Slope.Cyl f.T h → h y - h x ≤ n) (D : ℕ) :
+  f.pairLimit b D x y n = true
+Arena.Alt.Face.pairLimit_sound {f : Arena.Alt.Face} {b : Arena.Field} {h : Arena.Signed} {D : ℕ} {n : ℤ}
+  {x y : Arena.Site} (per : Arena.Axial b f.p f.q) (yes : f.pairLimit b D x y n = true) (ph : Arena.Slope.Physical b h)
+  (cy : Arena.Slope.Cyl f.T h) (sl : Arena.Slope.SlopeBound h D) : h y - h x ≤ n
+Arena.Alt.Face.testBand_complete {f : Arena.Alt.Face} {b : Arena.Field} {D : ℕ} {k : ℤ} {G : Arena.Signed}
+  (per : Arena.Axial b f.p f.q) (hk : 0 < k) (h : f.BandD b D fun x => Arena.Alt.Face.ceil k (G x)) (e : ℤ) :
+  f.testBand b D k e G = true
+Arena.Alt.Face.testBand_sound {f : Arena.Alt.Face} {b : Arena.Field} {D : ℕ} {k e : ℤ} {G : Arena.Signed}
+  (per : Arena.Axial b f.p f.q) (hk : 0 < k) (ag : Arena.Slope.Affine f.p f.q (Arena.Slope.times e f.indexY) G)
+  (yes : f.testBand b D k e G = true) : f.BandLocal b fun x => Arena.Alt.Face.ceil k (G x)
+Arena.Alt.Face.violationD_of_falls (f : Arena.Alt.Face) {b : Arena.Field} {D C κ : ℕ} (per : Arena.Axial b f.p f.q)
+  (c : f.Rates b D) (drop : f.Falls b D C κ) : f.ViolationD c
+Arena.Alt.Face.violation_of_falls (f : Arena.Alt.Face) {b : Arena.Field} {D C κ : ℕ} (per : Arena.Axial b f.p f.q)
+  (c : f.Rates b D) (drop : f.Falls b D C κ) : f.Violation c
+Arena.Alt.Face.windowTest_complete {b : Arena.Field} {f : Arena.Alt.Face} {g h : Arena.Signed} {D B : ℕ}
+  (per : Arena.Axial b f.p f.q) (pat : f.Patch b D (f.collar ↑B) g h) : f.windowTest b D B g = true
+Arena.Alt.Face.windowTest_sound {b : Arena.Field} {f : Arena.Alt.Face} {g : Arena.Signed} {D B : ℕ}
+  (per : Arena.Axial b f.p f.q) (cy : Arena.Slope.Cyl f.T g) (ok : f.windowTest b D B g = true) :
+  ∃ h, Arena.Slope.Physical b h ∧ Arena.Slope.Cyl f.T h ∧ ∀ (x : Arena.Site), (f.Y x).natAbs ≤ B → h x = g x
+Arena.Alt.Game.common_region {I E : Type} {g : Arena.Alt.Game I E} {d : I → E → Arena.Site} (pl : g.Planar d)
+  (absent : g.NoTotal d) :
+  ∃ A,
+    (∃ i, A i) ∧ (g.NoPartial d → ∀ (i : I), A i) ∧ ∀ (q : Arena.Site), 0 < q.1 → ∃ R, g.Response A R ∧ g.Positive d q R
+Arena.Alt.Game.confined {I E : Type} {g : Arena.Alt.Game I E} {d : I → E → Arena.Site} (plan : g.Planar d)
+  (absent : g.NoTotal d) : ∃ A, (∃ i, A i) ∧ (g.NoPartial d → ∀ (i : I), A i) ∧ ∃ B, ∀ (i : I), A i → g.Confined d B i
+Arena.Alt.Game.confined_uniform {I E : Type} {g : Arena.Alt.Game I E} {d : I → E → Arena.Site} {C : ℕ}
+  (plan : g.Planar d) (absent : g.NoTotal d) (hC : ∀ (i : I) (e : E), Arena.radius (d i e) ≤ C) :
+  ∃ A, (∃ i, A i) ∧ (g.NoPartial d → ∀ (i : I), A i) ∧ ∀ (i : I), A i → g.Confined d (g.halfWidth C) i
+Arena.Alt.Game.scalar {I E : Type} (g : Arena.Alt.Game I E) (a : I → E → ℤ) :
+  ∃ X p v, g.slow X a p ∧ g.fast (fun i => ¬X i) a (↑g.scale) v
+Arena.Alt.Radius.Data.gap {A : Arena.Site → Prop} {Pair : Arena.Site → Arena.Site → Prop} {L C : ℕ} {x u : Arena.Site}
+  (g : Arena.Alt.Radius.Data A Pair L C) (hx : A x) (hu : 0 < u.1) (big : Arena.Alt.Radius.band L C u.1 < x.1) :
+  x.1 ≤ ↑(Arena.determinant x u).natAbs * Arena.Alt.Radius.band L C u.1
+Arena.Alt.Radius.Data.hull {A : Arena.Site → Prop} {Pair : Arena.Site → Arena.Site → Prop} {L C : ℕ}
+  {x z u : Arena.Site} {s : ℤ} (g : Arena.Alt.Radius.Data A Pair L C) (hx : A x) (hz : A z)
+  (box : Arena.Slope.Within z (L * C + C)) (hX : 0 < x.1) (hm : 0 < u.1) (hd : 0 < s * Arena.determinant x z)
+  (wide : x.1 ≤ 2 * ↑(L * C + C) * (s * Arena.determinant x z)) (hq : 0 ≤ s * Arena.determinant x u)
+  (tiny : ↑(Arena.Alt.Radius.precision L C) * (s * Arena.determinant x u) < x.1) (long : 2 * ↑L * u.1 ≤ x.1) : False
+Arena.Alt.Trace.Challenge.enumerate {b a : Arena.Field} {xs : Arena.Finite.Table} {H g h : Arena.Signed}
+  {L : List Arena.Pinned.Panel} {p q P Q D k N A r : ℕ} {ns V ms : List Arena.Site} {cs : List Arena.Alt.Trace.RayCode}
+  {l : Arena.Pinned.Selection} (ch : Arena.Alt.Trace.Challenge b p q xs a H L cs g h) (per : Arena.Axial b p q)
+  (stable : Arena.Stable b) (setup : Arena.Finite.Setup b p q xs a V k H N cs A ns P Q D L ms r)
+  (mem : l ∈ Arena.Pinned.options ns P Q D L)
+  (lim :
+    Arena.Alt.Trace.Restricted H (Arena.Alt.Trace.base H (Arena.Pinned.plainList l)) h A
+      (Arena.Alt.Trace.rays p q cs)) :
+  ∃ t ∈ Arena.Alt.Trace.maskTables ns P Q D A (Arena.Alt.Trace.rays p q cs),
+    have bits := Arena.Pinned.trial p q cs A ns P Q D H l t;
+    (Arena.Alt.Trace.Exterior fun x =>
+        Arena.Alt.Trace.marked H bits x =
+          max (Arena.Alt.Trace.marked H (Arena.Alt.Trace.base H (Arena.Pinned.plainList l)) x) (h x)) ∧
+      ∀ (B : ℕ),
+        Arena.Alt.Trace.tryMatch b p q cs B ns V P Q D A H (Arena.Alt.Trace.base H (Arena.Pinned.plainList l)) bits =
+          true
+Arena.Alt.Trace.Coded.glue {b : Arena.Field} {p q P Q D J K L : ℕ} {cs : List Arena.Alt.Trace.RayCode}
+  {ns V : List Arena.Site} {H F : Arena.Signed} {base : Arena.Region} (code : Arena.Alt.Trace.Coded p q V cs)
+  (per : Arena.Axial b p q) (pl : Arena.Point.HasPlane V) (grad : Arena.GradientBound b J)
+  (near : Arena.Pinned.NearHull p q V F K) (ph : Arena.Alt.Trace.Phases b p q J V F) (hp : 0 < P) (hq : 0 < Q)
+  (s : Arena.Alt.Trace.ShapeData ns (Arena.Pinned.lifted p q V) P Q D L H) (u : Arena.Finite.Uniform ns P Q D base)
+  (loc : Arena.Slope.Local b F) (tail : Arena.Alt.Trace.Exterior fun x => F x = Arena.Alt.Trace.marked H base x)
+  (A : ℕ) :
+  ∃ M,
+    ∀ B ≥ M,
+      ∀ (bits : Arena.Region),
+        Arena.Alt.Trace.Profile ns P Q D A (Arena.Alt.Trace.rays p q cs) bits →
+          Arena.Alt.Trace.Adds base bits A (Arena.Alt.Trace.rays p q cs) →
+            Arena.Alt.Trace.tryMatch b p q cs B ns (Arena.Pinned.lifted p q V) P Q D A H base bits = true →
+              ∃ U, Arena.Slope.Local b U ∧ Arena.Alt.Trace.Exterior fun x => U x = Arena.Alt.Trace.marked H bits x
+Arena.Alt.Trace.Coded.masks {b : Arena.Field} {p q P Q D J K L : ℕ} {cs : List Arena.Alt.Trace.RayCode}
+  {ns V : List Arena.Site} {H F : Arena.Signed} {base : Arena.Region} (code : Arena.Alt.Trace.Coded p q V cs)
+  (per : Arena.Axial b p q) (pl : Arena.Point.HasPlane V) (grad : Arena.GradientBound b J)
+  (near : Arena.Pinned.NearHull p q V F K) (ph : Arena.Alt.Trace.Phases b p q J V F) (hp : 0 < P) (hq : 0 < Q)
+  (s : Arena.Alt.Trace.ShapeData ns (Arena.Pinned.lifted p q V) P Q D L H) (u : Arena.Finite.Uniform ns P Q D base)
+  (loc : Arena.Slope.Local b F) (tail : Arena.Alt.Trace.Exterior fun x => F x = Arena.Alt.Trace.marked H base x)
+  (A : ℕ) :
+  ∃ M,
+    ∀ B ≥ M,
+      ∀ (t : Arena.Finite.Table),
+        have bits := Arena.Alt.Trace.mask ns P Q D A (Arena.Alt.Trace.rays p q cs) base t;
+        Arena.Alt.Trace.tryMatch b p q cs B ns (Arena.Pinned.lifted p q V) P Q D A H base bits = true →
+          ∃ U, Arena.Slope.Local b U ∧ Arena.Alt.Trace.Exterior fun x => U x = Arena.Alt.Trace.marked H bits x
+Arena.Alt.Trace.FanRays.coverLow {p q A L N : ℕ} {xs rs : Arena.Alt.Trace.Rays} {V : List Arena.Site} {H : Arena.Signed}
+  (fan : Arena.Alt.Trace.FanRays p q V rs) (hp : 0 < p) (hq : 0 < q) (pl : Arena.Point.HasPlane V)
+  (near : Arena.Pinned.NearHull p q V H L)
+  (mem :
+    ∀ (f : Arena.Point.Face) (g : Arena.Alt.Face) (v : Arena.Site) (hi : Bool),
+      Arena.Point.OnGrid p q f →
+        Arena.Alt.Trace.SmallFace f →
+          Arena.Alt.Trace.SmallFace g →
+            Arena.Point.Vertex V f g v hi → (Arena.Point.faceAxis g !hi, Arena.Point.faceAxis f hi) ∈ xs)
+  (le : N ≤ A) : Arena.Finite.CoverLow H xs N rs A
+Arena.Alt.Trace.Ready.use_window {b : Arena.Field} {F V : Arena.Signed} {vs : List Arena.Site} {k : ℕ}
+  {f : Arena.Alt.Face} {hi : Bool} (h : Arena.Alt.Trace.Ready b vs F f hi) (pk : 0 < k)
+  (ag : Arena.Alt.Trace.Along F V (Arena.Slope.times (↑k) f.T))
+  (traceV : Arena.Alt.Trace.OnBands F V f.T (Arena.Point.faceAxis f hi)) (A : ℕ) :
+  ∃ M,
+    ∀ B ≥ M,
+      ∀ (Q W : Arena.Signed),
+        Arena.Alt.Trace.OnBands Q W f.T (Arena.Point.faceAxis f hi) →
+          (∀ (x : Arena.Site), A < (Arena.projection (Arena.Point.faceAxis f hi) x).natAbs → W x = V x) →
+            (∃ G, Arena.Slope.Physical b G ∧ Arena.Slope.Cyl f.T G ∧ f.Window B V W G) →
+              Arena.Alt.Trace.Coast F Q f.T (Arena.Point.faceAxis f hi) ∧
+                Arena.Alt.Trace.Auxiliary b F Q f.T (Arena.Point.faceAxis f hi)
+Arena.Alt.Trace.capped_counterexample {b c a : Arena.Field} {xs : List (Arena.Site × ℕ)} {f H : Arena.Signed} {p q : ℕ}
+  (phase : Arena.Point.PhaseData b c p q f) (af : Arena.Slope.Affine p q Arena.O f) (rec' : Arena.Point.Recurrent c)
+  (low : Arena.Slope.Upper fun x => -H x)
+  (bad : ∃ h, Arena.Slope.Physical b h ∧ Arena.Finite.Capped (Arena.Finite.sources xs) a h ∧ ∃ x, H x < h x) :
+  ∃ h, Arena.Alt.Trace.Breach b xs a f H h
+Arena.Alt.Trace.challenge {b a : Arena.Field} {xs : Arena.Finite.Table} {H : Arena.Signed} {L : List Arena.Pinned.Panel}
+  {p q J P Q D k N A r : ℕ} {ns V ms : List Arena.Site} {cs : List Arena.Alt.Trace.RayCode} (hp : 0 < p) (hq : 0 < q)
+  (per : Arena.Axial b p q) (stable : Arena.Stable b) (grad : Arena.GradientBound b J)
+  (setup : Arena.Finite.Setup b p q xs a V k H N cs A ns P Q D L ms r) (gate : Arena.Finite.Gate b p q cs L)
+  (poss : Arena.Finite.PinPossible b xs a) : ∃ g h, Arena.Alt.Trace.Challenge b p q xs a H L cs g h
+Arena.Alt.Trace.enumerate {ns V : List Arena.Site} {rs : Arena.Alt.Trace.Rays} {P Q D A L : ℕ} {base : Arena.Region}
+  {H f h : Arena.Signed} {b : Arena.Field} (hp : 0 < P) (hq : 0 < Q) (s : Arena.Alt.Trace.ShapeData ns V P Q D L H)
+  (u : Arena.Finite.Uniform ns P Q D base) (tails : Arena.Alt.Trace.Tails b f h)
+  (spec : Arena.Alt.Trace.AdmissibleRays b f V rs) (one : ∀ (x : Arena.Site), h x ≤ H x + 1)
+  (lim : Arena.Alt.Trace.Restricted H base h A rs) :
+  ∃ t ∈ Arena.Alt.Trace.maskTables ns P Q D A rs,
+    Arena.Alt.Trace.Exterior fun x =>
+      Arena.Alt.Trace.marked H (Arena.Alt.Trace.mask ns P Q D A rs base t) x =
+        max (Arena.Alt.Trace.marked H base x) (h x)
+Arena.Alt.Trace.flatTest_complete {b : Arena.Field} {p q : ℕ} {i : Arena.Site} (hp : 0 < p) (hq : 0 < q)
+  (per : Arena.Axial b p q) (ne : i ≠ Arena.O)
+  (bound : ∀ (v : Arena.Site), Arena.Slope.Linked b p q v → Arena.Slope.dot v i ≤ 0) :
+  Arena.Alt.Trace.flatTest b p q i = true
+Arena.Alt.Trace.flatTest_sound {b : Arena.Field} {p q D : ℕ} {i : Arena.Site} (hp : 0 < p) (hq : 0 < q)
+  (per : Arena.Axial b p q) (stable : Arena.Stable b) (grad : Arena.GradientBound b D)
+  (yes : Arena.Alt.Trace.flatTest b p q i = true) :
+  ∃ f c, Arena.Slope.Affine p q Arena.O f ∧ Arena.Point.PhaseData b c p q f ∧ Arena.Point.Recurrent c
+Arena.Alt.Trace.lane_constant {ns V : List Arena.Site} {rs : Arena.Alt.Trace.Rays} {P Q D L : ℕ} {base : Arena.Region}
+  {r : Arena.Site × Arena.Site} {H f h : Arena.Signed} {b : Arena.Field} (hp : 0 < P) (hq : 0 < Q)
+  (s : Arena.Alt.Trace.ShapeData ns V P Q D L H) (u : Arena.Finite.Uniform ns P Q D base)
+  (tails : Arena.Alt.Trace.Tails b f h) (A : ℕ) (spec : Arena.Alt.Trace.RaySpec b f V r.1 r.2) (mem : r ∈ rs) :
+  ∃ R,
+    ∀ (x y : Arena.Site),
+      R < Arena.radius x →
+        R < Arena.radius y →
+          Arena.Alt.Same (Arena.Alt.Trace.names ns rs) (Arena.Alt.Trace.period P Q rs) (Arena.Alt.Trace.period P Q rs)
+              (Arena.Alt.Trace.depth D A) x y →
+            Arena.Alt.Trace.Lane r.1 r.2 A x → Arena.Alt.Trace.added H base h x = Arena.Alt.Trace.added H base h y
+Arena.Alt.Trace.matchTest_extract {ns V : List Arena.Site} {rs : Arena.Alt.Trace.Rays} {P Q D A L d B : ℕ}
+  {base bits : Arena.Region} {H : Arena.Signed} {b : Arena.Field} {f : Arena.Alt.Face} (hp : 0 < P) (hq : 0 < Q)
+  (s : Arena.Alt.Trace.ShapeData ns V P Q D L H) (u : Arena.Finite.Uniform ns P Q D base)
+  (v : Arena.Alt.Trace.Profile ns P Q D A rs bits) (per : Arena.Axial b f.p f.q) (zero : Arena.Alt.Trace.Null V f.T)
+  (yes : Arena.Alt.Trace.matchTest f b d B ns V P Q D A rs H base bits = true) :
+  ∃ G,
+    Arena.Slope.Physical b G ∧
+      Arena.Slope.Cyl f.T G ∧
+        f.Window B (Arena.Alt.Trace.maskTrace ns V P Q D A rs H base f.T)
+          (Arena.Alt.Trace.maskTrace ns V P Q D A rs H bits f.T) G
+Arena.Alt.Trace.primitive {b : Arena.Field} {u c : Arena.Signed} {X Y : Arena.Site} {B k : ℕ} (per : Arena.Period b X)
+  (cap : Arena.Slope.Cyl X c) (hu : Arena.Alt.Trace.Rigid b c u) (pk : 0 < k)
+  (repeat' : Arena.Slope.Cyl (Arena.Slope.times (↑k) X) u) (orth : Arena.projection Y X = 0)
+  (det : Arena.determinant Y X ≠ 0)
+  (tails : ∀ (x : Arena.Site), B < (Arena.projection Y x).natAbs → u (Arena.shift x X) = u x) : Arena.Slope.Cyl X u
+Arena.Alt.approximate {I : Type} (xs : List I) (A : I → ℤ) {N : ℤ} {r : ℕ} (hN : 0 < N) (hr : 0 < r) :
+  ∃ d a, 0 < d ∧ d ≤ ↑(r ^ xs.length) ∧ ∀ i ∈ xs, Arena.Alt.Near N (↑r) d (A i) (a i)
+Arena.Alt.atlas_for_list {b : Arena.Field} {p q : ℕ} (hp : 0 < p) (hq : 0 < q) (per : Arena.Axial b p q)
+  (hb : Arena.Stable b) (xs : List (Arena.Site × ℕ)) (S : List Arena.Site) {u : Arena.Field}
+  (hu : Arena.Stabilizer (Arena.deposit b xs) u) :
+  ∃ ns P Q D C v,
+    0 < P ∧ 0 < Q ∧ Arena.Alt.Atlas ns P Q D v ∧ Arena.Stabilizer (Arena.deposit b xs) v ∧ ∀ x ∈ S, v x = u x + C
+Arena.Alt.repair_all {b : Arena.Field} {p q : ℕ} (hp : 0 < p) (hq : 0 < q) (per : Arena.Axial b p q)
+  (hb : Arena.Stable b) : Arena.Alt.Repair b
+Arena.Alt.repair_controlled {b : Arena.Field} {p q D : ℕ} (hp : 0 < p) (hq : 0 < q) (per : Arena.Axial b p q)
+  (hb : Arena.Stable b) (ctl : Arena.Point.Controlled b D) : Arena.Alt.Repair b
+Arena.Alt.repair_recurrent {b : Arena.Field} {p q : ℕ} (hp : 0 < p) (hq : 0 < q) (per : Arena.Axial b p q)
+  (hb : Arena.Stable b) (rec' : Arena.Point.Recurrent b) : Arena.Alt.Repair b
+Arena.Alt.solve_complete {a : Arena.Input} (he : Arena.Explosive (Arena.background a)) : Arena.Alt.solve a = true
+Arena.Alt.solve_iff (a : Arena.Input) : Arena.Alt.solve a = true ↔ Arena.Explosive (Arena.background a)
+Arena.Alt.solve_sound {a : Arena.Input} (yes : Arena.Alt.solve a = true) : Arena.Explosive (Arena.background a)
+Arena.Alt.stripAll_of_noHalfFort {p q : ℕ} {b : Arena.Field} {X Y : Arena.Site} (hp : 0 < p) (hq : 0 < q)
+  (hb : Arena.Stable b) (per : Arena.Axial b p q)
+  (no : ∀ (n : Arena.Site), 0 < n.1 → ¬Arena.HalfFort b (Arena.Alt.opposite X Y n)) : Arena.Alt.StripAll b X Y
+Arena.Alt.strip_of_noFront {p q : ℕ} {b : Arena.Field} {X Y : Arena.Site} (hp : 0 < p) (hq : 0 < q)
+  (hb : Arena.Stable b) (per : Arena.Axial b p q)
+  (no : ∀ (n : Arena.Site), 0 < n.1 → ¬Arena.FullFront b (Arena.Alt.opposite X Y n)) : Arena.Alt.Strip b p q X Y
+Arena.Contrasts.alternating_criterion (σ : Arena.Field) :
+  Arena.Explodes (Arena.Torus.plus Arena.Contrasts.alternating σ) ↔ ∃ z, 0 < σ z
+Arena.Contrasts.board_threshold (m : ℕ) : Arena.Explodes (Arena.add Arena.Contrasts.board Arena.O m) ↔ 2 ≤ m
+Arena.Contrasts.first_round : Arena.Torus.state Arena.Contrasts.alternating 1 = fun x => 3
+Arena.Contrasts.reversed_threshold (m : ℕ) : Arena.Explodes (Arena.add Arena.Contrasts.reversed Arena.O m) ↔ 5 ≤ m
+Arena.Contrasts.separate (z : Arena.Site) (nz : z ≠ Arena.O) (even : (z.1 + z.2) % 2 = 0) :
+  Arena.Stable (Arena.deposit Arena.Contrasts.board [(Arena.O, 1), (z, 1)])
+Arena.Contrasts.together : Arena.Explodes (Arena.add Arena.Contrasts.board Arena.O 2)
+Arena.Exterior.Burn.avoid {c : Arena.Signed} {A B E T : Arena.Exterior.Set} {x : Arena.Site}
+  (leg : Arena.Exterior.Admissible A B E T)
+  (pay : ∀ (z : Arena.Site), T z → Arena.Exterior.Burn c A B E z ∨ ¬B z → Arena.Point.SQuota c T z) (tx : T x) :
+  ¬Arena.Exterior.Burn c A B E x
+Arena.Exterior.Burn.make {c : Arena.Signed} {A B E : Arena.Exterior.Set} (tail : Arena.Exterior.ValidTail c B)
+  (large : ¬Arena.Exterior.Bounded B) (small : Arena.Exterior.Bounded (Arena.Exterior.Burn c A B E)) :
+  Arena.Exterior.Change c A B E
+Arena.Exterior.Chamber.escape {c : Arena.Signed} {A B E : Arena.Exterior.Set} {X Y : Arena.Site}
+  (h : Arena.Exterior.Chamber c A B X Y) (deep : Arena.Exterior.Deep (Arena.Exterior.Burn c A B E) X Y) :
+  Arena.Exterior.Escape c A B E
+Arena.Exterior.Escape.sound {c : Arena.Signed} {A B E : Arena.Exterior.Set} (shot : Arena.Exterior.Escape c A B E) :
+  ¬Arena.Exterior.Change c A B E
+Arena.Exterior.Reject.complete {c : Arena.Signed} {A B E : Arena.Exterior.Set} {ms : List Arena.Site} {r : ℕ}
+  (sub : ∀ (x : Arena.Site), E x → Arena.Finite.Exceptions ms r x) (tail : Arena.Exterior.ValidTail c B)
+  (fan : Arena.Exterior.Chambers c A B ms r) (no : ¬Arena.Exterior.Change c A B E) : Arena.Exterior.Reject c A B E ms r
+Arena.Exterior.Reject.sound {c : Arena.Signed} {A B E : Arena.Exterior.Set} {ms : List Arena.Site} {r : ℕ}
+  (no : Arena.Exterior.Reject c A B E ms r) (pins : ∀ (x : Arena.Site), A x → Arena.Finite.Exceptions ms r x)
+  (sub : ∀ (x : Arena.Site), E x → Arena.Finite.Exceptions ms r x) : ¬Arena.Exterior.Change c A B E
+Arena.Finite.PinnedEnvelope.major_local {b a : Arena.Field} {xs : List (Arena.Site × ℕ)} {h g : Arena.Signed}
+  (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a h) (hg : Arena.Slope.Local b g)
+  (cap : Arena.Finite.Capped (Arena.Finite.sources xs) a g) (x : Arena.Site) : g x ≤ h x
+Arena.Finite.PinnedEnvelope.possible_iff {b a : Arena.Field} {xs : List (Arena.Site × ℕ)} {h : Arena.Signed}
+  (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a h) :
+  Arena.Finite.PinPossible b xs a ↔ Arena.Finite.SourcePass b xs a h
+Arena.Finite.PinnedEnvelope.shape {b a : Arena.Field} {xs : List (Arena.Site × ℕ)} {h : Arena.Signed}
+  {V ns : List Arena.Site} {p q k P B C : ℕ} (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a h)
+  (hp : 0 < p) (hq : 0 < q) (per : Arena.Axial b p q) (hk : 0 < k) (hP : 0 < P) (thin : Arena.Alt.ThinList ns)
+  (ch : Arena.Finite.Chambers ns B P fun x => h x - Arena.Finite.plane V k x)
+  (bound : ∀ (x : Arena.Site), (h x - Arena.Finite.plane V k x).natAbs ≤ C) : Arena.Finite.Shape V k h
+Arena.Finite.PolygonNo.complete {b a : Arena.Field} {xs : Arena.Finite.Table} {g : Arena.Signed} {p q D : ℕ}
+  (s : Arena.Slope.Setting b p q D g) (area : Arena.Slope.HasArea b p q) (no : ¬Arena.Finite.PinPossible b xs a) :
+  Arena.Finite.PolygonNo b p q xs a
+Arena.Finite.PolygonNo.sound {b a : Arena.Field} {xs : Arena.Finite.Table} {g : Arena.Signed} {p q J : ℕ}
+  (s : Arena.Slope.Setting b p q J g) (cert : Arena.Finite.PolygonNo b p q xs a) : ¬Arena.Finite.PinPossible b xs a
+Arena.Finite.atlasYes_iff (z : Arena.Finite.Probe) : Arena.Finite.Possible z ↔ ∃ w, Arena.Finite.atlasYes z w = true
+Arena.Finite.finalTest_complete {b a : Arena.Field} {p q k P Q D r : ℕ} {xs : List (Arena.Site × ℕ)}
+  {ns ms V : List Arena.Site} {t : Arena.Finite.ShapeCode} {B : Arena.Region} (hp : 0 < p) (hq : 0 < q) (hk : 0 < k)
+  (per : Arena.Axial b p q) (hP : 0 < P) (hQ : 0 < Q) (hu : Arena.Finite.Uniform ns P Q D B)
+  (pins : ∀ x ∈ Arena.Finite.sources xs, Arena.radius x ≤ r)
+  (tail : Arena.Exterior.ValidTail (Arena.Slope.res b (Arena.Finite.shapeRead V k t)) (Arena.Finite.asSet B))
+  (fan :
+    Arena.Exterior.Chambers (Arena.Slope.res b (Arena.Finite.shapeRead V k t))
+      (Arena.Pinned.Locked xs a (Arena.Finite.shapeRead V k t)) (Arena.Finite.asSet B) ms r)
+  (no :
+    ¬Arena.Exterior.Change (Arena.Slope.res b (Arena.Finite.shapeRead V k t))
+        (Arena.Pinned.Locked xs a (Arena.Finite.shapeRead V k t)) (Arena.Finite.asSet B)
+        (Arena.Finite.Exceptions ms r)) :
+  ∃ w, Arena.Finite.finalTest b p q xs a V k t ns P Q D B ms r w = true
+Arena.Finite.finalTest_sound {b a : Arena.Field} {p q k P Q D r : ℕ} {xs : List (Arena.Site × ℕ)}
+  {ns ms V : List Arena.Site} {t : Arena.Finite.ShapeCode} {B : Arena.Region} {w : Arena.Finite.RejectCode} (hp : 0 < p)
+  (hq : 0 < q) (hk : 0 < k) (per : Arena.Axial b p q) (hP : 0 < P) (hQ : 0 < Q) (hu : Arena.Finite.Uniform ns P Q D B)
+  (yes : Arena.Finite.finalTest b p q xs a V k t ns P Q D B ms r w = true) :
+  ¬Arena.Exterior.Change (Arena.Slope.res b (Arena.Finite.shapeRead V k t))
+      (Arena.Pinned.Locked xs a (Arena.Finite.shapeRead V k t)) (Arena.Finite.asSet B) (Arena.Finite.Exceptions ms r)
+Arena.Finite.gradient_of_pins {b : Arena.Field} {p q : ℕ} (hp : 0 < p) (hq : 0 < q) (per : Arena.Axial b p q)
+  (hb : Arena.Stable b) {m : ℕ} (fail : ¬Arena.Finite.PinPossible b [(Arena.O, m)] fun x => 0) :
+  Arena.GradientBound b (Arena.Finite.gradientCost p q m)
+Arena.Finite.maskRequestTest_iff {ns ms : List Arena.Site} {p q D r : ℕ} {c : Arena.Signed} {A B req : Arena.Region}
+  (hp : 0 < p) (hq : 0 < q) (hc : Arena.Finite.Uniform ns p q D c) (ha : Arena.Finite.Uniform ns p q D A)
+  (hb : Arena.Finite.Uniform ns p q D B) (hr : Arena.Finite.Uniform ns p q D req) :
+  Arena.Finite.maskRequestTest ns p q D c A B req ms r = true ↔ Arena.Finite.MaskRequest c A B req ms r
+Arena.Finite.noChangeTest_complete {ns ms : List Arena.Site} {p q D r : ℕ} {c : Arena.Signed} {A B E : Arena.Region}
+  (hp : 0 < p) (hq : 0 < q) (hc : Arena.Finite.Uniform ns p q D c) (ha : Arena.Finite.Uniform ns p q D A)
+  (hb : Arena.Finite.Uniform ns p q D B) (he : Arena.Finite.Uniform ns p q D E)
+  (pins : ∀ (x : Arena.Site), A x = true → Arena.Finite.Exceptions ms r x)
+  (sub : ∀ (x : Arena.Site), E x = true → Arena.Finite.Exceptions ms r x)
+  (tail : Arena.Exterior.ValidTail c (Arena.Finite.asSet B))
+  (fan : Arena.Exterior.Chambers c (Arena.Finite.asSet A) (Arena.Finite.asSet B) ms r)
+  (no : ¬Arena.Exterior.Change c (Arena.Finite.asSet A) (Arena.Finite.asSet B) (Arena.Finite.asSet E)) :
+  ∃ w, Arena.Finite.noChangeTest ns p q D c A B E ms r w = true
+Arena.Finite.noChangeTest_sound {ns ms : List Arena.Site} {p q D r : ℕ} {c : Arena.Signed} {A B E : Arena.Region}
+  {w : Arena.Finite.RejectCode} (hp : 0 < p) (hq : 0 < q) (hc : Arena.Finite.Uniform ns p q D c)
+  (ha : Arena.Finite.Uniform ns p q D A) (hb : Arena.Finite.Uniform ns p q D B) (he : Arena.Finite.Uniform ns p q D E)
+  (yes : Arena.Finite.noChangeTest ns p q D c A B E ms r w = true) :
+  ¬Arena.Exterior.Change c (Arena.Finite.asSet A) (Arena.Finite.asSet B) (Arena.Finite.asSet E)
+Arena.Finite.pinTables_iff {b : Arena.Field} {D : ℕ} (hd : Arena.GradientBound b D) (xs : List (Arena.Site × ℕ)) :
+  ¬Arena.InfiniteAt (Arena.deposit b xs) Arena.O ↔ ∃ a ∈ Arena.Finite.pinTables xs D, Arena.Finite.PinPossible b xs a
+Arena.Finite.pins_iff {b : Arena.Field} {D : ℕ} (hb : Arena.Stable b) (hd : Arena.GradientBound b D)
+  (xs : List (Arena.Site × ℕ)) :
+  ¬Arena.InfiniteAt (Arena.deposit b xs) Arena.O ↔
+    ∃ a ∈ Arena.Finite.pinTables xs D,
+      ∃ h, Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a h ∧ Arena.Finite.SourcePass b xs a h
+Arena.Finite.pointPC :
+  ∃ d,
+    Computable d ∧
+      ∀ (z : Arena.Torus.Query),
+        Arena.pointTest z.1 = true → (d z = true ↔ ¬Arena.InfiniteAt (Arena.deposit (Arena.background z.1) z.2) Arena.O)
+Arena.Finite.polygonNoTest_iff (z : Arena.Finite.Probe) :
+  Arena.Finite.PolygonNo (Arena.background z.1.1) (Arena.width z.1.1) (Arena.height z.1.1) z.1.2
+      (Arena.Finite.lookup z.2) ↔
+    ∃ w, Arena.Finite.polygonNoTest z w = true
+Arena.Finite.polygonNoTest_pr : Primrec₂ Arena.Finite.polygonNoTest
+Arena.Finite.single_pin (b : Arena.Field) (m : ℕ) :
+  (Arena.Finite.PinPossible b [(Arena.O, m)] fun x => 0) ↔ ¬Arena.Explodes (Arena.add b Arena.O m)
+Arena.Finite.small_front {b : Arena.Field} {p q : ℕ} {n u : Arena.Site} (per : Arena.Axial b p q) (hb : Arena.Stable b)
+  (hp : 0 < p) (hq : 0 < q) (pos : 0 < Arena.projection n u) (front : Arena.FullFront b n) :
+  ∃ m ∈ Arena.fortSquare (Arena.labelScale p q), 0 < Arena.projection m u ∧ Arena.FullFront b m
+Arena.Finite.small_half {b : Arena.Field} {p q : ℕ} {n u : Arena.Site} (per : Arena.Axial b p q) (hb : Arena.Stable b)
+  (hp : 0 < p) (hq : 0 < q) (pos : 0 < Arena.projection n u) (front : Arena.HalfFort b n) :
+  ∃ m ∈ Arena.fortSquare (Arena.labelScale p q), 0 < Arena.projection m u ∧ Arena.HalfFort b m
+Arena.Finite.stripAllTest_iff {b : Arena.Field} {p q B : ℕ} {X Y : Arena.Site} (hp : 0 < p) (hq : 0 < q)
+  (per : Arena.Axial b p q) (det : Arena.determinant X Y ≠ 0) :
+  Arena.Finite.stripAllTest b p q X Y B = true ↔ ∀ (x : Arena.Site), Arena.Alt.Escape b B X Y x
+Arena.Finite.stripNoTest_complete {z : Arena.Finite.Probe} {p q D : ℕ} {d : Arena.Signed}
+  (u : Arena.Slope.Setting (Arena.background z.1.1) p q D d) (thin : ¬Arena.Slope.HasArea (Arena.background z.1.1) p q)
+  (nonzero : ∃ v, Arena.Slope.Linked (Arena.background z.1.1) p q v ∧ v ≠ Arena.O) (no : ¬Arena.Finite.Possible z) :
+  ∃ w, Arena.Finite.stripNoTest z w = true
+Arena.Finite.stripNoTest_pr : Primrec₂ Arena.Finite.stripNoTest
+Arena.Finite.stripNoTest_sound {z : Arena.Finite.Probe} {w : Arena.Finite.StripNoCode}
+  (yes : Arena.Finite.stripNoTest z w = true) : ¬Arena.Finite.Possible z
+Arena.History.fair_iff_cofinal {b : Arena.Field} (H : Arena.History b) : H.Fair ↔ H.Cofinal
+Arena.LevineFigure.explosion : Arena.Explodes (Arena.add Arena.LevineFigure.sand Arena.O 5000)
+Arena.LevineFigure.figure_levine : Arena.Questions.decideLevine Arena.LevineFigure.table = true
+Arena.LevineFigure.figure_pc : Arena.Questions.decidePC (Arena.LevineFigure.table, [(Arena.O, 5000)]) = false
+Arena.LevineFigure.figure_threshold :
+  0 < Arena.Runtime.threshold (Arena.Questions.indexTable Arena.LevineFigure.table) ∧
+    Arena.Runtime.threshold (Arena.Questions.indexTable Arena.LevineFigure.table) ≤ 5000
+Arena.LowerCertificate.Figure.checked : Arena.LowerCertificate.square Arena.LowerCertificate.Figure.data 49 5000 = true
+Arena.LowerCertificate.Figure.segment {u : Arena.Field}
+  (stable : Arena.Stabilizer (Arena.add (fun x => 2) Arena.O 5000) u) (x : ℤ) : x.natAbs ≤ 49 → 0 < u (x, 0)
+Arena.Odometer.has_zero {b u : Arena.Field} (hu : Arena.Odometer b u) : ∃ z, u z = 0
+Arena.Pinned.Active.change {b a : Arena.Field} {xs : Arena.Finite.Table} {H g h : Arena.Signed} {p q P Q D k N A r : ℕ}
+  {cs : List Arena.Alt.Trace.RayCode} {V ms ns : List Arena.Site} {L : List Arena.Pinned.Panel}
+  {l : Arena.Pinned.Selection} {U : Arena.Pinned.Patches} {w : Arena.Finite.Table}
+  (act : Arena.Pinned.Active b xs H h N ns (Arena.Pinned.wallPeriod P Q L) D L l U)
+  (ch : Arena.Alt.Trace.Challenge b p q xs a H L cs g h)
+  (setup : Arena.Finite.Setup b p q xs a V k H N cs A ns P Q D L ms r) (mem : l ∈ Arena.Pinned.options ns P Q D L)
+  (eq :
+    Arena.Alt.Trace.Exterior fun x =>
+      Arena.Alt.Trace.marked H (Arena.Pinned.trial p q cs A ns P Q D H l w) x =
+        max (Arena.Alt.Trace.marked H (Arena.Alt.Trace.base H (Arena.Pinned.plainList l)) x) (h x)) :
+  Arena.Exterior.Change (Arena.Slope.res b H) (Arena.Pinned.Locked xs a H)
+    (Arena.Finite.asSet
+      (Arena.Pinned.totalBits ns (Arena.Pinned.wallPeriod P Q L) D N (Arena.Pinned.trial p q cs A ns P Q D H l w) l))
+    (Arena.Finite.Exceptions ms r)
+Arena.Pinned.FinitePeak.tail {b : Arena.Field} {H f : Arena.Signed} {U : Arena.Site → Prop} {X Y : Arena.Site} {i m : ℤ}
+  [DecidablePred U] (peak : Arena.Pinned.FinitePeak b f X Y) (real : Arena.Slope.Local b H)
+  (fit :
+    ∃ J,
+      ∀ (x : Arena.Site),
+        J < Arena.radius x →
+          U x →
+            i ≤ Arena.Pinned.depth X Y x ∧
+              f x + m ≤ H x ∧ ∀ (y : Arena.Site), Arena.Adj x y → ¬U y → f y + (m + 1) ≤ H y) :
+  Arena.Pinned.TailLocal b fun x => if U x then max (H x) (f x + (m + 1)) else H x
+Arena.Pinned.Fits.local {b : Arena.Field} {H : Arena.Signed} {e : Arena.Pinned.Panel} {bits C : Arena.Region}
+  (fit : Arena.Pinned.Fits H bits e C) (peak : Arena.Pinned.FinitePeak b e.f e.X e.Y)
+  (real : ∃ F, Arena.Slope.Local b F ∧ Arena.Alt.Trace.Exterior fun x => F x = Arena.Alt.Trace.marked H bits x) :
+  Arena.Pinned.TailLocal b (Arena.Alt.Trace.marked H fun x => bits x || C x)
+Arena.Pinned.Fixed.finitePeak {b a : Arena.Field} {xs : List (Arena.Site × ℕ)} {H f : Arena.Signed} {p q D : ℕ}
+  {X Y v : Arena.Site} {m : ℤ} (fixed : Arena.Pinned.Fixed H f m X Y)
+  (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H) (hp : 0 < p) (hq : 0 < q)
+  (per : Arena.Axial b p q) (hd : Arena.GradientBound b D) (det : Arena.determinant X Y ≠ 0)
+  (af : Arena.Slope.Affine p q v f) (cost : Arena.Point.Coercive (Arena.Point.Cone X Y) f X)
+  (gap : Arena.Point.Gap b f (Arena.Point.Cone X Y) Y X D) : Arena.Pinned.FinitePeak b f X Y
+Arena.Pinned.Fixed.local {b : Arena.Field} {H f : Arena.Signed} {p q : ℕ} {X Y v : Arena.Site} {m : ℤ}
+  (fixed : Arena.Pinned.Fixed H f m X Y) (loc : Arena.Slope.Local b H) (hp : 0 < p) (hq : 0 < q)
+  (per : Arena.Axial b p q) (det : Arena.determinant X Y ≠ 0) (af : Arena.Slope.Affine p q v f) : Arena.Slope.Local b f
+Arena.Pinned.JumpProof.sound {b : Arena.Field} {g a : Arena.Signed} {p q D d : ℕ} {X Y v : Arena.Site}
+  (h : Arena.Pinned.JumpProof b p q v X Y d) (per : Arena.Axial b p q) (stable : Arena.Stable b)
+  (grad : Arena.GradientBound b D) (af : Arena.Slope.Affine p q v g) (zero : Arena.Slope.Affine p q Arena.O a) :
+  Arena.Point.JumpCaps b g Y X d ∧
+    ∃ t,
+      Arena.Period b t ∧
+        Arena.Slope.Cyl t a ∧
+          Arena.Slope.Cyl t g ∧
+            Arena.determinant t X ≠ 0 ∧
+              Arena.projection X t = 0 ∧ 0 < Arena.projection Y t ∧ Arena.projection X X = Arena.projection t t
+Arena.Pinned.PlainData.patch {b c : Arena.Field} {xs : List (Arena.Site × ℕ)} {H h f : Arena.Signed} {p q J B C R : ℕ}
+  {X Y z : Arena.Site} {i j m L M : ℤ} (data : Arena.Pinned.PlainData H f m X Y i j M L R)
+  (phase : Arena.Point.PhaseData b c p q f) (det : Arena.determinant X Y ≠ 0) (one : Arena.Pinned.Way c p q f X Y B)
+  (two : Arena.Pinned.Way c p q f Y X C) (sf : Arena.Slope.SlopeBound f J) (good : Arena.Slope.Good b H)
+  (phys : Arena.Slope.Physical b h) (le : ∀ (x : Arena.Site), h x ≤ H x + 1) (hit : H z < h z)
+  (pins : ∀ x ∈ Arena.Finite.sources xs, Arena.projection X x ≤ M ∧ Arena.projection Y x ≤ M)
+  (high :
+    L + ↑(Arena.Point.armBudget p q Y) + ↑(Arena.Point.armBudget p q X) + ↑(Arena.radius Y) + ↑(Arena.radius X) + ↑B +
+        ↑C ≤
+      Arena.Pinned.depth X Y z) :
+  ∃ U,
+    Arena.Pinned.Patch b xs H h U ∧
+      (∀ (x : Arena.Site), U x → H x = f x + m) ∧
+        ∃ K, ∀ (x : Arena.Site), K < Arena.radius x → H x = f x + m → Arena.Pinned.Hit H h x ∨ U x
+Arena.Pinned.PlainData.raised {b c : Arena.Field} {H h f : Arena.Signed} {p q J B C R : ℕ} {X Y z : Arena.Site}
+  {i j m L M : ℤ} (data : Arena.Pinned.PlainData H f m X Y i j M L R) (phase : Arena.Point.PhaseData b c p q f)
+  (det : Arena.determinant X Y ≠ 0) (one : Arena.Pinned.Way c p q f X Y B) (two : Arena.Pinned.Way c p q f Y X C)
+  (sf : Arena.Slope.SlopeBound f J) (good : Arena.Slope.Good b H) (phys : Arena.Slope.Physical b h)
+  (le : ∀ (x : Arena.Site), h x ≤ H x + 1) (hit : H z < h z)
+  (high :
+    L + ↑(Arena.Point.armBudget p q Y) + ↑(Arena.Point.armBudget p q X) + ↑(Arena.radius Y) + ↑(Arena.radius X) + ↑B +
+        ↑C ≤
+      Arena.Pinned.depth X Y z) :
+  Arena.Pinned.Raised H h f m X Y i j M (Arena.Pinned.Added H h f m X Y M) ∧
+    ∃ K,
+      ∀ (x : Arena.Site),
+        K < Arena.radius x → H x = f x + m → Arena.Pinned.Hit H h x ∨ Arena.Pinned.Added H h f m X Y M x
+Arena.Pinned.Raised.patch {b : Arena.Field} {xs : List (Arena.Site × ℕ)} {H h f : Arena.Signed} {X Y : Arena.Site}
+  {i j M m : ℤ} {U : Arena.Site → Prop} (r : Arena.Pinned.Raised H h f m X Y i j M U) (good : Arena.Slope.Good b f)
+  (pins : ∀ x ∈ Arena.Finite.sources xs, Arena.projection X x ≤ M ∧ Arena.projection Y x ≤ M)
+  (one : ∀ (x : Arena.Site), h x ≤ H x + 1) : Arena.Pinned.Patch b xs H h U
+Arena.Pinned.Tail.added {P Q : Arena.Site → Prop} {d X Y : Arena.Site} {B : ℕ} {M : ℤ}
+  (tail : Arena.Pinned.Tail P Q X Y d)
+  (bound : ∀ (z : Arena.Site), Arena.Pinned.BoxReach P X Y M z → (Arena.projection X z).natAbs ≤ B) :
+  ∃ W, Arena.Pinned.Tail (fun x => P x ∧ ¬Arena.Pinned.BoxReach P X Y M x) W X Y d
+Arena.Pinned.Tail.box_eventual {P Q : Arena.Site → Prop} {d X Y : Arena.Site} {B : ℕ} {M : ℤ}
+  (tail : Arena.Pinned.Tail P Q X Y d)
+  (bound : ∀ (z : Arena.Site), Arena.Pinned.BoxReach P X Y M z → (Arena.projection X z).natAbs ≤ B) (x : Arena.Site) :
+  ∃ n,
+    ∀ j ≥ n,
+      Arena.Pinned.BoxReach P X Y M (Arena.shift x (Arena.Slope.times (↑j) d)) ↔
+        Arena.Pinned.BoxReach P X Y M (Arena.shift x (Arena.Slope.times (↑n) d))
+Arena.Pinned.TailLocal.no_change {b a : Arena.Field} {xs : List (Arena.Site × ℕ)} {H : Arena.Signed}
+  {B E : Arena.Site → Prop} (loc : Arena.Pinned.TailLocal b (Arena.Point.raise H B))
+  (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H) :
+  ¬Arena.Exterior.Change (Arena.Slope.res b H) (Arena.Pinned.Locked xs a H) B E
+Arena.Pinned.TailLocal.recover {b : Arena.Field} {H : Arena.Signed} (h : Arena.Pinned.TailLocal b H)
+  (ok : Arena.Slope.Good b H) : Arena.Slope.Local b H
+Arena.Pinned.WallData.consistent {b : Arena.Field} {H f f₀ h : Arena.Signed} {X Y t : Arena.Site} {i j M L m : ℤ}
+  {d R J p q W D : ℕ} {ns : List Arena.Site} [DecidablePred (Arena.Pinned.Added H h f m X Y M)]
+  (data : Arena.Pinned.WallData H f m X Y i j M L R d)
+  (add : Arena.Pinned.Raised H h f m X Y i j M (Arena.Pinned.Added H h f m X Y M)) (det : Arena.determinant X Y ≠ 0)
+  (hp : 0 < p) (hq : 0 < q) (hu : Arena.Finite.Uniform ns p q D fun x => decide (H x ≤ f x + m))
+  (he : Arena.Finite.Uniform ns p q D fun x => decide (H x = f x + m)) (per : Arena.Period b t)
+  (cy0 : Arena.Slope.Cyl t f₀) (cy : Arena.Slope.Cyl t f) (dtx : Arena.determinant t X ≠ 0)
+  (orth : Arena.projection X t = 0) (pos : 0 < Arena.projection Y t) (tails : Arena.Alt.Trace.Tails b f₀ h)
+  (cost : Arena.Point.Coercive (Arena.Point.Cone X Y) f X) (jump : Arena.Point.JumpCaps b f Y X d)
+  (sf : Arena.Slope.SlopeBound f J) (physical : Arena.Slope.Physical b h) (le : ∀ (x : Arena.Site), h x ≤ H x + 1)
+  (mx : X ∈ ns) (my : Y ∈ ns) (si : i.natAbs < D) (sj : j.natAbs < D) (sr : R + d < D)
+  (mult : p * q * (Arena.projection t t).natAbs ∣ W) (hw : 0 < W) :
+  Arena.Alt.Trace.Consistent ns W W D fun x => decide (Arena.Pinned.Added H h f m X Y M x)
+Arena.Pinned.WallData.raised {b c : Arena.Field} {H h f : Arena.Signed} {X Y z : Arena.Site} {i j M m L : ℤ}
+  {p q J d R : ℕ} {dx dy : Bool} (data : Arena.Pinned.WallData H f m X Y i j M L R d)
+  (phase : Arena.Point.PhaseData b c p q f) (det : Arena.determinant X Y ≠ 0)
+  (block : ¬Arena.Point.ReverseOffer c p q X Y dx) (back : ¬Arena.Point.ReverseOffer c p q Y X dy)
+  (simple : dy = false → ¬Arena.FullFront c X) (cost : Arena.Point.Coercive (Arena.Point.Cone X Y) f X)
+  (jump : Arena.Point.JumpCaps b f Y X d) (sf : Arena.Slope.SlopeBound f J) (hH : Arena.Slope.Good b H)
+  (hh : Arena.Slope.Physical b h) (le : ∀ (x : Arena.Site), h x ≤ H x + 1) (hit : h z - f z = m + 1)
+  (high : L + ↑(Arena.Point.armBudget p q Y) + ↑(Arena.Point.armBudget p q X) ≤ Arena.Pinned.depth X Y z) :
+  Arena.Pinned.Raised H h f m X Y i j M (Arena.Pinned.Added H h f m X Y M)
+Arena.Pinned.WallData.right_equiv {b : Arena.Field} {H f h : Arena.Signed} {X Y : Arena.Site} {i j M L m : ℤ}
+  {d R J : ℕ} (data : Arena.Pinned.WallData H f m X Y i j M L R d)
+  (add : Arena.Pinned.Raised H h f m X Y i j M (Arena.Pinned.Added H h f m X Y M)) (det : Arena.determinant X Y ≠ 0)
+  (cost : Arena.Point.Coercive (Arena.Point.Cone X Y) f X) (jump : Arena.Point.JumpCaps b f Y X d)
+  (sf : Arena.Slope.SlopeBound f J) (physical : Arena.Slope.Physical b h) (le : ∀ (x : Arena.Site), h x ≤ H x + 1) :
+  Arena.Alt.Trace.Exterior fun x =>
+    ↑R + ↑d ≤ Arena.projection X x → (Arena.Pinned.Added H h f m X Y M x ↔ H x = f x + m)
+Arena.Pinned.axis_length (f : Arena.Point.Face) (hi : Bool) :
+  Arena.projection (Arena.Point.faceAxis f hi) (Arena.Point.faceAxis f hi) =
+    Arena.projection (Arena.Alt.Face.T f) (Arena.Alt.Face.T f)
+Arena.Pinned.cross_clear {b c a : Arena.Field} {xs : List (Arena.Site × ℕ)} {H f : Arena.Signed} {p q D J : ℕ}
+  {X Y : Arena.Site} {m : ℤ} (phase : Arena.Point.PhaseData b c p q f) (rec' : Arena.Point.Recurrent c)
+  (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H) (det : Arena.determinant X Y ≠ 0)
+  (hd : Arena.GradientBound b D) (sf : Arena.Slope.SlopeBound f J) (fixed : Arena.Pinned.Fixed H f m X Y)
+  (no : ¬Arena.FullFront c X) (i A : ℤ) : ∃ L, Arena.Pinned.Crosses H f m X Y i A L
+Arena.Pinned.hull {b a : Arena.Field} {xs : List (Arena.Site × ℕ)} {H : Arena.Signed} {p q D R : ℕ}
+  {V : List Arena.Site} {d : Arena.Signed} (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H)
+  (u : Arena.Slope.Setting b p q D d) (mem : Arena.Slope.LinkedList b p q V)
+  (tests : Arena.Point.PolygonTests b p q V D R) (pl : Arena.Point.HasPlane V) (bd : Arena.Point.BoundedList V R) :
+  ∃ B, Arena.Pinned.NearHull p q V H B
+Arena.Pinned.hull_lower {b a : Arena.Field} {xs : List (Arena.Site × ℕ)} {H : Arena.Signed} {p q D : ℕ}
+  {V : List Arena.Site} {d : Arena.Signed} (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H)
+  (u : Arena.Slope.Setting b p q D d) (mem : Arena.Slope.LinkedList b p q V) :
+  ∃ B, ∀ (x : Arena.Site), Arena.Finite.support (Arena.Pinned.lifted p q V) x ≤ ↑p * ↑q * H x + ↑B
+Arena.Pinned.hull_upper {b : Arena.Field} {H : Arena.Signed} {p q D R : ℕ} {V : List Arena.Site} {d : Arena.Signed}
+  (loc : Arena.Slope.Local b H) (u : Arena.Slope.Setting b p q D d) (tests : Arena.Point.PolygonTests b p q V D R)
+  (pl : Arena.Point.HasPlane V) (bd : Arena.Point.BoundedList V R) :
+  ∃ B, ∀ (x : Arena.Site), ↑p * ↑q * H x ≤ Arena.Finite.support (Arena.Pinned.lifted p q V) x + ↑B
+Arena.Pinned.jump_proof {b : Arena.Field} {f : Arena.Point.Face} {D : ℕ} {hi : Bool} {Y v : Arena.Site}
+  {V : List Arena.Site} (fa : Arena.Point.Facet V f) (rim : Arena.Point.Rim f hi v) (per : Arena.Axial b f.p f.q)
+  (grad : Arena.GradientBound b D) (hm : f.m = 0) (pos : if hi = true then 0 < f.hi else f.lo < 0)
+  (tx : 0 < Arena.Slope.dot Y (Arena.Alt.Face.T f)) (rates : Arena.Alt.Face.Rates f b D)
+  (strict : if hi = true then rates.right < rates.den * f.hi else rates.den * f.lo < rates.left) :
+  ∃ d, Arena.Pinned.JumpProof b f.p f.q v (Arena.Point.faceAxis f hi) Y d
+Arena.Pinned.plane_shape {b a : Arena.Field} {xs : List (Arena.Site × ℕ)} {H : Arena.Signed} {p q D R : ℕ}
+  {V : List Arena.Site} {d : Arena.Signed} (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H)
+  (u : Arena.Slope.Setting b p q D d) (mem : Arena.Slope.LinkedList b p q V) (pl : Arena.Point.HasPlane V)
+  (bd : Arena.Point.BoundedList V R) : Arena.Finite.Shape (Arena.Pinned.lifted p q V) (p * q) H
+Arena.Pinned.prepare_plain {b c a : Arena.Field} {xs : List (Arena.Site × ℕ)} {H : Arena.Signed} {p q D B C : ℕ}
+  {e : Arena.Pinned.Panel} {V : List Arena.Site} (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H)
+  (hd : Arena.GradientBound b D) (sh : Arena.Finite.Shape V (p * q) H) (det : Arena.determinant e.X e.Y ≠ 0)
+  (af : Arena.Slope.Affine p q e.v e.f) (ph : Arena.Point.PhaseData b c p q e.f) (rec' : Arena.Point.Recurrent c)
+  (fixed : Arena.Pinned.Fixed H e.f e.m e.X e.Y) (inside : Arena.Pinned.Inside H e.f (e.m + 1) e.X e.Y e.i e.j)
+  (simple : e.wall = false) (x : Arena.Pinned.Way c p q e.f e.X e.Y B) (y : Arena.Pinned.Way c p q e.f e.Y e.X C)
+  (floor : ∃ T, ∀ (z : Arena.Site), T < Arena.radius z → e.f z + e.m ≤ H z) :
+  ∃ N, Arena.Pinned.PanelCheck b p q xs H N e
+Arena.Pinned.prepare_wall {b c a : Arena.Field} {xs : List (Arena.Site × ℕ)} {H : Arena.Signed} {p q D d : ℕ}
+  {e : Arena.Pinned.Panel} {V : List Arena.Site} {dx dy : Bool}
+  (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H) (hd : Arena.GradientBound b D)
+  (sh : Arena.Finite.Shape V (p * q) H) (det : Arena.determinant e.X e.Y ≠ 0) (af : Arena.Slope.Affine p q e.v e.f)
+  (ph : Arena.Point.PhaseData b c p q e.f) (rec' : Arena.Point.Recurrent c)
+  (fixed : Arena.Pinned.Fixed H e.f e.m e.X e.Y) (inside : Arena.Pinned.Inside H e.f (e.m + 1) e.X e.Y e.i e.j)
+  (wall : e.wall = true) (x : ¬Arena.Point.ReverseOffer c p q e.X e.Y dx)
+  (y : ¬Arena.Point.ReverseOffer c p q e.Y e.X dy) (no : dy = false → ¬Arena.FullFront c e.X)
+  (cost : Arena.Point.Coercive (Arena.Point.Cone e.X e.Y) e.f e.X) (jump : Arena.Pinned.JumpProof b p q e.v e.X e.Y d)
+  (across : ∃ T, ∀ (z : Arena.Site), T ≤ Arena.projection e.X z → e.m ≤ H z - e.f z) :
+  ∃ N, Arena.Pinned.PanelCheck b p q xs H N e
+Arena.Pinned.protect_corner {b c a : Arena.Field} {xs : List (Arena.Site × ℕ)} {H f : Arena.Signed} {p q : ℕ}
+  {X Y u : Arena.Site} {i j m : ℤ} (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H)
+  (peak : Arena.Pinned.Peak H f m X Y) (phase : Arena.Point.PhaseData b c p q f) (det : Arena.determinant X Y ≠ 0)
+  (inside : Arena.Pinned.Inside H f m X Y i j) (lower : ∃ z, ∀ (x : Arena.Site), z ≤ H x - f x) (ne : u ≠ Arena.O)
+  (nx : 0 ≤ Arena.projection X u) (ny : 0 ≤ Arena.projection Y u) (polar : Arena.Point.Polar c u)
+  (one : Arena.Pinned.Ends c H f m X Y) (two : Arena.Pinned.Ends c H f m Y X) : Arena.Pinned.Fixed H f m X Y
+Arena.Pinned.protect_plain {b a : Arena.Field} {xs : List (Arena.Site × ℕ)} {H f : Arena.Signed} {X Y : Arena.Site}
+  {i j m : ℤ} (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H) (good : Arena.Slope.Good b f)
+  (det : Arena.determinant X Y ≠ 0) (inside : Arena.Pinned.Inside H f m X Y i j) (peak : Arena.Pinned.Peak H f m X Y)
+  (arc : Arena.Pinned.Arcs (Arena.Pinned.Crest H f m) X Y i j) : Arena.Pinned.Fixed H f m X Y
+Arena.Pinned.protect_wall_high {b c a : Arena.Field} {xs : List (Arena.Site × ℕ)} {H f : Arena.Signed} {p q : ℕ}
+  {X Y : Arena.Site} {i j k m : ℤ} (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H)
+  (phase : Arena.Point.PhaseData b c p q f) (det : Arena.determinant X Y ≠ 0)
+  (inside : Arena.Pinned.Inside H f m X Y i j) (peak : Arena.Pinned.Peak H f m X Y) (wall : Arena.FullFront c X)
+  (arc : Arena.Pinned.Arcs (Arena.Pinned.Crest H f m) X Y k j) (lower : ∃ z, ∀ (x : Arena.Site), z ≤ H x - f x) :
+  ∃ T, ∀ (x : Arena.Site), T ≤ Arena.projection X x → m ≤ H x - f x
+Arena.Pinned.pull_outer {b c : Arena.Field} {H h f : Arena.Signed} {p q : ℕ} {X Y z : Arena.Site} {i A m K L : ℤ}
+  {Q : Arena.Site → Prop} {dx dy : Bool} (phase : Arena.Point.PhaseData b c p q f) (nx : X ≠ Arena.O)
+  (no : ¬Arena.FullFront c X) (block : ¬Arena.Point.ReverseOffer c p q X Y dx) (xa : Arena.Point.Axis c Q X Y dx K)
+  (ya : Arena.Point.Axis c Q Y X dy K) (big : K ≤ L)
+  (inc : ∀ (x : Arena.Site), L ≤ Arena.projection Y x → K ≤ Arena.projection X x → h x - f x = m → Q x)
+  (physical : Arena.Slope.Good b h) (le : ∀ (x : Arena.Site), h x ≤ H x) (hit : h z - f z = m)
+  (tall : L ≤ Arena.projection Y z - ↑(Arena.Point.armBudget p q Y)) (up : A ≤ L)
+  (cut :
+    ∀ (x : Arena.Site),
+      Arena.Pinned.Trap (Arena.Pinned.Crest H f m) X Y i A x → L ≤ Arena.projection Y x → H x - f x ≤ m) :
+  Arena.Pinned.ArmTo (Arena.Pinned.Crest H f m) X Y z i A
+Arena.Pinned.rigid {b a : Arena.Field} {xs : List (Arena.Site × ℕ)} {H f : Arena.Signed} {D J : ℕ} {X Y : Arena.Site}
+  (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H) (hd : Arena.GradientBound b D)
+  (sf : Arena.Slope.SlopeBound f J) (pre : Arena.Point.CornerPremise b f X Y D)
+  (outside : ∀ (m : ℤ), ∃ i j, Arena.Pinned.Inside H f m X Y i j) (lower : ∃ z, ∀ (x : Arena.Site), z ≤ H x - f x)
+  (upper : ∃ z, ∀ (x : Arena.Site), Arena.Point.Cone X Y 0 x → H x - f x ≤ z) : ∃ m, Arena.Pinned.Fixed H f m X Y
+Arena.Pinned.select_active {b a : Arena.Field} {xs : Arena.Finite.Table} {H g h : Arena.Signed}
+  {L : List Arena.Pinned.Panel} {p q J P Q D k N A r : ℕ} {ns V ms : List Arena.Site}
+  {cs : List Arena.Alt.Trace.RayCode} (ch : Arena.Alt.Trace.Challenge b p q xs a H L cs g h) (per : Arena.Axial b p q)
+  (stable : Arena.Stable b) (grad : Arena.GradientBound b J)
+  (setup : Arena.Finite.Setup b p q xs a V k H N cs A ns P Q D L ms r) :
+  ∃ l ∈ Arena.Pinned.options ns P Q D L, ∃ U, Arena.Pinned.Active b xs H h N ns (Arena.Pinned.wallPeriod P Q L) D L l U
+Arena.Pinned.strip_period {P : Arena.Site → Prop} {d X x : Arena.Site} {B : ℕ} (per : Arena.Alt.Trace.Invariant P d)
+  (nx : d ≠ Arena.O) (orth : Arena.projection X d = 0) (det : Arena.determinant X d ≠ 0)
+  (bd : ∀ (z : Arena.Site), P z → (Arena.projection X z).natAbs ≤ B) (big : Arena.Alt.Trace.Escapes P x) :
+  Arena.Point.Reach P x (Arena.shift x d)
+Arena.Pinned.totalBits_local {b : Arena.Field} {H : Arena.Signed} {ns : List Arena.Site} {W D N : ℕ}
+  {bits : Arena.Region} {l : Arena.Pinned.Selection}
+  (real : ∃ F, Arena.Slope.Local b F ∧ Arena.Alt.Trace.Exterior fun x => F x = Arena.Alt.Trace.marked H bits x)
+  (fit : ∀ z ∈ Arena.Pinned.walls l, Arena.Pinned.Fits H bits z.1 (Arena.Pinned.wallBit ns W D N z.1 z.2))
+  (peak : ∀ z ∈ Arena.Pinned.walls l, Arena.Pinned.FinitePeak b z.1.f z.1.X z.1.Y) :
+  Arena.Pinned.TailLocal b (Arena.Alt.Trace.marked H (Arena.Pinned.totalBits ns W D N bits l))
+Arena.Pinned.true_inner {b a : Arena.Field} {xs : Arena.Finite.Table} {g : Arena.Signed} {p q P Q D k N A r J K : ℕ}
+  {cs : List Arena.Alt.Trace.RayCode} {V ms ns : List Arena.Site} {L : List Arena.Pinned.Panel}
+  {t : Arena.Finite.ShapeCode} (s : Arena.Slope.Setting b p q J g) (pl : Arena.Point.HasPlane V) (hk : 0 < k)
+  (setup :
+    Arena.Finite.Setup b p q xs a (Arena.Pinned.lifted p q V) k (Arena.Finite.shapeRead (Arena.Pinned.lifted p q V) k t)
+      N cs A ns P Q D L ms r)
+  (env :
+    Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a (Arena.Finite.shapeRead (Arena.Pinned.lifted p q V) k t))
+  (gen : ∀ e ∈ L, Arena.Pinned.Genuine b p q xs V (Arena.Finite.shapeRead (Arena.Pinned.lifted p q V) k t) e)
+  (scope : Arena.Pinned.Scope (Arena.Finite.shapeRead (Arena.Pinned.lifted p q V) k t) ns P Q D N L r)
+  (code : Arena.Alt.Trace.Coded p q V cs)
+  (near : Arena.Pinned.NearHull p q V (Arena.Finite.shapeRead (Arena.Pinned.lifted p q V) k t) K)
+  (ph : Arena.Alt.Trace.Phases b p q J V (Arena.Finite.shapeRead (Arena.Pinned.lifted p q V) k t)) :
+  ∃ B, Arena.Pinned.Inner b p q xs a (Arena.Pinned.lifted p q V) k t N cs A ns P Q D L ms r B
+Arena.Pinned.upper_arm {b c a : Arena.Field} {xs : List (Arena.Site × ℕ)} {H f : Arena.Signed} {p q D J : ℕ}
+  {X Y u : Arena.Site} {m : ℤ} {dx dy : Bool} (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H)
+  (peak : Arena.Pinned.Peak H f m X Y) (hd : Arena.GradientBound b D) (sf : Arena.Slope.SlopeBound f J)
+  (phase : Arena.Point.PhaseData b c p q f) (det : Arena.determinant X Y ≠ 0) (polar : Arena.Point.Polar c u)
+  (block : ¬Arena.Point.ReverseOffer c p q X Y dx) (tx : Arena.Point.AxisTest b f (Arena.Point.Cone X Y) X Y u D dx)
+  (ty : Arena.Point.AxisTest b f (Arena.Point.Cone X Y) Y X u D dy) : Arena.Pinned.Ends c H f m X Y
+Arena.Point.CornerPremise.decline {b : Arena.Field} {f : Arena.Signed} {D : ℕ} {X Y : Arena.Site}
+  (data : Arena.Point.CornerPremise b f X Y D) : Arena.Point.Decline b f X Y D
+Arena.Point.Covers.wings {b : Arena.Field} {D R : ℕ} {L : List (Arena.Point.Entry b D R)} (cover : Arena.Point.Covers L)
+  (hb : Arena.Stable b) (hd : Arena.GradientBound b D) :
+  ∃ K,
+    ∀ (h : Arena.Signed),
+      Arena.Slope.Local b h →
+        ∀ e ∈ L, ∀ (hi : Bool), Arena.Point.Ceiling (e.wing hi).zone (e.wing hi).g h 0 (h Arena.O + ↑K)
+Arena.Point.Entry.falls {b : Arena.Field} {D R : ℕ} (e : Arena.Point.Entry b D R) (K : ℕ)
+  (many : ∀ (B : ℤ), ∃ h M, B ≤ M ∧ Arena.Point.Follows e K h M) : ∃ C κ, Arena.Alt.Face.Falls e.face b D C κ
+Arena.Point.Entry.peak_bound {b : Arena.Field} {D R : ℕ} (e : Arena.Point.Entry b D R) (K : ℕ) :
+  ∃ B, ∀ (h : Arena.Signed) (M : ℤ), Arena.Point.Follows e K h M → M ≤ ↑B
+Arena.Point.History.total {b : Arena.Field} {f g : Arena.Signed} {p q : ℕ} {X Y v : Arena.Site} {dual : Bool} {K : ℤ}
+  (a : Arena.Point.History b p q X Y dual f g) (hp : 0 < p) (hq : 0 < q) (hf : Arena.Slope.Affine p q v f) (pos : 0 < K)
+  (same : ∀ (t : Arena.Site), g t - f t = K) : Arena.Point.TotalOffer (Arena.Slope.res b f) p q X Y dual
+Arena.Point.LongTubes.shoots {c : Arena.Signed} {A : Arena.Site → Prop} {v X Y : Arena.Site} {r : ℤ}
+  (growth : Arena.Point.LongTubes c A X Y r) (det : Arena.determinant X Y ≠ 0)
+  (stable : ∀ (x : Arena.Site), r ≤ Arena.projection Y x → c x ≤ 3) (pos : 0 < Arena.projection Y v)
+  (null : Arena.projection X v = 0) (per : ∀ (x : Arena.Site), r ≤ Arena.projection Y x → c x ≤ c (Arena.shift x v)) :
+  Arena.Point.Shoots c A Y
+Arena.Point.Pool.both {b : Arena.Field} {p q D : ℕ} {X Y v : Arena.Site} {valid : Arena.Signed → Prop} {dx dy : Bool}
+  (pool : Arena.Point.Pool b p q v D valid) (det : Arena.determinant X Y ≠ 0)
+  (dir : Arena.Point.Directions b p q valid X Y dx dy) (growX : Arena.Point.Rises b p q valid X Y dx)
+  (growY : Arena.Point.Rises b p q valid Y X dy) (bx : Arena.Point.Block b p q valid X Y dx)
+  (by' : Arena.Point.Block b p q valid Y X dy) : Arena.Point.PairPhase b p q valid X Y dx dy
+Arena.Point.Pump.advance {c : Arena.Signed} {A : Arena.Site → Prop} {v Y : Arena.Site} {r : ℤ} {P : List Arena.Site}
+  (h : Arena.Point.Pump c A Y r v P) (k : ℕ) (x : Arena.Site) :
+  x ∈ P → Arena.Point.Fire c A (Arena.shift x (Arena.Slope.times (↑k) v))
+Arena.Point.SegmentTests.sharp {b : Arena.Field} {f : Arena.Point.Face} {D R : ℕ} {hi : Bool} {g h : Arena.Signed}
+  (tests : Arena.Point.SegmentTests b D f) (per : Arena.Axial b f.p f.q)
+  (bound : ∀ (i : Bool), Arena.radius (Arena.Point.segSlope f i) ≤ R) (hb : Arena.Stable b)
+  (hd : Arena.GradientBound b D) (loc : Arena.Slope.Local b h)
+  (ag : Arena.Slope.Affine f.p f.q (Arena.Point.segSlope f hi) g) :
+  ∃ K, Arena.Point.Ceiling (Arena.Point.Side (Arena.Point.faceAxis f hi)) g h 0 ↑K
+Arena.Point.SideInfo.plateau {b a : Arena.Field} {p q : ℕ} {X Y : Arena.Site} {xs : List (Arena.Site × ℕ)}
+  {H : Arena.Signed} (s : Arena.Point.SideInfo b p q X Y H)
+  (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H) : ∃ m L, Arena.Point.Plateau b Y s.F H m L
+Arena.Point.SidePremise.decline {b : Arena.Field} {f : Arena.Signed} {X Y : Arena.Site}
+  (data : Arena.Point.SidePremise b f X Y) (D : ℕ) : Arena.Point.SideDecline b f Y D
+Arena.Point.StripNo.complete {b a : Arena.Field} {p q D : ℕ} {xs : List (Arena.Site × ℕ)} {d : Arena.Signed}
+  (u : Arena.Slope.Setting b p q D d) (thin : ¬Arena.Slope.HasArea b p q)
+  (nonzero : ∃ v, Arena.Slope.Linked b p q v ∧ v ≠ Arena.O) (no : ¬Arena.Finite.PinPossible b xs a) :
+  Arena.Point.StripNo b xs a
+Arena.Point.StripNo.sound {b a : Arena.Field} {xs : List (Arena.Site × ℕ)} (h : Arena.Point.StripNo b xs a) :
+  ¬Arena.Finite.PinPossible b xs a
+Arena.Point.Vertex.pair_of_double {b : Arena.Field} {V : List Arena.Site} {f g : Arena.Point.Face} {D : ℕ} {hi : Bool}
+  {v : Arena.Site} {d : Arena.Signed} (h : Arena.Point.Vertex V f g v hi) (u : Arena.Slope.Setting b f.p f.q D d)
+  (mem : ∀ (w : Arena.Site), w ∈ V ↔ Arena.Slope.Linked b f.p f.q w) (ne : v ≠ Arena.O)
+  (okf : Arena.Alt.Face.doubleTest f b hi = true) (okg : (Arena.Alt.Face.doubleTest g b !hi) = true)
+  (blockf :
+    Arena.Point.Block b f.p f.q (Arena.Point.DiskPhase b f.p f.q v) (Arena.Point.faceAxis g !hi)
+      (Arena.Point.faceAxis f hi) true)
+  (blockg :
+    Arena.Point.Block b f.p f.q (Arena.Point.DiskPhase b f.p f.q v) (Arena.Point.faceAxis f hi)
+      (Arena.Point.faceAxis g !hi) true) :
+  Arena.Alt.pairOK b f g v hi = true
+Arena.Point.Vertex.pair_of_simple {b : Arena.Field} {V : List Arena.Site} {f g : Arena.Point.Face} {D : ℕ} {hi : Bool}
+  {v : Arena.Site} {d : Arena.Signed} (h : Arena.Point.Vertex V f g v hi) (u : Arena.Slope.Setting b f.p f.q D d)
+  (mem : ∀ (w : Arena.Site), w ∈ V ↔ Arena.Slope.Linked b f.p f.q w) (ne : v ≠ Arena.O) (zero : f.m = 0)
+  (pos : if hi = true then 0 < f.hi else f.lo < 0)
+  (top :
+    Arena.Slope.TopRate b f.p f.q (Arena.Point.bandIndex f hi) (Arena.Point.orient hi * Arena.Point.EndRate f hi) 1)
+  (okg : (Arena.Alt.Face.doubleTest g b !hi) = true)
+  (blockf :
+    Arena.Point.Block b f.p f.q (Arena.Point.BandPhase b f.p f.q v (Arena.Point.bandIndex f hi))
+      (Arena.Point.faceAxis g !hi) (Arena.Point.faceAxis f hi) false)
+  (blockg :
+    Arena.Point.Block b f.p f.q (Arena.Point.BandPhase b f.p f.q v (Arena.Point.bandIndex f hi))
+      (Arena.Point.faceAxis f hi) (Arena.Point.faceAxis g !hi) true) :
+  Arena.Alt.pairOK b f g v hi = true
+Arena.Point.band_rise {b : Arena.Field} {f g : Arena.Signed} {p q : ℕ} {X Y t : Arena.Site} {dual : Bool} (hp : 0 < p)
+  (hq : 0 < q) (real : Arena.Slope.Band b p q t f) (base : Arena.Point.LowCap p q t f)
+  (pos : Arena.Point.Aligned p q t Y) (step : Arena.Point.Up b p q X Y dual f g) : Arena.Slope.Band b p q t g
+Arena.Point.coneShot_either {b : Arena.Field} {c : Arena.Signed} {A : Arena.Site → Prop} {u X Y : Arena.Site} {r R : ℤ}
+  {p q : ℕ} (hp : 0 < p) (hq : 0 < q) (per : Arena.Axial b p q) (hb : Arena.Stable b) (det : Arena.determinant X Y ≠ 0)
+  (match' : ∀ (z : Arena.Site), r < Arena.projection X z → r < Arena.projection Y z → c z = ↑(b z))
+  (pol : Arena.Point.Polar b u) (ne : u ≠ Arena.O) (nx : 0 ≤ Arena.projection X u) (ny : 0 ≤ Arena.projection Y u)
+  (base : ∀ (x : Arena.Site), A x → Arena.projection X x ≤ R ∨ Arena.projection Y x ≤ R)
+  (deep : Arena.Point.DeepFire c A X Y) : ∃ M, Arena.Point.ConeShot c A X Y r M ∨ Arena.Point.ConeShot c A Y X r M
+Arena.Point.contact_arm {b : Arena.Field} {P : Arena.Site → Prop} {p q : ℕ} {X Y z : Arena.Site} {r d : ℤ}
+  {dx dy : Bool} (hb : Arena.Stable b) (per : Arena.Axial b p q) (hp : 0 < p) (hq : 0 < q) (nz : X ≠ Arena.O)
+  (block : ¬Arena.Point.ReverseOffer b p q X Y dx) (xa : Arena.Point.Axis b P X Y dx (r + d))
+  (ya : Arena.Point.Axis b P Y X dy (r + d)) (local' : Arena.Point.InnerQuota b P X Y r) (le : ↑(Arena.radius X) ≤ d)
+  (root : P z) (deep : r + d + ↑(Arena.Point.armBudget p q Y) ≤ Arena.projection Y z) :
+  ∃ t, Arena.Point.Reach (Arena.Point.Arm P Y z p q) z t ∧ Arena.projection X t ≤ r + d
+Arena.Point.corner_exclusion {b : Arena.Field} {P : Arena.Site → Prop} {p q : ℕ} {X Y z : Arena.Site} {r d M : ℤ}
+  {dx dy : Bool} (hb : Arena.Stable b) (per : Arena.Axial b p q) (hp : 0 < p) (hq : 0 < q)
+  (det : Arena.determinant X Y ≠ 0) (blockX : ¬Arena.Point.ReverseOffer b p q X Y dx)
+  (blockY : ¬Arena.Point.ReverseOffer b p q Y X dy) (xa : Arena.Point.Axis b P X Y dx (r + d))
+  (ya : Arena.Point.Axis b P Y X dy (r + d)) (local' : Arena.Point.InnerQuota b P X Y r) (leX : ↑(Arena.radius X) ≤ d)
+  (leY : ↑(Arena.radius Y) ≤ d) (exit : Arena.Point.CornerExit P X Y (r + d) M) (margin : r + d ≤ M)
+  (deepX : M + ↑(Arena.radius X) + ↑(Arena.Point.armBudget p q X) ≤ Arena.projection X z)
+  (deepY : M + 1 + ↑(Arena.Point.armBudget p q Y) ≤ Arena.projection Y z) : ¬P z
+Arena.Point.first_fire {b a : Arena.Field} {p q : ℕ} {X Y : Arena.Site} {xs : List (Arena.Site × ℕ)} {H : Arena.Signed}
+  {m L n K : ℤ} (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H)
+  (s : Arena.Point.SideInfo b p q X Y H) (t : Arena.Point.SideInfo b p q X (Arena.Point.neg Y) H)
+  (one : Arena.Point.Plateau b Y s.F H m L) (two : Arena.Point.Plateau b (Arena.Point.neg Y) t.F H n K) :
+  Arena.Point.UnboundedFire (Arena.Slope.res b H) (Arena.Point.saturated xs a H) Y ∨
+    Arena.Point.UnboundedFire (Arena.Slope.res b H) (Arena.Point.saturated xs a H) (Arena.Point.neg Y)
+Arena.Point.front_alternative {b : Arena.Field} {F : Arena.Region} {p q : ℕ} {n : Arena.Site} (hb : Arena.Stable b)
+  (rec' : Arena.Point.Recurrent b) (per : Arena.Axial b p q) (hp : 0 < p) (hq : 0 < q) (fort : Arena.Fort b F)
+  (ne : n ≠ Arena.O) (lo : ℤ) (floor : ∀ (x : Arena.Site), F x = true → lo ≤ Arena.projection n x) :
+  Arena.FullFront b n ∨
+    ∃ m,
+      m ≠ Arena.O ∧
+        Arena.FullFront b m ∧
+          Arena.FullFront b (Arena.Point.neg m) ∧
+            Arena.Point.Narrow (Arena.Point.Sweep F p q) m ∧ Arena.Point.Narrow (fun x => ¬Arena.Point.Sweep F p q x) m
+Arena.Point.line_plane_split {V : List Arena.Site} {p q R : ℕ} (hp : 0 < p) (hq : 0 < q) (base : Arena.O ∈ V)
+  (ne : ∃ w ∈ V, w ≠ Arena.O) (bound : Arena.Point.BoundedList V R) :
+  Arena.Point.HasPlane V ∨
+    ∃ f,
+      Arena.Point.Segment p q R f ∧
+        Arena.Point.Facet V f ∧ (∀ v ∈ V, Arena.Slope.dot v f.t = 0) ∧ ∀ (hi : Bool), Arena.Point.segSlope f hi ∈ V
+Arena.Point.local_double {b : Arena.Field} {f g : Arena.Signed} {p q : ℕ} {X Y : Arena.Site} (hp : 0 < p) (hq : 0 < q)
+  (det : Arena.determinant X Y ≠ 0) (real : Arena.Slope.Local b f) (gx : Arena.Point.Guide b f X)
+  (gy : Arena.Point.Guide b f Y) (step : Arena.Point.Up b p q X Y true f g) : Arena.Slope.Local b g
+Arena.Point.local_mask {b : Arena.Field} {f : Arena.Signed} {X Y : Arena.Site} {P : Arena.Site → Prop}
+  (local' : Arena.Slope.Local b f) (gx : Arena.Point.Guide b f X) (gy : Arena.Point.Guide b f Y)
+  (supply : Arena.Point.WedgeMasks (Arena.Slope.res b f) P X Y) : Arena.Slope.Local b (Arena.Point.raise f P)
+Arena.Point.no_simple_fort {b a : Arena.Field} {p q : ℕ} {X Y : Arena.Site} {xs : List (Arena.Site × ℕ)}
+  {H : Arena.Signed} {m L n K : ℤ} {T : Arena.Site → Prop}
+  (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H) (s : Arena.Point.SideInfo b p q X Y H)
+  (t : Arena.Point.SideInfo b p q X (Arena.Point.neg Y) H) (one : Arena.Point.Plateau b Y s.F H m L)
+  (two : Arena.Point.Plateau b (Arena.Point.neg Y) t.F H n K)
+  (avoid : ∀ (x : Arena.Site), T x → ¬Arena.Point.saturated xs a H x)
+  (quota : ∀ (x : Arena.Site), T x → Arena.Point.SQuota (Arena.Slope.res b H) T x) (above : Arena.Point.SimpleTail T Y)
+  (below : Arena.Point.SimpleTail T (Arena.Point.neg Y)) (z : Arena.Site) : ¬T z
+Arena.Point.no_strip_escape {b : Arena.Field} {P : Arena.Site → Prop} {p q : ℕ} {X Y : Arena.Site} (hb : Arena.Stable b)
+  (rec' : Arena.Point.Recurrent b) (per : Arena.Axial b p q) (hp : 0 < p) (hq : 0 < q) (nz : X ≠ Arena.O)
+  (blocked : ¬Arena.FullFront b X) (lo : Arena.Point.Floored P X) (hi : Arena.Point.Capped P X) (K : ℤ)
+  (h : ∀ (x : Arena.Site), P x → K ≤ Arena.projection Y x → Arena.Point.Quota b P x) : Arena.Point.Capped P Y
+Arena.Point.not_point (a : Arena.Input) (no : Arena.pointTest a = false) :
+  (∃ h,
+      Arena.Point.Compact h ∧
+        Arena.Point.Raises (Arena.background a) h ∧ ∃ x, Arena.toll (Arena.width a + Arena.height a) 0 < h x) ∨
+    ∃ c v n,
+      Arena.Axial v (Arena.width a) (Arena.height a) ∧
+        Arena.Represents (Arena.background a) c v ∧
+          Arena.Stable c ∧ Arena.Point.Recurrent c ∧ n ≠ Arena.O ∧ Arena.FullFront c n
+Arena.Point.pinned_lower {b a : Arena.Field} {p q : ℕ} {g h : Arena.Signed} {v : Arena.Site}
+  {xs : List (Arena.Site × ℕ)} (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a h) (hp : 0 < p)
+  (hq : 0 < q) (acc : Arena.Slope.Accessible b p q v) (ag : Arena.Slope.Affine p q v g) :
+  ∃ K, ∀ (x : Arena.Site), -↑K ≤ h x - g x
+Arena.Point.pointTest_exact_bound (a : Arena.Input) (D : ℕ) (bound : Arena.OscillationBound (Arena.background a) D) :
+  Arena.OscillationBound (Arena.background a) (Arena.Point.pointBound a)
+Arena.Point.pointTest_explicit (a : Arena.Input) :
+  Arena.pointTest a = true ↔ Arena.OscillationBound (Arena.background a) (Arena.Point.pointBound a)
+Arena.Point.pointTest_iff (a : Arena.Input) :
+  Arena.pointTest a = true ↔ ∃ D, Arena.OscillationBound (Arena.background a) D
+Arena.Point.recurrent_front {b : Arena.Field} {p q : ℕ} {n : Arena.Site} (hb : Arena.Stable b)
+  (rec' : Arena.Point.Recurrent b) (per : Arena.Axial b p q) (hp : 0 < p) (hq : 0 < q) (ne : n ≠ Arena.O)
+  (h : Arena.HalfFort b n) : ∃ m, m ≠ Arena.O ∧ Arena.FullFront b m
+Arena.Point.redirect {b c : Arena.Field} {f : Arena.Signed} {p q : ℕ} {u X Y : Arena.Site} {dual : Bool}
+  (phase : Arena.Point.PhaseData b c p q f) (rec' : Arena.Point.Recurrent c) (pol : Arena.Point.Polar c u)
+  (det : Arena.determinant X Y ≠ 0) (nx : 0 ≤ Arena.projection X u) (ny : 0 ≤ Arena.projection Y u)
+  (simple : dual = false → 0 < Arena.projection Y u) (h : Arena.Point.ReverseOffer c p q X Y dual) (U T : Arena.Site)
+  (positive : 0 < Arena.projection T u) (test : Bool) :
+  Arena.Point.TotalOffer (Arena.Slope.res b f) p q X Y dual ∨ Arena.Point.ReverseOffer c p q U T test
+Arena.Point.redirect_simple {b c : Arena.Field} {f : Arena.Signed} {p q : ℕ} {u X Y : Arena.Site}
+  (phase : Arena.Point.PhaseData b c p q f) (rec' : Arena.Point.Recurrent c) (pol : Arena.Point.Polar c u)
+  (ny : 0 < Arena.projection Y u) (h : Arena.Point.ReverseOffer c p q X Y false) (U : Arena.Site) (test : Bool) :
+  Arena.Point.TotalOffer (Arena.Slope.res b f) p q X Y false ∨ Arena.Point.ReverseOffer c p q U Y test
+Arena.Point.reverse_offer {b : Arena.Field} {P : Arena.Site → Prop} {p q : ℕ} {z X Y : Arena.Site}
+  (per : Arena.Axial b p q) (hp : 0 < p) (hq : 0 < q) {dual : Bool} (root : P z) (ceiling : Arena.Point.Capped P Y)
+  (floor : Arena.Point.Floored P X) (last : dual = true → Arena.Point.Capped P X)
+  (quota :
+    ∀ (x : Arena.Site),
+      P x →
+        Arena.projection Y z - ↑(Arena.Point.armBudget p q Y) + ↑(Arena.radius Y) ≤ Arena.projection Y x →
+          Arena.Point.Quota b P x) :
+  Arena.Point.ReverseOffer b p q X Y dual
+Arena.Point.second_fire {b a : Arena.Field} {p q : ℕ} {X Y : Arena.Site} {xs : List (Arena.Site × ℕ)} {H : Arena.Signed}
+  {m L n K : ℤ} (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H)
+  (s : Arena.Point.SideInfo b p q X Y H) (t : Arena.Point.SideInfo b p q X (Arena.Point.neg Y) H)
+  (one : Arena.Point.Plateau b Y s.F H m L) (two : Arena.Point.Plateau b (Arena.Point.neg Y) t.F H n K) (N : ℤ) :
+  Arena.Point.UnboundedFire (Arena.Slope.res b H) (fun x => Arena.Point.saturated xs a H x ∨ N < Arena.projection Y x)
+    (Arena.Point.neg Y)
+Arena.Point.section_grows {c : Arena.Signed} {B U : Arena.Site → Prop} {z Y : Arena.Site} {P : List Arena.Site} {h : ℤ}
+  (gz : Arena.Point.Grow c B U z) (high : h ≤ Arena.projection Y z)
+  (below : ∀ (x : Arena.Site), B x → Arena.projection Y x < h)
+  (cover :
+    ∀ (x : Arena.Site),
+      Arena.Point.Grow c B U x → h ≤ Arena.projection Y x → Arena.projection Y x ≤ h + ↑(Arena.radius Y) → x ∈ P) :
+  Arena.Point.Grow c (fun x => x ∈ P) (fun x => h ≤ Arena.projection Y x) z
+Arena.Point.select_band {b : Arena.Field} {p q D : ℕ} {X Y v t : Arena.Site} {dy : Bool} (hp : 0 < p) (hq : 0 < q)
+  (per : Arena.Axial b p q) (bound : Arena.GradientBound b D) (start : ∃ f, Arena.Point.BandPhase b p q v t f)
+  (det : Arena.determinant X Y ≠ 0) (pos : Arena.Point.Aligned p q t Y)
+  (base : ∀ (f : Arena.Signed), Arena.Slope.Affine p q v f → Arena.Point.LowCap p q t f)
+  (dir : Arena.Point.Directions b p q (Arena.Point.BandPhase b p q v t) X Y false dy)
+  (bx : Arena.Point.Block b p q (Arena.Point.BandPhase b p q v t) X Y false)
+  (by' : Arena.Point.Block b p q (Arena.Point.BandPhase b p q v t) Y X dy) :
+  Arena.Point.PairPhase b p q (Arena.Point.BandPhase b p q v t) X Y false dy
+Arena.Point.select_disk {b : Arena.Field} {p q D : ℕ} {X Y v : Arena.Site} (hp : 0 < p) (hq : 0 < q)
+  (per : Arena.Axial b p q) (bound : Arena.GradientBound b D) (start : Arena.Slope.Accessible b p q v)
+  (det : Arena.determinant X Y ≠ 0) (gx : ∀ (f : Arena.Signed), Arena.Slope.Affine p q v f → Arena.Point.Guide b f X)
+  (gy : ∀ (f : Arena.Signed), Arena.Slope.Affine p q v f → Arena.Point.Guide b f Y)
+  (dir : Arena.Point.Directions b p q (Arena.Point.DiskPhase b p q v) X Y true true)
+  (bx : Arena.Point.Block b p q (Arena.Point.DiskPhase b p q v) X Y true)
+  (by' : Arena.Point.Block b p q (Arena.Point.DiskPhase b p q v) Y X true) :
+  Arena.Point.PairPhase b p q (Arena.Point.DiskPhase b p q v) X Y true true
+Arena.Point.select_segment {b : Arena.Field} {p q D : ℕ} {X Y v t : Arena.Site} (hp : 0 < p) (hq : 0 < q)
+  (per : Arena.Axial b p q) (bound : Arena.GradientBound b D) (start : ∃ f, Arena.Point.BandPhase b p q v t f)
+  (pos : Arena.Point.Aligned p q t Y)
+  (base : ∀ (f : Arena.Signed), Arena.Slope.Affine p q v f → Arena.Point.LowCap p q t f)
+  (dir :
+    ∀ (f : Arena.Signed) (c : Arena.Field),
+      Arena.Point.BandPhase b p q v t f →
+        Arena.Point.PhaseData b c p q f →
+          Arena.Point.Recurrent c → ∃ u, 0 < Arena.projection Y u ∧ Arena.Point.Polar c u)
+  (bx : Arena.Point.Block b p q (Arena.Point.BandPhase b p q v t) X Y false)
+  (bn : Arena.Point.Block b p q (Arena.Point.BandPhase b p q v t) (Arena.Point.neg X) Y false) :
+  Arena.Point.SidePhase b p q (Arena.Point.BandPhase b p q v t) X Y
+Arena.Point.shoots_of_reach {b : Arena.Field} {c : Arena.Signed} {A : Arena.Site → Prop} {u Y : Arena.Site} {p q : ℕ}
+  {r : ℤ} (hp : 0 < p) (hq : 0 < q) (per : Arena.Axial b p q) (hb : Arena.Stable b)
+  (match' : ∀ (z : Arena.Site), r ≤ Arena.projection Y z → c z = ↑(b z)) (pol : Arena.Point.Polar b u)
+  (up : 0 < Arena.projection Y u) (base : ∀ (z : Arena.Site), A z → Arena.projection Y z < r)
+  (reach : ∀ (L : ℤ), ∃ z, Arena.Point.Fire c A z ∧ L < Arena.projection Y z) : Arena.Point.Shoots c A Y
+Arena.Point.side_exclusion {b : Arena.Field} {P : Arena.Site → Prop} {p q : ℕ} {X Y z : Arena.Site} {r M : ℤ}
+  (per : Arena.Axial b p q) (hp : 0 < p) (hq : 0 < q) (det : Arena.determinant X Y ≠ 0)
+  (block : ¬Arena.Point.ReverseOffer b p q X Y false)
+  (block' : ¬Arena.Point.ReverseOffer b p q (Arena.Point.neg X) Y false)
+  (local' : ∀ (x : Arena.Site), P x → r + ↑(Arena.radius Y) ≤ Arena.projection Y x → Arena.Point.Quota b P x)
+  (cap : Arena.Point.Capped P Y) (exit : Arena.Point.SideExit P Y M) (margin : r ≤ M)
+  (deepY : M + 1 + ↑(Arena.Point.armBudget p q Y) ≤ Arena.projection Y z) : ¬P z
+Arena.Point.strip_iff {b a : Arena.Field} {p q D : ℕ} {xs : List (Arena.Site × ℕ)} {d : Arena.Signed}
+  (u : Arena.Slope.Setting b p q D d) (thin : ¬Arena.Slope.HasArea b p q)
+  (nonzero : ∃ v, Arena.Slope.Linked b p q v ∧ v ≠ Arena.O) :
+  Arena.Point.StripNo b xs a ↔ ¬Arena.Finite.PinPossible b xs a
+Arena.Point.strip_shape {b a : Arena.Field} {p q : ℕ} {X Y : Arena.Site} {xs : List (Arena.Site × ℕ)} {H : Arena.Signed}
+  {m L n K : ℤ} (env : Arena.Finite.PinnedEnvelope b (Arena.Finite.sources xs) a H)
+  (s : Arena.Point.SideInfo b p q X Y H) (t : Arena.Point.SideInfo b p q X (Arena.Point.neg Y) H)
+  (per : Arena.Axial b p q) (one : Arena.Point.Plateau b Y s.F H m L)
+  (two : Arena.Point.Plateau b (Arena.Point.neg Y) t.F H n K) :
+  Arena.Finite.Shape (Arena.Point.stripSlopes s t) (p * q) H
+Arena.Point.zero_normalize {b : Arena.Field} {p q D : ℕ} (hb : Arena.Stable b) (hp : 0 < p) (hq : 0 < q)
+  (per : Arena.Axial b p q) (bound : Arena.GradientBound b D)
+  (exclude :
+    ∀ (f : Arena.Signed), Arena.Slope.Affine p q Arena.O f → Arena.Slope.Good b f → ¬Arena.Point.FreePhase b p q f) :
+  ∃ f c, Arena.Slope.Affine p q Arena.O f ∧ Arena.Point.PhaseData b c p q f ∧ Arena.Point.Recurrent c
+Arena.Questions.covers (b : Arena.Questions.Grid) :
+  Arena.RankTwo b ↔ ∃ a, 0 < a.1 ∧ 0 < a.2.1 ∧ Arena.Questions.tiled a = b
+Arena.Questions.criticalMass_comp : Computable Arena.Questions.criticalMass
+Arena.Questions.criticalMass_correct (a : Arena.Questions.Rectangle) (hp : 0 < a.1) (hq : 0 < a.2.1)
+  (hs : ∀ (x : Arena.Questions.Point), Arena.Questions.tiled a x ≤ 3) :
+  (Arena.Questions.criticalMass a = 0 ↔
+      ¬∃ m, 0 < m ∧ ∀ (x : Arena.Questions.Point), Arena.Questions.infiniteAt (Arena.Questions.atOrigin a m) x) ∧
+    ∀ (m : ℕ),
+      0 < m →
+        ((∀ (x : Arena.Questions.Point), Arena.Questions.infiniteAt (Arena.Questions.atOrigin a m) x) ↔
+          0 < Arena.Questions.criticalMass a ∧ Arena.Questions.criticalMass a ≤ m)
+Arena.Questions.criticalMass_least (a : Arena.Questions.Rectangle) (hp : 0 < a.1) (hq : 0 < a.2.1)
+  (hs : ∀ (x : Arena.Questions.Point), Arena.Questions.tiled a x ≤ 3) (hit : Arena.Questions.decideLevine a = true) :
+  IsLeast {m | 0 < m ∧ ∀ (x : Arena.Questions.Point), Arena.Questions.infiniteAt (Arena.Questions.atOrigin a m) x}
+    (Arena.Questions.criticalMass a)
+Arena.Questions.criticalMass_machine :
+  ∃ c,
+    ∀ (a : Arena.Questions.Rectangle),
+      (∃ t,
+          Nat.Partrec.Code.evaln t c (Encodable.encode a) = some (Encodable.encode (Arena.Questions.criticalMass a))) ∧
+        ∀ (t y : ℕ),
+          Nat.Partrec.Code.evaln t c (Encodable.encode a) = some y →
+            y = Encodable.encode (Arena.Questions.criticalMass a)
+Arena.Questions.criticalMass_positive (a : Arena.Questions.Rectangle) :
+  0 < Arena.Questions.criticalMass a ↔ Arena.Questions.decideLevine a = true
+Arena.Questions.decideLevine_pr : Primrec Arena.Questions.decideLevine
+Arena.Questions.decidePC_comp : Computable Arena.Questions.decidePC
+Arena.Questions.decideRobust_pr : Primrec Arena.Questions.decideRobust
+Arena.Questions.decideSite_comp : Computable Arena.Questions.decideSite
+Arena.Questions.decideWork_comp : Computable Arena.Questions.decideWork
+Arena.Questions.deposit_sum (h : Arena.Questions.Grid) (xs : List (Arena.Questions.Point × ℕ))
+  (x : Arena.Questions.Point) : Arena.deposit h xs x = h x + (List.map (fun p => if x = p.1 then p.2 else 0) xs).sum
+Arena.Questions.finite_iff (h : Arena.Questions.Grid) (x : Arena.Questions.Point) :
+  Arena.Questions.finiteAt h x ↔ ¬Arena.InfiniteAt h x
+Arena.Questions.infinite_iff (h : Arena.Questions.Grid) (x : Arena.Questions.Point) :
+  Arena.Questions.infiniteAt h x ↔ Arena.InfiniteAt h x
+Arena.Questions.levine : Arena.Questions.Levine
+Arena.Questions.levine_correct (a : Arena.Questions.Rectangle) (hp : 0 < a.1) (hq : 0 < a.2.1)
+  (hs : ∀ (x : Arena.Questions.Point), Arena.Questions.tiled a x ≤ 3) :
+  (Arena.Questions.decideLevine a = true ↔
+      ∃ m, 0 < m ∧ ∀ (x : Arena.Questions.Point), Arena.Questions.infiniteAt (Arena.Questions.atOrigin a m) x) ∧
+    (Arena.Questions.decideLevine a = false ↔
+      ∀ (m : ℕ),
+        0 < m →
+          (∀ (x : Arena.Questions.Point), Arena.Questions.finiteAt (Arena.Questions.atOrigin a m) x) ∧
+            ∃ x, ∀ (t : ℕ), (Arena.Questions.rounds (Arena.Questions.atOrigin a m) t).2 x = 0)
+Arena.Questions.lupercio : Arena.Questions.Lupercio
+Arena.Questions.machines :
+  (∃ c,
+      ∀ (a : Arena.Questions.Rectangle),
+        ∃ t,
+          Nat.Partrec.Code.evaln t c (Encodable.encode a) = some (Encodable.encode (Arena.Questions.decideLevine a))) ∧
+    (∃ c,
+        ∀ (z : Arena.Questions.Request),
+          ∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode z) = some (Encodable.encode (Arena.Questions.decidePC z))) ∧
+      ∃ c,
+        ∀ (z : Arena.Questions.Request × Arena.Questions.Point),
+          ∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode z) = some (Encodable.encode (Arena.Questions.decideSite z))
+Arena.Questions.pc90336 : Arena.Questions.PC90336
+Arena.Questions.pc_correct (z : Arena.Questions.Request) (hp : 0 < z.1.1) (hq : 0 < z.1.2.1) :
+  (Arena.Questions.decidePC z = true ↔ Arena.Questions.finiteAt (Arena.Questions.initial z) (0, 0)) ∧
+    (Arena.Questions.decidePC z = true ↔
+        ∃ B, ∀ (x : Arena.Questions.Point) (t : ℕ), (Arena.Questions.rounds (Arena.Questions.initial z) t).2 x ≤ B) ∧
+      (Arena.Questions.decidePC z = false ↔
+        ∀ (x : Arena.Questions.Point), Arena.Questions.infiniteAt (Arena.Questions.initial z) x)
+Arena.Questions.raw_eq (a : Arena.Questions.Rectangle) (hp : 0 < a.1) (hq : 0 < a.2.1) :
+  Arena.Torus.raw (Arena.Questions.indexTable a) = Arena.Questions.tiled a
+Arena.Questions.robust_correct (a : Arena.Questions.Rectangle) (hp : 0 < a.1) (hq : 0 < a.2.1)
+  (hs : ∀ (x : Arena.Questions.Point), Arena.Questions.tiled a x ≤ 3) :
+  (Arena.Questions.decideRobust a = true ↔
+      ∀ (m : ℕ), 0 < m → ∃ K, ∀ (w : List Arena.Site), Arena.Legal (Arena.Questions.atOrigin a m) w → w.length ≤ K) ∧
+    (Arena.Questions.decideRobust a = true ↔
+      ∀ (xs : List (Arena.Questions.Point × ℕ)),
+        ∃ K, ∀ (w : List Arena.Site), Arena.Legal (Arena.Questions.initial (a, xs)) w → w.length ≤ K)
+Arena.Questions.robust_machine :
+  ∃ c,
+    ∀ (a : Arena.Questions.Rectangle),
+      (∃ t,
+          Nat.Partrec.Code.evaln t c (Encodable.encode a) = some (Encodable.encode (Arena.Questions.decideRobust a))) ∧
+        ∀ (t y : ℕ),
+          Nat.Partrec.Code.evaln t c (Encodable.encode a) = some y →
+            y = Encodable.encode (Arena.Questions.decideRobust a)
+Arena.Questions.rounds_eq (h : Arena.Questions.Grid) (t : ℕ) :
+  Arena.Questions.rounds h t = (Arena.Torus.state h t, Arena.count h t)
+Arena.Questions.site_correct (z : Arena.Questions.Request × Arena.Questions.Point) (hp : 0 < z.1.1.1)
+  (hq : 0 < z.1.1.2.1) :
+  Arena.Questions.decideSite z = true ↔ Arena.Questions.infiniteAt (Arena.Questions.initial z.1) z.2
+Arena.Questions.stable_eq (a : Arena.Questions.Rectangle) (hp : 0 < a.1) (hq : 0 < a.2.1)
+  (hs : ∀ (x : Arena.Questions.Point), Arena.Questions.tiled a x ≤ 3) :
+  Arena.background (Arena.Questions.indexTable a) = Arena.Questions.tiled a
+Arena.Questions.start_eq (z : Arena.Questions.Request) (hp : 0 < z.1.1) (hq : 0 < z.1.2.1) :
+  Arena.deposit (Arena.Torus.raw (Arena.Questions.indexRequest z).1) (Arena.Questions.indexRequest z).2 =
+    Arena.Questions.initial z
+Arena.Questions.work_correct (z : Arena.Questions.Request) (hp : 0 < z.1.1) (hq : 0 < z.1.2.1) :
+  (Arena.Questions.decideWork z = true ↔
+      ∃ K, ∀ (w : List Arena.Site), Arena.Legal (Arena.Questions.initial z) w → w.length ≤ K) ∧
+    (Arena.Questions.decideWork z = true ↔
+        ∃ w,
+          Arena.Legal (Arena.Questions.initial z) w ∧
+            ∀ (x : Arena.Site), Arena.chips (Arena.Questions.initial z) w x ≤ 3) ∧
+      (Arena.Questions.decideWork z = true ↔
+        (∀ (x : Arena.Questions.Point), Arena.Questions.tiled z.1 x ≤ 3) ∧
+          ∃ t, ∀ (x : Arena.Questions.Point), (Arena.Questions.rounds (Arena.Questions.initial z) t).1 x ≤ 3)
+Arena.Questions.work_machine :
+  ∃ c,
+    ∀ (z : Arena.Questions.Request),
+      (∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode z) = some (Encodable.encode (Arena.Questions.decideWork z))) ∧
+        ∀ (t y : ℕ),
+          Nat.Partrec.Code.evaln t c (Encodable.encode z) = some y → y = Encodable.encode (Arena.Questions.decideWork z)
+Arena.Regular.lipschitz {b w : Arena.Field} {p q T : ℕ} (h : Arena.Regular b T w) (hp : 0 < p) (hq : 0 < q)
+  (per : Arena.Axial b p q) (hw : Arena.Stabilizer b w) : Arena.Lipschitz w (Arena.regularGradient p q T)
+Arena.Runtime.Verifier.effective (v : Arena.Runtime.Verifier) : Computable v.rawDecision
+Arena.Runtime.Verifier.gradient (v : Arena.Runtime.Verifier) {a : Arena.Input} (ha : Arena.Finite.ResidualExplosive a) :
+  Arena.GradientBound (Arena.background a)
+    (Arena.Finite.gradientCost (Arena.width a) (Arena.height a) (v.firstFailure a ha))
+Arena.Runtime.Verifier.hasFailure (v : Arena.Runtime.Verifier) {a : Arena.Input}
+  (ha : Arena.Finite.ResidualExplosive a) : ∃ m, v.pinned (Arena.Finite.oneSite a m) ha = false
+Arena.Runtime.Verifier.pinned_iff (v : Arena.Runtime.Verifier) {z : Arena.Finite.Probe} (hz : Arena.Finite.Eligible z) :
+  v.pinned z hz = true ↔ Arena.Finite.Possible z
+Arena.Runtime.Verifier.raw_correct (v : Arena.Runtime.Verifier) : Arena.Torus.DecidesPC Arena.Torus.raw v.rawDecision
+Arena.Runtime.Verifier.residual_iff (v : Arena.Runtime.Verifier) (z : Arena.Torus.Query)
+  (hz : Arena.Finite.ResidualExplosive z.1) : v.residual z hz = true ↔ Arena.Runtime.Settles z
+Arena.Runtime.basis_computable : Computable Arena.Runtime.pcBasis
+Arena.Runtime.basis_primrec : Primrec Arena.Runtime.levineBasis
+Arena.Runtime.decisions :
+  (Primrec Arena.Runtime.levine ∧
+      ∀ (a : Arena.Input),
+        Arena.Runtime.levine a = true ↔
+          ∃ m,
+            0 < m ∧
+              ∀ (x : Arena.Site) (k : ℕ),
+                ∃ w, Arena.Legal (Arena.add (Arena.background a) Arena.O m) w ∧ k ≤ Arena.visits w x) ∧
+    Computable Arena.Runtime.pc ∧
+      ∀ (z : Arena.Torus.Query),
+        Arena.Runtime.pc z = true ↔ ¬∀ (k : ℕ), ∃ t, k ≤ Arena.count (Arena.deposit (Arena.Torus.raw z.1) z.2) t Arena.O
+Arena.Runtime.halts {α β : Type} [Encodable α] [Encodable β] {y : α → Bool} {n : β → Bool} {P : Prop}
+  (hy : P ↔ ∃ a, y a = true) (hn : ¬P ↔ ∃ b, n b = true) :
+  ∃ k, (Arena.Runtime.sampleCode y k || Arena.Runtime.sampleCode n k) = true
+Arena.Runtime.levineBasis_correct (u : Arena.Torus.Skew.Data) :
+  Arena.Runtime.levineBasis u = true ↔ Arena.Torus.Skew.ExplosiveTable u
+Arena.Runtime.levine_eq (a : Arena.Input) : Arena.Runtime.levine a = Arena.Alt.solve a
+Arena.Runtime.levine_primrec : Primrec Arena.Runtime.levine ∧ Arena.DecidesLevine Arena.Runtime.levine
+Arena.Runtime.machines :
+  (∃ c,
+      ∀ (a : Arena.Input),
+        (∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode a) = some (Encodable.encode (Arena.Runtime.levine a))) ∧
+          ∀ (t y : ℕ),
+            Nat.Partrec.Code.evaln t c (Encodable.encode a) = some y → y = Encodable.encode (Arena.Runtime.levine a)) ∧
+    ∃ c,
+      ∀ (z : Arena.Torus.Query),
+        (∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode z) = some (Encodable.encode (Arena.Runtime.pc z))) ∧
+          ∀ (t y : ℕ),
+            Nat.Partrec.Code.evaln t c (Encodable.encode z) = some y → y = Encodable.encode (Arena.Runtime.pc z)
+Arena.Runtime.pcBasis_correct (z : Arena.Torus.Skew.Request) :
+  Arena.Runtime.pcBasis z = true ↔ Arena.Torus.Skew.Settles z
+Arena.Runtime.pc_computable : Computable Arena.Runtime.pc
+Arena.Runtime.pc_correct : Arena.Torus.DecidesPC Arena.Torus.raw Arena.Runtime.pc
+Arena.Runtime.point_iff (z : Arena.Torus.Query) (h : Arena.pointTest z.1 = true) :
+  Arena.Runtime.point z h = true ↔ Arena.Runtime.Settles z
+Arena.Runtime.polygon_eq (z : Arena.Finite.Probe) (w : Arena.Finite.PolygonNoCode) :
+  Arena.Runtime.polygon z w = Arena.Finite.polygonNoTest z w
+Arena.Runtime.polygon_primrec : Primrec₂ Arena.Runtime.polygon
+Arena.Runtime.race_iff {α β : Type} [Encodable α] [Encodable β] {P : Prop} {y : α → Bool} {n : β → Bool}
+  (hy : P ↔ ∃ a, y a = true) (hn : ¬P ↔ ∃ b, n b = true) : Arena.Runtime.race y n hy hn = true ↔ P
+Arena.Runtime.threshold_computable : Computable Arena.Runtime.threshold
+Arena.Runtime.threshold_exact (a : Arena.Input) (m : ℕ) (hm : 0 < m) :
+  Arena.WordExplodes (Arena.add (Arena.background a) Arena.O m) ↔
+    0 < Arena.Runtime.threshold a ∧ Arena.Runtime.threshold a ≤ m
+Arena.Runtime.threshold_positive (a : Arena.Input) :
+  0 < Arena.Runtime.threshold a ↔ Arena.Explosive (Arena.background a)
+Arena.Six.double : Arena.Explodes (Arena.add Arena.Six.base Arena.Six.source 2)
+Arena.Six.exact_one : Arena.Odometer (Arena.add Arena.Six.base Arena.Six.source 1) Arena.Six.top
+Arena.Six.first_mass : Arena.Runtime.threshold Arena.Six.centered = 2
+Arena.Six.original_answers :
+  Arena.Questions.decideLevine Arena.Six.rectangle = true ∧
+    Arena.Questions.decidePC (Arena.Six.rectangle, [((1, 0), 1)]) = true ∧
+      Arena.Questions.decidePC (Arena.Six.rectangle, [((1, 0), 2)]) = false
+Arena.Slope.Band.engulf_local {b : Arena.Field} {f w : Arena.Signed} {p q : ℕ} {t : Arena.Site}
+  (hb : Arena.Slope.Band b p q t f) (hp : 0 < p) (hq : 0 < q) (gw : Arena.Slope.Good b w)
+  (upper : ∀ (r : ℕ), ∃ B, ∀ (x : Arena.Site), (Arena.Slope.level p q t x).natAbs ≤ r → w x ≤ B)
+  (outside : ∀ (A : ℤ), ∃ L, ∀ (x : Arena.Site), L ≤ (Arena.Slope.level p q t x).natAbs → w x + A ≤ f x) :
+  Arena.Slope.Local b w
+Arena.Slope.Band.propagate {b : Arena.Field} {f g : Arena.Signed} {p q : ℕ} {t : Arena.Site} {l : Arena.Slope.Template}
+  {n m k d : ℤ} (hb : Arena.Slope.Band b p q t f) (hp : 0 < p) (hq : 0 < q) (lf : Arena.Slope.Fits l 1 f)
+  (lg : Arena.Slope.Fits l 1 g) (vl : Arena.Slope.Valid b l) (cg : Arena.Slope.Cyl (Arena.Slope.lattice p q t) g)
+  (rf : Arena.Slope.Rate p q t f n k) (rg : Arena.Slope.Rate p q t g m d) (hk : 0 < k) (hd : 0 < d) (hm : 0 ≤ m)
+  (gap : n * d < m * k) : Arena.Slope.Band b p q t g
+Arena.Slope.Cap.subadd {b : Arena.Field} {z : Arena.Site} {d : Arena.Signed} (hd : Arena.Slope.Cap b d)
+  (hz : Arena.Period b z) (x : Arena.Site) : d (Arena.shift x z) ≤ d x + d z
+Arena.Slope.EndRate.top {b : Arena.Field} {p q D : ℕ} {t s : Arena.Site} {n k : ℤ}
+  (top : Arena.Slope.EndRate b p q t n k) (fr : Arena.Slope.Frame p q t s) (per : Arena.Axial b p q)
+  (grad : Arena.GradientBound b D) : Arena.Slope.TopRate b p q t n k
+Arena.Slope.Fits.floor {l : Arena.Slope.Template} {f : Arena.Signed} {k : ℤ} (hf : Arena.Slope.Fits l k f)
+  (hk : 0 < k) : Arena.Slope.Fits l 1 fun x => f x / k
+Arena.Slope.Fits.good_floor {b : Arena.Field} {l : Arena.Slope.Template} {f : Arena.Signed} {k : ℤ}
+  (hf : Arena.Slope.Fits l k f) (hk : 0 < k) (hl : Arena.Slope.Valid b l) : Arena.Slope.Good b fun x => f x / k
+Arena.Slope.Frame.rise {b : Arena.Field} {p q : ℕ} {t s : Arena.Site} {n k : ℤ} (fr : Arena.Slope.Frame p q t s)
+  (per : Arena.Axial b p q) (hn : 0 ≤ n) (hk : 0 < k) (D : ℕ) (no : ¬Arena.Slope.Pass b p q t n k) :
+  Arena.Slope.RiseBound b p q t s D n k
+Arena.Slope.Frame.sharp {b : Arena.Field} {p q D : ℕ} {s t : Arena.Site} (fr : Arena.Slope.Frame p q t s)
+  (hb : Arena.Stable b) (per : Arena.Axial b p q) (grad : Arena.GradientBound b D) :
+  ∃ n k,
+    Arena.Slope.TopRate b p q t n k ∧ ¬Arena.Slope.Pass b p q t n k ∧ ∀ (D₀ : ℕ), Arena.Slope.RiseBound b p q t s D₀ n k
+Arena.Slope.Frame.top_exists {b : Arena.Field} {p q D : ℕ} {s t : Arena.Site} (fr : Arena.Slope.Frame p q t s)
+  (hb : Arena.Stable b) (per : Arena.Axial b p q) (grad : Arena.GradientBound b D) :
+  ∃ n k, Arena.Slope.TopRate b p q t n k
+Arena.Slope.Good.differences {b : Arena.Field} {f : Arena.Signed} (hf : Arena.Slope.Good b f) :
+  Arena.Slope.Valid b (Arena.Slope.differences f)
+Arena.Slope.HasArea.basis {b : Arena.Field} {p q D : ℕ} {d : Arena.Signed} (h : Arena.Slope.HasArea b p q)
+  (u : Arena.Slope.Setting b p q D d) :
+  ∃ v w,
+    Arena.Slope.Linked b p q v ∧
+      Arena.Slope.Linked b p q w ∧
+        Arena.Slope.Within v (Arena.Slope.smallBox p q) ∧
+          Arena.Slope.Within w (Arena.Slope.smallBox p q) ∧ Arena.determinant v w ≠ 0
+Arena.Slope.Inner.transfer {b : Arena.Field} {p q D : ℕ} {v : Arena.Site} {F d g : Arena.Signed}
+  {l : Arena.Slope.Template} {k : ℤ} (h : Arena.Slope.Inner b p q v k) (u : Arena.Slope.Setting b p q D d) (hk : 0 < k)
+  (af : Arena.Slope.Affine p q v F) (lf : Arena.Slope.Fits l k F) (vl : Arena.Slope.Valid b l)
+  (lg : Arena.Slope.Fits l 1 g) : Arena.Slope.Local b g
+Arena.Slope.IntegerCell.diameter {b : Arena.Field} {p q : ℕ} {v w : Arena.Site} {l : Arena.Slope.Template} {k : ℤ}
+  (m : Arena.Slope.IntegerCell p q l v) (m' : Arena.Slope.Member p q l w k) (hp : 0 < p) (hq : 0 < q)
+  (hl : Arena.Slope.Valid b l) (hk : 0 < k) :
+  (k * v.1 - w.1).natAbs ≤ k.natAbs * Arena.Slope.span p q ∧ (k * v.2 - w.2).natAbs ≤ k.natAbs * Arena.Slope.span p q
+Arena.Slope.Linked.accessible {b : Arena.Field} {p q : ℕ} {v : Arena.Site} (h : Arena.Slope.Linked b p q v)
+  (hb : Arena.Stable b) : Arena.Slope.Accessible b p q v
+Arena.Slope.Linked.cross {b : Arena.Field} {p q : ℕ} {t v : Arena.Site} (h : Arena.Slope.Linked b p q v) (hp : 0 < p)
+  (hq : 0 < q) (pos : 0 < Arena.Slope.dot v t) : Arena.Slope.Crossing b p q t
+Arena.Slope.Linked.line_box {b : Arena.Field} {p q D r : ℕ} {v w : Arena.Site} {d : Arena.Signed}
+  (lv : Arena.Slope.Linked b p q v) (u : Arena.Slope.Setting b p q D d) (nw : w ≠ Arena.O)
+  (det : Arena.determinant w v = 0) (bw : Arena.Slope.Within w r) : Arena.Slope.Within v (Arena.Slope.radial p q * r)
+Arena.Slope.Linked.normal_exists {b : Arena.Field} {p q D : ℕ} {t v : Arena.Site} {d f : Arena.Signed}
+  (lv : Arena.Slope.Linked b p q v) (u : Arena.Slope.Setting b p q D d) (af : Arena.Slope.Affine p q v f)
+  (loc : Arena.Slope.Local b f) (ne : t ≠ Arena.O)
+  (sup : ∀ (w : Arena.Site), Arena.Slope.Linked b p q w → Arena.Slope.dot w t ≤ Arena.Slope.dot v t) :
+  ∃ i, i ≠ Arena.O ∧ Arena.Slope.NormalAt b p q f v i
+Arena.Slope.Linked.radius_bound {b : Arena.Field} {p q D : ℕ} {v : Arena.Site} {d : Arena.Signed}
+  (lv : Arena.Slope.Linked b p q v) (u : Arena.Slope.Setting b p q D d) : Arena.radius v ≤ Arena.Slope.budgetRadius p q
+Arena.Slope.Linked.under {b : Arena.Field} {p q D : ℕ} {v : Arena.Site} {d : Arena.Signed}
+  (h : Arena.Slope.Linked b p q v) (u : Arena.Slope.Setting b p q D d) : Arena.Slope.Under d p q v 1
+Arena.Slope.Local.join {b : Arena.Field} {f g : Arena.Signed} (hf : Arena.Slope.Local b f)
+  (hg : Arena.Slope.Local b g) : Arena.Slope.Local b fun x => max (f x) (g x)
+Arena.Slope.Local.modify {b : Arena.Field} {f g : Arena.Signed} (hf : Arena.Slope.Local b f) (hg : Arena.Slope.Good b g)
+  (equal : ∃ K, ∀ (x : Arena.Site), K < Arena.radius x → f x = g x) : Arena.Slope.Local b g
+Arena.Slope.Local.move {b : Arena.Field} {f : Arena.Signed} {z : Arena.Site} (hf : Arena.Slope.Local b f)
+  (hz : Arena.Period b z) : Arena.Slope.Local b fun x => f (Arena.shift x z)
+Arena.Slope.Local.splice {b : Arena.Field} {f g : Arena.Signed} {U : Arena.Site → Prop} [DecidablePred U]
+  (hf : Arena.Slope.Local b f) (hg : Arena.Slope.Good b g) (fin : ∃ R, ∀ (x : Arena.Site), U x → Arena.radius x ≤ R)
+  (edge : ∀ (x y : Arena.Site), U x → Arena.Adj x y → ¬U y → g y ≤ f y) :
+  Arena.Slope.Local b fun x => if U x then max (f x) (g x) else f x
+Arena.Slope.Member.integer {p q : ℕ} {v : Arena.Site} {l : Arena.Slope.Template} {k : ℤ}
+  (mem : Arena.Slope.Member p q l v k) (hp : 0 < p) (hq : 0 < q) (pl : Arena.Slope.TPeriodic p q l) (hk : 0 < k) :
+  ∃ w, Arena.Slope.IntegerCell p q l w
+Arena.Slope.Member.integer_ge {p q : ℕ} {v : Arena.Site} {l : Arena.Slope.Template} {k : ℤ}
+  (mem : Arena.Slope.Member p q l v k) (hp : 0 < p) (hq : 0 < q) (pl : Arena.Slope.TPeriodic p q l) (hk : 0 < k)
+  (t : Arena.Site) : ∃ w, Arena.Slope.IntegerCell p q l w ∧ Arena.Slope.dot v t ≤ k * Arena.Slope.dot w t
+Arena.Slope.Member.integer_outside {p q : ℕ} {t v : Arena.Site} {l : Arena.Slope.Template} {k : ℤ}
+  (mem : Arena.Slope.Member p q l v k) (hp : 0 < p) (hq : 0 < q) (pl : Arena.Slope.TPeriodic p q l) (hk : 0 < k) {m : ℤ}
+  (above : k * m < Arena.Slope.dot v t) : ∃ w, Arena.Slope.IntegerCell p q l w ∧ m < Arena.Slope.dot w t
+Arena.Slope.Mono.independent {p q : ℕ} {x y v i j : Arena.Site} {F : Arena.Signed} {k : ℤ}
+  (a : Arena.Slope.Mono F k x (Arena.moveBy p q i x)) (c : Arena.Slope.Mono F k y (Arena.moveBy p q j y))
+  (af : Arena.Slope.Affine p q v F) (hp : 0 < p) (hq : 0 < q) (hk : 0 < k) (ind : Arena.determinant i j ≠ 0) :
+  Arena.Slope.Color F k x y
+Arena.Slope.Pass.improve {b : Arena.Field} {p q : ℕ} {t : Arena.Site} {n k : ℤ} (pass : Arena.Slope.Pass b p q t n k)
+  (hb : Arena.Stable b) (hp : 0 < p) (hq : 0 < q) (hk : 0 < k) (hn : 0 ≤ n) (atn : Arena.Slope.Attain b p q t n k) :
+  ∃ a c l,
+    Arena.Slope.TPeriodic p q l ∧
+      Arena.Slope.Valid b l ∧
+        0 < c ∧
+          0 ≤ a ∧
+            n * c < a * k ∧
+              Arena.Slope.Member p q l (Arena.Slope.times n (Arena.Slope.normal t)) k ∧
+                Arena.Slope.Member p q l (Arena.Slope.times a (Arena.Slope.normal t)) c ∧ Arena.Slope.Attain b p q t a c
+Arena.Slope.Physical.join {b : Arena.Field} {f g : Arena.Signed} (hf : Arena.Slope.Physical b f)
+  (hg : Arena.Slope.Physical b g) : Arena.Slope.Physical b fun x => max (f x) (g x)
+Arena.Slope.Setting.no_combo {b : Arena.Field} {p q D : ℕ} {x y v : Arena.Site} {d : Arena.Signed}
+  (u : Arena.Slope.Setting b p q D d) (hv : v ≠ Arena.O) (x' : Arena.Slope.Under d p q x 1)
+  (y' : Arena.Slope.Under d p q y 1) {A B C : ℤ} (ha : 0 ≤ A) (hb : 0 ≤ B) (hc : 0 < C) (le : A + B ≤ C)
+  (eq :
+    Arena.shift (Arena.Slope.times A x) (Arena.Slope.times B y) =
+      Arena.Slope.times C (Arena.Slope.times (↑(Arena.Slope.radial p q)) v)) :
+  False
+Arena.Slope.Setting.no_plane {b : Arena.Field} {p q D : ℕ} {a : Arena.Site} {d : Arena.Signed}
+  (u : Arena.Slope.Setting b p q D d) (ha : a ≠ Arena.O) :
+  ¬Arena.Slope.Under d p q (Arena.Slope.times 2 (Arena.Slope.fullSlope p q a)) 1
+Arena.Slope.Setting.no_ray {b : Arena.Field} {p q D : ℕ} {v : Arena.Site} {d : Arena.Signed}
+  (u : Arena.Slope.Setting b p q D d) (hv : v ≠ Arena.O) :
+  ¬Arena.Slope.Under d p q (Arena.Slope.times (↑(Arena.Slope.radial p q)) v) 1
+Arena.Slope.Setting.segment_pass {b : Arena.Field} {p q D : ℕ} {d : Arena.Signed} (u : Arena.Slope.Setting b p q D d)
+  (thin : ¬Arena.Slope.HasArea b p q) (nonzero : ∃ v, Arena.Slope.Linked b p q v ∧ v ≠ Arena.O) :
+  Arena.Alt.segmentOK b p q (Arena.Slope.budgetRadius p q) = true
+Arena.Slope.TopRate.listed {b : Arena.Field} {p q D R : ℕ} {t s : Arena.Site} {n k : ℤ}
+  (top : Arena.Slope.TopRate b p q t n k) (fr : Arena.Slope.Frame p q t s) (hb : Arena.Stable b)
+  (per : Arena.Axial b p q) (grad : Arena.GradientBound b D) (bound : n ≤ k * ↑R) :
+  ∃ r ∈ Arena.Finite.rateList p q t R, r.1 * k = n * r.2 ∧ ¬Arena.Slope.Pass b p q t r.1 r.2
+Arena.Slope.axis_complete {b : Arena.Field} {f : Arena.Point.Face} {V : List Arena.Site} {hi : Bool} {v : Arena.Site}
+  {D : ℕ} {d : Arena.Signed} (u : Arena.Slope.Setting b f.p f.q D d) (plane : Arena.Point.HasPlane V)
+  (mem : Arena.Slope.LinkedList b f.p f.q V) (fa : Arena.Point.Facet V f) (rim : Arena.Point.Rim f hi v)
+  (ne : v ≠ Arena.O) : Arena.Alt.Face.doubleTest f b hi = true ∨ Arena.Slope.Single b f hi
+Arena.Slope.cylinder_slope_one {b : Arena.Field} {D : ℕ} {t a : Arena.Site} (hb : Arena.Stable b)
+  (s : Arena.Slope.Strip b a t) (hd : Arena.Slope.CylGradient b t D) : ∃ B, Arena.Slope.CylRise b a t B
+Arena.Slope.double_plane_iff {b : Arena.Field} {a : Arena.Site} {p q : ℕ} (hp : 0 < p) (hq : 0 < q)
+  (per : Arena.Axial b p q) (hb : Arena.Stable b) (ha : a ≠ Arena.O) :
+  (Arena.Slope.Local b fun x => 2 * Arena.Slope.dot a x) ↔ ¬Arena.Explosive b
+Arena.Slope.exact_envelope {b v w : Arena.Field} {D : ℕ} (env : Arena.Envelope b v (D + 1) w)
+  (sl : Arena.Slope.SlopeBound (fun z => -↑(w z)) D) : w = v
+Arena.Slope.explosive_iff_cap {b : Arena.Field} {p q : ℕ} (hp : 0 < p) (hq : 0 < q) (per : Arena.Axial b p q)
+  (hb : Arena.Stable b) : Arena.Explosive b ↔ ∃ d, Arena.Slope.Cap b d
+Arena.Slope.face_complete {b : Arena.Field} {f : Arena.Point.Face} {V : List Arena.Site} {D : ℕ} {d : Arena.Signed}
+  (u : Arena.Slope.Setting b f.p f.q D d) (plane : Arena.Point.HasPlane V) (mem : Arena.Slope.LinkedList b f.p f.q V)
+  (fa : Arena.Point.Facet V f) (L : ℕ) : Arena.Alt.Face.faceTest f b L = true
+Arena.Slope.flat_link {b : Arena.Field} {p q : ℕ} {w : Arena.Site} {l : Arena.Slope.Template} (hp : 0 < p) (hq : 0 < q)
+  (pl : Arena.Slope.TPeriodic p q l) (vl : Arena.Slope.Valid b l) (mem : Arena.Slope.IntegerCell p q l Arena.O)
+  (out : Arena.Slope.IntegerCell p q l w) : Arena.Slope.Linked b p q w
+Arena.Slope.front_labels {b c : Arena.Field} {p q : ℕ} {n : Arena.Site} {f : Arena.Signed}
+  (phase : Arena.Point.PhaseData b c p q f) (front : Arena.FullFront c n) (ne : n ≠ Arena.O) :
+  ∃ F,
+    Arena.Slope.Affine p q (Arena.Slope.fullSlope p q n) F ∧
+      ∀ (x : Arena.Site), Arena.Point.SQuota (Arena.Slope.res b f) (fun y => F x ≤ F y) x
+Arena.Slope.linked_list {b : Arena.Field} {p q D : ℕ} {d : Arena.Signed} (u : Arena.Slope.Setting b p q D d) :
+  ∃ V,
+    (∀ (v : Arena.Site), v ∈ V ↔ Arena.Slope.Linked b p q v) ∧
+      Arena.O ∈ V ∧ ∀ v ∈ V, Arena.radius v ≤ Arena.Slope.budgetRadius p q
+Arena.Slope.local_closure {b : Arena.Field} {d : Arena.Signed}
+  (h : ∀ (r : ℕ), ∃ f, Arena.Slope.Local b f ∧ ∀ (x : Arena.Site), Arena.radius x ≤ r → f x = d x) :
+  Arena.Slope.Local b d
+Arena.Slope.local_maximum {b : Arena.Field} {d : Arena.Signed}
+  (h : ∀ (x : Arena.Site), ∃ f, Arena.Slope.Local b f ∧ f x = d x ∧ ∀ (y : Arena.Site), f y ≤ d y) :
+  Arena.Slope.Local b d
+Arena.Slope.quota_mate {b : Arena.Field} {p q : ℕ} {v a i : Arena.Site} {G f : Arena.Signed} (hp : 0 < p) (hq : 0 < q)
+  (af : Arena.Slope.Affine p q v f) (ag : Arena.Slope.Affine p q a G)
+  (quota : ∀ (x : Arena.Site), Arena.Point.SQuota (Arena.Slope.res b f) (fun y => G x ≤ G y) x)
+  (pos : 0 < Arena.Slope.dot a i) : ∃ w, Arena.Slope.Mate b p q f w ∧ Arena.Slope.dot v i < Arena.Slope.dot w i
+Arena.Slope.ray_criterion {b : Arena.Field} {a : Arena.Site} {p q : ℕ} (hp : 0 < p) (hq : 0 < q)
+  (per : Arena.Axial b p q) (hb : Arena.Stable b) (ha : a ≠ Arena.O) :
+  ¬Arena.Explosive b ↔ ∃ C, ∀ (x : Arena.Site), ∃ f, Arena.Slope.Held b f ∧ 2 * Arena.Slope.dot a x ≤ f x + C
+Arena.Slope.tangent_or_integral {p q : ℕ} {v : Arena.Site} {F : Arena.Signed} {k : ℤ} (af : Arena.Slope.Affine p q v F)
+  (hp : 0 < p) (hq : 0 < q) (hk : 0 < k) (l : Arena.Slope.Template) :
+  (∃ w, v = Arena.Slope.times k w) ∨ ∃ w H, w ≠ Arena.O ∧ Arena.Slope.Affine p q w H ∧ Arena.Slope.FixedOn l k F H
+Arena.Torus.clocks (b σ : Arena.Field) (T n : ℕ) (x : Arena.Site) :
+  Arena.count (Arena.Torus.plus b σ) n x ≤
+      Arena.count b T x + Arena.count (Arena.Torus.plus (Arena.Torus.state b T) σ) n x ∧
+    Arena.count b T x + Arena.count (Arena.Torus.plus (Arena.Torus.state b T) σ) n x ≤
+      Arena.count (Arena.Torus.plus b σ) (T + n) x
+Arena.Torus.explosion_shift (b σ : Arena.Field) (T : ℕ) :
+  Arena.Explodes (Arena.Torus.plus b σ) ↔ Arena.Explodes (Arena.Torus.plus (Arena.Torus.state b T) σ)
+Arena.Torus.horizon_correct {b : Arena.Field} {p q : ℕ} (h : Arena.Axial b p q) (hp : 0 < p) (hq : 0 < q) :
+  Arena.Stable (Arena.Torus.state b (Arena.Torus.horizon p q)) ↔ ¬Arena.Explodes b
+Arena.Torus.odometer_shift (b σ : Arena.Field) (T : ℕ) {u : Arena.Field}
+  (hu : Arena.Odometer (Arena.Torus.plus (Arena.Torus.state b T) σ) u) :
+  Arena.Odometer (Arena.Torus.plus b σ) (Arena.Torus.plus (Arena.count b T) u)
+Arena.Torus.pc_reduction (a : Arena.Input) (xs : List (Arena.Site × ℕ)) :
+  ¬Arena.InfiniteAt (Arena.deposit (Arena.Torus.raw a) xs) Arena.O ↔
+    ∃ r, Arena.Torus.reduce a = some r ∧ ¬Arena.InfiniteAt (Arena.deposit (Arena.background r) xs) Arena.O
+Arena.Torus.pc_uniform (a : Arena.Input) (xs : List (Arena.Site × ℕ)) :
+  ¬Arena.InfiniteAt (Arena.deposit (Arena.Torus.raw a) xs) Arena.O ↔
+    ∃ B, ∀ (x : Arena.Site) (t : ℕ), Arena.count (Arena.deposit (Arena.Torus.raw a) xs) t x ≤ B
+Arena.Torus.reduce_none (a : Arena.Input) : Arena.Torus.reduce a = none ↔ Arena.Explodes (Arena.Torus.raw a)
+Arena.Torus.reduce_some {a r : Arena.Input} (h : Arena.Torus.reduce a = some r) :
+  Arena.Stable (Arena.Torus.raw r) ∧
+    Arena.background r = Arena.Torus.state (Arena.Torus.raw a) (Arena.Torus.horizon (Arena.width a) (Arena.height a))
+Arena.Torus.reduced_odometer {a r : Arena.Input} (h : Arena.Torus.reduce a = some r) (σ : Arena.Field) {u : Arena.Field}
+  (hu : Arena.Odometer (Arena.Torus.plus (Arena.background r) σ) u) :
+  Arena.Odometer (Arena.Torus.plus (Arena.Torus.raw a) σ)
+    (Arena.Torus.plus (Arena.count (Arena.Torus.raw a) (Arena.Torus.horizon (Arena.width a) (Arena.height a))) u)
+Arena.Work.all_lists {b : Arena.Field} {p q : ℕ} (per : Arena.Axial b p q) (hb : Arena.Stable b) (hp : 0 < p)
+  (hq : 0 < q) (no : ¬Arena.Explosive b ∧ ¬Arena.Work.OpenDirection b) (xs : List (Arena.Site × ℕ)) :
+  Arena.Work.FiniteWork (Arena.deposit b xs)
+Arena.Work.axis {P : Arena.Site → Prop} (large : ¬Arena.Exterior.Bounded P) :
+  ∃ Y, Arena.Pinned.Often P (Arena.projection Y)
+Arena.Work.cut {b : Arena.Field} {p q : ℕ} {A : Arena.Site → Prop} {X : Arena.Site} (per : Arena.Axial b p q)
+  (hp : 0 < p) (hq : 0 < q) (small : Arena.Exterior.Bounded A) (ff : Arena.FullFront b X) :
+  ∃ M, ∀ (x : Arena.Site), Arena.Point.Fire (fun z => ↑(b z)) A x → Arena.projection X x ≤ M
+Arena.Work.direction_iff {b : Arena.Field} {p q : ℕ} (per : Arena.Axial b p q) (hb : Arena.Stable b) (hp : 0 < p)
+  (hq : 0 < q) :
+  Arena.Work.OpenDirection b ↔
+    ∃ A, Arena.Exterior.Bounded A ∧ ¬Arena.Exterior.Bounded (Arena.Point.Fire (fun x => ↑(b x)) A)
+Arena.Work.direction_iff_open (a : Arena.Input) :
+  Arena.Work.direction a = true ↔ Arena.Work.OpenDirection (Arena.background a)
+Arena.Work.direction_pr : Primrec Arena.Work.direction
+Arena.Work.eligible_iff (z : Arena.Torus.Query) :
+  Arena.Work.eligible z = true ↔
+    Arena.Stable (Arena.Torus.raw z.1) ∧ ¬Arena.InfiniteAt (Arena.deposit (Arena.Torus.raw z.1) z.2) Arena.O
+Arena.Work.eligible_of_finite (z : Arena.Torus.Query)
+  (fin : Arena.Work.FiniteWork (Arena.deposit (Arena.Torus.raw z.1) z.2)) : Arena.Work.eligible z = true
+Arena.Work.endless_iff (z : Arena.Torus.Query) (hb : Arena.Stable (Arena.Torus.raw z.1))
+  (pc : ¬Arena.InfiniteAt (Arena.deposit (Arena.Torus.raw z.1) z.2) Arena.O) :
+  ¬Arena.Work.FiniteWork (Arena.deposit (Arena.Torus.raw z.1) z.2) ↔ ∃ w, Arena.Work.endless z w = true
+Arena.Work.endless_pr : Primrec₂ Arena.Work.endless
+Arena.Work.escape {b : Arena.Field} {p q : ℕ} {A : Arena.Site → Prop} (per : Arena.Axial b p q) (hb : Arena.Stable b)
+  (hp : 0 < p) (hq : 0 < q) (small : Arena.Exterior.Bounded A) :
+  ¬Arena.Exterior.Bounded (Arena.Point.Fire (fun z => ↑(b z)) A) ↔ ∃ Y, Arena.Point.Shoots (fun z => ↑(b z)) A Y
+Arena.Work.finite_iff_certificate {a : Arena.Field} : Arena.Work.FiniteWork a ↔ Arena.Work.Certificate a
+Arena.Work.finite_iff_small {a u : Arena.Field} (h : Arena.Odometer a u) : Arena.Work.FiniteWork a ↔ Arena.Work.Small u
+Arena.Work.finite_iff_time {b : Arena.Field} {xs : List (Arena.Site × ℕ)} {p q : ℕ} (per : Arena.Axial b p q)
+  (hp : 0 < p) :
+  Arena.Work.FiniteWork (Arena.deposit b xs) ↔
+    Arena.Stable b ∧ ∃ t, Arena.Stable (Arena.Torus.state (Arena.deposit b xs) t)
+Arena.Work.finite_iff_word {a : Arena.Field} :
+  Arena.Work.FiniteWork a ↔ ∃ w, Arena.Legal a w ∧ Arena.Stable (Arena.chips a w)
+Arena.Work.finite_pc {a : Arena.Field} (fin : Arena.Work.FiniteWork a) : ¬Arena.InfiniteAt a Arena.O
+Arena.Work.finite_round {b : Arena.Field} (hb : Arena.Stable b) (xs : List (Arena.Site × ℕ)) (t : ℕ) :
+  Arena.Work.Small (Arena.count (Arena.deposit b xs) t)
+Arena.Work.first_level {b u : Arena.Field} {xs : List (Arena.Site × ℕ)} {A : Arena.Site → Prop}
+  (hu : Arena.Stabilizer (Arena.deposit b xs) u) (seed : ∀ (x : Arena.Site), A x → 0 < u x) (x : Arena.Site)
+  (hx : Arena.Point.Fire (fun y => ↑(b y)) A x) : 0 < u x
+Arena.Work.highest {b u : Arena.Field} {xs : List (Arena.Site × ℕ)} (hb : Arena.Stable b)
+  (hu : Arena.Odometer (Arena.deposit b xs) u) (big : ¬Arena.Work.Small u) :
+  ∃ k, (¬Arena.Exterior.Bounded fun x => k < u x) ∧ Arena.Exterior.Bounded fun x => k + 1 < u x
+Arena.Work.infinite_iff_pump {b : Arena.Field} {xs : List (Arena.Site × ℕ)} {p q : ℕ} (per : Arena.Axial b p q)
+  (hb : Arena.Stable b) (hp : 0 < p) (hq : 0 < q) (pc : ¬Arena.InfiniteAt (Arena.deposit b xs) Arena.O) :
+  ¬Arena.Work.FiniteWork (Arena.deposit b xs) ↔
+    ∃ l t Y,
+      (∀ x ∈ l, 0 < Arena.count (Arena.deposit b xs) t x) ∧ Arena.Point.Shoots (fun y => ↑(b y)) (fun x => x ∈ l) Y
+Arena.Work.infinite_seed {b : Arena.Field} {p q : ℕ} (per : Arena.Axial b p q) (hb : Arena.Stable b) (hp : 0 < p)
+  (hq : 0 < q) (openDir : Arena.Work.OpenDirection b) :
+  ∃ A, Arena.Exterior.Bounded A ∧ ¬Arena.Exterior.Bounded (Arena.Point.Fire (fun x => ↑(b x)) A)
+Arena.Work.level {b u : Arena.Field} {xs : List (Arena.Site × ℕ)} {k : ℕ} (hu : Arena.Odometer (Arena.deposit b xs) u)
+  (small : Arena.Exterior.Bounded fun x => k + 1 < u x) :
+  ∃ D,
+    Arena.Exterior.Bounded D ∧
+      (∀ (x : Arena.Site), D x → k < u x) ∧ ∀ (x : Arena.Site), k < u x → Arena.Point.Fire (fun y => ↑(b y)) D x
+Arena.Work.longest {a : Arena.Field} (h : Arena.Work.FiniteWork a) :
+  ∃ w, Arena.Legal a w ∧ Arena.Stable (Arena.chips a w)
+Arena.Work.polar_of_pump {b : Arena.Field} {p q : ℕ} (per : Arena.Axial b p q) (hp : 0 < p) (hq : 0 < q)
+  {A : Arena.Site → Prop} (small : Arena.Exterior.Bounded A) {Y : Arena.Site}
+  (pump : Arena.Point.Shoots (fun x => ↑(b x)) A Y) : Arena.Work.OpenDirection b
+Arena.Work.ray_sound {z : Arena.Torus.Query} (h : Arena.Work.eligible z = true) (r : Arena.Work.ray z = true) :
+  ¬Arena.Work.FiniteWork (Arena.deposit (Arena.Torus.raw z.1) z.2)
+Arena.Work.reject (z : Arena.Torus.Query) (h : Arena.Work.eligible z = true) :
+  ¬Arena.Work.FiniteWork (Arena.deposit (Arena.Torus.raw z.1) z.2) ↔ ∃ w, Arena.Work.endless z w = true
+Arena.Work.robust_iff {b : Arena.Field} {p q : ℕ} (per : Arena.Axial b p q) (hb : Arena.Stable b) (hp : 0 < p)
+  (hq : 0 < q) : Arena.Work.Robust b ↔ ¬Arena.Explosive b ∧ ¬Arena.Work.OpenDirection b
+Arena.Work.robust_lists {b : Arena.Field} {p q : ℕ} (per : Arena.Axial b p q) (hb : Arena.Stable b) (hp : 0 < p)
+  (hq : 0 < q) : Arena.Work.Robust b ↔ ∀ (xs : List (Arena.Site × ℕ)), Arena.Work.FiniteWork (Arena.deposit b xs)
+Arena.Work.robust_only {b : Arena.Field} {p q : ℕ} (per : Arena.Axial b p q) (hb : Arena.Stable b) (hp : 0 < p)
+  (hq : 0 < q) (h : Arena.Work.Robust b) : ¬Arena.Explosive b ∧ ¬Arena.Work.OpenDirection b
+Arena.Work.robust_pr : Primrec Arena.Work.robust
+Arena.Work.stable_of_finite {b : Arena.Field} {xs : List (Arena.Site × ℕ)} {p q : ℕ} (per : Arena.Axial b p q)
+  (hp : 0 < p) (fin : Arena.Work.FiniteWork (Arena.deposit b xs)) : Arena.Stable b
+Arena.Work.success_iff (z : Arena.Torus.Query) :
+  Arena.Work.FiniteWork (Arena.deposit (Arena.Torus.raw z.1) z.2) ↔ ∃ u, Arena.Work.success z u = true
+Arena.Work.success_pr : Primrec₂ Arena.Work.success
+Arena.Work.thin {P : Arena.Site → Prop} {Y : Arena.Site} (ns : List Arena.Site)
+  (freq : Arena.Pinned.Often P (Arena.projection Y))
+  (bounds : ∀ n ∈ ns, ∃ M, ∀ (x : Arena.Site), P x → Arena.projection n x ≤ M) :
+  ∃ Q,
+    (∀ (x : Arena.Site), Q x → P x) ∧
+      Arena.Pinned.Often Q (Arena.projection Y) ∧
+        ∀ (x : Arena.Site),
+          Q x →
+            ∃ R,
+              ∀ (y : Arena.Site), Q y → R ≤ Arena.projection Y y → ∀ n ∈ ns, Arena.projection n y ≤ Arena.projection n x
+Arena.Work.total_comp : Computable Arena.Work.total
+Arena.Work.total_iff (z : Arena.Torus.Query) :
+  Arena.Work.total z = true ↔ Arena.Work.FiniteWork (Arena.deposit (Arena.Torus.raw z.1) z.2)
+Arena.capacity_cut {b : Arena.Field} (hb : Arena.Stable b) (s : Arena.Site) (m : ℕ) :
+  Arena.Survives b s m ↔
+    ∃ e w n t,
+      Arena.Reaches b s (Arena.E s) e ∧
+        Arena.Reaches b s (Arena.W s) w ∧
+          Arena.Reaches b s (Arena.N s) n ∧ Arena.Reaches b s (Arena.S s) t ∧ b s + m ≤ 3 + e + w + n + t
+Arena.deposit_coverage (σ : Arena.Field) :
+  (∃ S, ∀ (x : Arena.Site), σ x ≠ 0 → x ∈ S) ↔ ∃ xs, Arena.deposit (fun x => 0) xs = σ
+Arena.drop_of_explosion {b : Arena.Field} {s : Arena.Site} {m : ℕ} (hb : Arena.Stable b)
+  (he : Arena.Explodes (Arena.add b s m)) : Arena.DropBound b s (m - 1)
+Arena.explosive_iff_drop {b : Arena.Field} (hb : Arena.Stable b) : Arena.Explosive b ↔ ∃ D, Arena.DropBound b Arena.O D
+Arena.fair_histories_agree {b : Arena.Field} {H G : Arena.History b} (hh : H.Fair) (hg : G.Fair) (xs : List Arena.Site)
+  (k : Arena.Field) :
+  (∃ n, ∀ x ∈ xs, k x ≤ Arena.visits (H.trace n) x) ↔ ∃ m, ∀ x ∈ xs, k x ≤ Arena.visits (G.trace m) x
+Arena.fair_history_dichotomy {b : Arena.Field} {H : Arena.History b} (hf : H.Fair) :
+  (∀ (x : Arena.Site) (k : ℕ), ∃ n, k ≤ Arena.visits (H.trace n) x) ∨
+    (∀ (x : Arena.Site),
+        ∃ t,
+          ∀ (n : ℕ),
+            t ≤ n →
+              Arena.visits (H.trace n) x = Arena.visits (H.trace t) x ∧
+                Arena.chips b (H.trace n) x = Arena.chips b (H.trace t) x ∧ Arena.chips b (H.trace n) x ≤ 3) ∧
+      ∃ x, ∀ (n : ℕ), Arena.visits (H.trace n) x = 0
+Arena.least_action {b v : Arena.Field} (hv : Arena.Stabilizer b v) (t : ℕ) (x : Arena.Site) : Arena.count b t x ≤ v x
+Arena.levine_dichotomy (b : Arena.Field) :
+  Arena.Explodes b ∨ (∀ (x : Arena.Site), ∃ n, ∀ (t : ℕ), Arena.count b t x ≤ n) ∧ ∃ x, ∀ (t : ℕ), Arena.count b t x = 0
+Arena.levine_machine :
+  ∃ c,
+    ∀ (a : Arena.Input),
+      ∃ r,
+        (∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode a) = some (Encodable.encode r)) ∧
+          (∀ (t y : ℕ), Nat.Partrec.Code.evaln t c (Encodable.encode a) = some y → y = Encodable.encode r) ∧
+            (r = true ↔ Arena.WordExplosive (Arena.background a))
+Arena.levine_original :
+  Primrec Arena.Alt.solve ∧
+    ∀ (a : Arena.Input),
+      (Arena.Alt.solve a = true ↔
+          ∃ m,
+            0 < m ∧
+              ∀ (H : Arena.History (Arena.add (Arena.background a) Arena.O m)),
+                H.Fair → ∀ (x : Arena.Site) (k : ℕ), ∃ t, k ≤ Arena.visits (H.trace t) x) ∧
+        (Arena.Alt.solve a = false ↔
+          ∀ (m : ℕ),
+            0 < m →
+              (∀ (x : Arena.Site),
+                  ∃ B,
+                    ∀ (w : List Arena.Site),
+                      Arena.Legal (Arena.add (Arena.background a) Arena.O m) w → Arena.visits w x ≤ B) ∧
+                ∃ x,
+                  ∀ (w : List Arena.Site),
+                    Arena.Legal (Arena.add (Arena.background a) Arena.O m) w → Arena.visits w x = 0)
+Arena.levine_primrec : Primrec Arena.Alt.solve ∧ Arena.DecidesLevine Arena.Alt.solve
+Arena.lupercio_machine :
+  ∃ c,
+    ∀ (z : Arena.Torus.Query),
+      have b := Arena.deposit (Arena.Torus.raw z.1) z.2;
+      ∃ r,
+        (∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode z) = some (Encodable.encode r)) ∧
+          (∀ (t y : ℕ), Nat.Partrec.Code.evaln t c (Encodable.encode z) = some y → y = Encodable.encode r) ∧
+            (r = true ↔ ∃ B, ∀ (x : Arena.Site) (w : List Arena.Site), Arena.Legal b w → Arena.visits w x ≤ B) ∧
+              (r = true ↔ ∃ B, ∀ (x : Arena.Site) (t : ℕ), Arena.count b t x ≤ B) ∧
+                (r = false ↔ ∀ (x : Arena.Site) (k : ℕ), ∃ w, Arena.Legal b w ∧ k ≤ Arena.visits w x) ∧
+                  (∀ (x : Arena.Site), r = true ↔ ¬∀ (k : ℕ), ∃ w, Arena.Legal b w ∧ k ≤ Arena.visits w x) ∧
+                    (∀ (x : Arena.Site), r = true ↔ ∃ T, ∀ t ≥ T, Arena.count b t x = Arena.count b T x) ∧
+                      ∀ (x : Arena.Site), r = true ↔ ∃ T, ∀ t ≥ T, Arena.Torus.state b t x ≤ 3
+Arena.lupercio_site_machine :
+  ∃ c,
+    ∀ (z : Arena.Torus.Query × Arena.Site),
+      ∃ r,
+        (∃ t, Nat.Partrec.Code.evaln t c (Encodable.encode z) = some (Encodable.encode r)) ∧
+          (∀ (t y : ℕ), Nat.Partrec.Code.evaln t c (Encodable.encode z) = some y → y = Encodable.encode r) ∧
+            (r = true ↔
+              ∀ (k : ℕ),
+                1 ≤ k → ∃ w, Arena.Legal (Arena.deposit (Arena.Torus.raw z.1.1) z.1.2) w ∧ k ≤ Arena.visits w z.2)
+Arena.odometer_of_not_explodes {b : Arena.Field} (h : ¬Arena.Explodes b) : ∃ u, Arena.Odometer b u
+Arena.propagates {b : Arena.Field} {x : Arena.Site} (h : Arena.InfiniteAt b x) : Arena.Explodes b
+Arena.realize_count (b : Arena.Field) (t : ℕ) (xs : List Arena.Site) :
+  ∃ w,
+    Arena.Legal b w ∧
+      (∀ (y : Arena.Site), Arena.visits w y ≤ Arena.count b t y) ∧ ∀ y ∈ xs, Arena.visits w y = Arena.count b t y
+Arena.regular_to_drop {b : Arena.Field} {p q R C : ℕ} (hp : 0 < p) (hq : 0 < q) (per : Arena.Axial b p q)
+  (hb : Arena.Stable b) (test : Arena.RegularGrowth b (Arena.regularGradient p q (R + 1)) R C) :
+  Arena.DropBound b Arena.O (R + C + Arena.returnCost R C)
+Arena.regular_to_growth {b : Arena.Field} {p q R C : ℕ} (hp : 0 < p) (hq : 0 < q) (per : Arena.Axial b p q)
+  (hb : Arena.Stable b) (test : Arena.RegularGrowth b (Arena.regularGradient p q (R + 1)) R C) (v : Arena.Field) :
+  Arena.Stabilizer b v → Arena.Growth v R (C + Arena.returnCost R C)
+Arena.squareHistory_fair (b : Arena.Field) : (Arena.squareHistory b).Fair
+Arena.wordExplodes_iff (b : Arena.Field) : Arena.WordExplodes b ↔ Arena.Explodes b
+Arena.words_iff_count (b : Arena.Field) (xs : List Arena.Site) (k : Arena.Field) :
+  (∃ w, Arena.Legal b w ∧ ∀ x ∈ xs, k x ≤ Arena.visits w x) ↔ ∃ t, ∀ x ∈ xs, k x ≤ Arena.count b t x
+All tests passed.
+accepted Arena.Questions
+accepted Arena.Core
+accepted Arena.Dynamics
+accepted Arena.Input
+accepted Arena.Transfer
+accepted Arena.Capacity
+accepted Arena.Envelope
+accepted Arena.Regularization
+accepted Arena.Lists
+accepted Arena.Torus
+accepted Arena.Rounds
+accepted Arena.Words
+Kernel accepted 12/555 through Arena.Words
+accepted Arena.Recursion
+accepted Arena.Target
+accepted Arena.Cold
+accepted Arena.Effective
+accepted Arena.TorusEffective
+accepted Arena.PaperInput
+accepted Arena.FiniteInt
+accepted Arena.Forts
+accepted Arena.FortSearch
+accepted Arena.FiniteTables
+accepted Arena.Axes
+accepted Arena.Pins
+Kernel accepted 24/555 through Arena.Pins
+accepted Arena.FiniteClock
+accepted Arena.FiniteSearch
+accepted Arena.FortRadius
+accepted Arena.Representatives
+accepted Arena.Partial
+accepted Arena.FiniteScreen
+accepted Arena.PointCross
+accepted Arena.FiniteCross
+accepted Arena.FiniteBarrier
+accepted Arena.FiniteSupport
+accepted Arena.FinitePatch
+accepted Arena.FinitePC
+Kernel accepted 36/555 through Arena.FinitePC
+accepted Arena.RunSearch
+accepted Arena.FiniteResidual
+accepted Arena.Collar
+accepted Arena.Extension
+accepted Arena.Pyramid
+accepted Arena.Ring
+accepted Arena.TiltCore
+accepted Arena.TiltMax
+accepted Arena.TiltStrip
+accepted Arena.TiltAffine
+accepted Arena.TiltTemplate
+accepted Arena.TiltBand
+Kernel accepted 48/555 through Arena.TiltBand
+accepted Arena.TiltError
+accepted Arena.TiltTrace
+accepted Arena.TiltJoin
+accepted Arena.TiltMiddle
+accepted Arena.TiltPeak
+accepted Arena.TiltTangent
+accepted Arena.TiltEdges
+accepted Arena.TiltColor
+accepted Arena.TiltWall
+accepted Arena.TiltOrbit
+accepted Arena.TiltIntegral
+accepted Arena.TiltSum
+Kernel accepted 60/555 through Arena.TiltSum
+accepted Arena.TiltSpan
+accepted Arena.TiltCylinder
+accepted Arena.TiltEnds
+accepted Arena.TiltRay
+accepted Arena.TiltLink
+accepted Arena.TiltLimit
+accepted Arena.TiltRise
+accepted Arena.TiltGap
+accepted Arena.TiltInterior
+accepted Arena.TiltTriangle
+accepted Arena.TiltChord
+accepted Arena.TiltSmall
+Kernel accepted 72/555 through Arena.TiltSmall
+accepted Arena.AltGame
+accepted Arena.AltApprox
+accepted Arena.AltRadiusCore
+accepted Arena.AltRadiusSlide
+accepted Arena.AltRadiusGap
+accepted Arena.AltRadiusApprox
+accepted Arena.AltRadiusBasis
+accepted Arena.AltRadiusHull
+accepted Arena.AltRadius
+accepted Arena.TiltRadius
+accepted Arena.TiltSurround
+accepted Arena.PointEnvelope
+Kernel accepted 84/555 through Arena.PointEnvelope
+accepted Arena.PointComponents
+accepted Arena.PointFront
+accepted Arena.PointOffers
+accepted Arena.PointEscape
+accepted Arena.PointPlanar
+accepted Arena.PointArms
+accepted Arena.AltStrip
+accepted Arena.PointRays
+accepted Arena.AltWalk
+accepted Arena.AltPartition
+accepted Arena.AltSlope
+accepted Arena.AltBlocks
+Kernel accepted 96/555 through Arena.AltBlocks
+accepted Arena.AltPotential
+accepted Arena.AltConfined
+accepted Arena.AltGrid
+accepted Arena.AltQuota
+accepted Arena.AltFront
+accepted Arena.PointSeed
+accepted Arena.PointZero
+accepted Arena.PointDecline
+accepted Arena.PointSector
+accepted Arena.PointLabels
+accepted Arena.PointHistory
+accepted Arena.PointSink
+Kernel accepted 108/555 through Arena.PointSink
+accepted Arena.PointWedge
+accepted Arena.PointLift
+accepted Arena.PointFillOffers
+accepted Arena.PointTransverse
+accepted Arena.PointRedirect
+accepted Arena.PointRelative
+accepted Arena.PointCommon
+accepted Arena.PointSelection
+accepted Arena.PointFiniteRise
+accepted Arena.PointPatch
+accepted Arena.PointNormalize
+accepted Arena.PointOrigin
+Kernel accepted 120/555 through Arena.PointOrigin
+accepted Arena.TiltFront
+accepted Arena.TiltStrict
+accepted Arena.TiltExit
+accepted Arena.AltFace
+accepted Arena.TiltShadow
+accepted Arena.AltPerturb
+accepted Arena.AltTrap
+accepted Arena.AltBasis
+accepted Arena.AltPlateau
+accepted Arena.AltSmooth
+accepted Arena.AltColumns
+accepted Arena.AltProfiles
+Kernel accepted 132/555 through Arena.AltProfiles
+accepted Arena.AltSnap
+accepted Arena.AltRates
+accepted Arena.AltSelection
+accepted Arena.AltHeights
+accepted Arena.AltPeak
+accepted Arena.AltContacts
+accepted Arena.AltBands
+accepted Arena.AltCeil
+accepted Arena.AltShadow
+accepted Arena.AltEndpoint
+accepted Arena.AltCofinal
+accepted Arena.AltResult
+Kernel accepted 144/555 through Arena.AltResult
+accepted Arena.PointWing
+accepted Arena.PointPrimitive
+accepted Arena.PointFacet
+accepted Arena.PointOrder
+accepted Arena.PointNeighbor
+accepted Arena.PointVertex
+accepted Arena.PointFaceList
+accepted Arena.PointEdge
+accepted Arena.PointFalls
+accepted Arena.PointFan
+accepted Arena.PointPolygon
+accepted Arena.PointSegment
+Kernel accepted 156/555 through Arena.PointSegment
+accepted Arena.PointLinked
+accepted Arena.TiltKeys
+accepted Arena.TiltStop
+accepted Arena.TiltLocked
+accepted Arena.TiltTop
+accepted Arena.FiniteBound
+accepted Arena.FinitePhase
+accepted Arena.FiniteScaled
+accepted Arena.FiniteTemplate
+accepted Arena.FiniteLinear
+accepted Arena.FiniteLinearCut
+accepted Arena.FiniteLinearElim
+Kernel accepted 168/555 through Arena.FiniteLinearElim
+accepted Arena.FiniteLinearRecover
+accepted Arena.FiniteLinearSolve
+accepted Arena.FiniteMember
+accepted Arena.FinitePass
+accepted Arena.FiniteRates
+accepted Arena.AltCheckTop
+accepted Arena.AltCheckPair
+accepted Arena.FiniteFace
+accepted Arena.FinitePerturb
+accepted Arena.AltCylinder
+accepted Arena.AltSeam
+accepted Arena.AltTail
+Kernel accepted 180/555 through Arena.AltTail
+accepted Arena.AltRepeat
+accepted Arena.AltCollar
+accepted Arena.AltBandWindow
+accepted Arena.AltBandSearch
+accepted Arena.FiniteShadow
+accepted Arena.AltCheck
+accepted Arena.TiltFace
+accepted Arena.TiltLex
+accepted Arena.TiltOffer
+accepted Arena.Point
+accepted Arena.TiltZero
+accepted Arena.PointPerturb
+Kernel accepted 192/555 through Arena.PointPerturb
+accepted Arena.PointPolarity
+accepted Arena.FiniteNormals
+accepted Arena.FiniteFront
+accepted Arena.FiniteCompression
+accepted Arena.FinitePolar
+accepted Arena.FiniteDirection
+accepted Arena.FiniteOffer
+accepted Arena.FiniteVertex
+accepted Arena.PointCodes
+accepted Arena.PointCandidates
+accepted Arena.PointScan
+accepted Arena.AltSolveTest
+Kernel accepted 204/555 through Arena.AltSolveTest
+accepted Arena.PointNecessary
+accepted Arena.PointNullSide
+accepted Arena.FiniteLinePass
+accepted Arena.FiniteLineFacet
+accepted Arena.TiltSimple
+accepted Arena.PointLine
+accepted Arena.FiniteLine
+accepted Arena.AltAxisCost
+accepted Arena.AltAxisTrace
+accepted Arena.AltAxis
+accepted Arena.AltSolveAxis
+accepted Arena.TiltLine
+Kernel accepted 216/555 through Arena.TiltLine
+accepted Arena.TiltCorner
+accepted Arena.AltSolve
+accepted Arena.TiltComplete
+accepted Arena.AltRadiusEffective
+accepted Arena.AltSolveBounds
+accepted Arena.FiniteLinearCode
+accepted Arena.FiniteLinearEffective
+accepted Arena.FinitePhaseEffective
+accepted Arena.FiniteTemplateEffective
+accepted Arena.FinitePassEffective
+accepted Arena.FiniteFaceEffective
+accepted Arena.AltBandBounds
+Kernel accepted 228/555 through Arena.AltBandBounds
+accepted Arena.AltBandEffective
+accepted Arena.FiniteShadowEffective
+accepted Arena.FiniteRatesEffective
+accepted Arena.FiniteOfferEffective
+accepted Arena.AltCheckEffective
+accepted Arena.FiniteVertexEffective
+accepted Arena.PointCodesEffective
+accepted Arena.PointScanEffective
+accepted Arena.AltSolveEffective
+accepted Arena.Levine
+accepted Arena.RunPoint
+accepted Arena.AltAtlas
+Kernel accepted 240/555 through Arena.AltAtlas
+accepted Arena.AltAtlasBound
+accepted Arena.FinitePins
+accepted Arena.FinitePinsOracle
+accepted Arena.FiniteAtlas
+accepted Arena.FiniteProfile
+accepted Arena.FinitePinsEffective
+accepted Arena.FiniteAtlasEffective
+accepted Arena.FiniteAtlasYes
+accepted Arena.AltAtlasBarrier
+accepted Arena.AltAtlasConstant
+accepted Arena.AltAtlasOutside
+accepted Arena.AltAtlasCone
+Kernel accepted 252/555 through Arena.AltAtlasCone
+accepted Arena.AltAtlasSectors
+accepted Arena.AltAtlasSide
+accepted Arena.AltAtlasCut
+accepted Arena.AltAtlasPump
+accepted Arena.AltAtlasPeriod
+accepted Arena.AltAtlasLeast
+accepted Arena.AltAtlasRepair
+accepted Arena.AltAtlasCompact
+accepted Arena.AltAtlasResult
+accepted Arena.FiniteAtlasDecision
+accepted Arena.PointGrow
+accepted Arena.PointPump
+Kernel accepted 264/555 through Arena.PointPump
+accepted Arena.PointCoverStrip
+accepted Arena.PointCoverExists
+accepted Arena.PointTube
+accepted Arena.PointTubeEscape
+accepted Arena.PointTubeZero
+accepted Arena.FiniteUniform
+accepted Arena.FiniteShape
+accepted Arena.FiniteShapeCode
+accepted Arena.PointStripCert
+accepted Arena.FiniteGrow
+accepted Arena.FinitePump
+accepted Arena.FiniteShoot
+Kernel accepted 276/555 through Arena.FiniteShoot
+accepted Arena.FiniteStrip
+accepted Arena.FinitePinsTest
+accepted Arena.FiniteStripNo
+accepted Arena.FiniteGrowEffective
+accepted Arena.FinitePumpEffective
+accepted Arena.FiniteStripEffective
+accepted Arena.FiniteShapeEffective
+accepted Arena.FinitePinsTestEffective
+accepted Arena.PointSharp
+accepted Arena.PointStripSound
+accepted Arena.PointStripData
+accepted Arena.PointStripPeak
+Kernel accepted 288/555 through Arena.PointStripPeak
+accepted Arena.PointPlateau
+accepted Arena.PointStripMax
+accepted Arena.PointStripTrim
+accepted Arena.FiniteChambers
+accepted Arena.FiniteLocalCut
+accepted Arena.FinitePlaneEnds
+accepted Arena.FiniteSeam
+accepted Arena.FiniteTail
+accepted Arena.FiniteShapeClosure
+accepted Arena.PointStripShape
+accepted Arena.PointStripShift
+accepted Arena.PointStripDone
+Kernel accepted 300/555 through Arena.PointStripDone
+accepted Arena.FiniteStripNoEffective
+accepted Arena.PinArc
+accepted Arena.PinAsym
+accepted Arena.PinShield
+accepted Arena.PinTrap
+accepted Arena.PinPull
+accepted Arena.PinEnds
+accepted Arena.PinRigid
+accepted Arena.PinRoof
+accepted Arena.PinSide
+accepted Arena.PinFan
+accepted Arena.PinZero
+Kernel accepted 312/555 through Arena.PinZero
+accepted Arena.PCProgress
+accepted Arena.PinAcross
+accepted Arena.PointStrongArm
+accepted Arena.PointStrongPull
+accepted Arena.PointStrongAcross
+accepted Arena.PointGuard
+accepted Arena.PointGuardSplice
+accepted Arena.PointWall
+accepted Arena.PointWallArms
+accepted Arena.PinRegular
+accepted Arena.AltTraceHalf
+accepted Arena.AltTraceWindow
+Kernel accepted 324/555 through Arena.AltTraceWindow
+accepted Arena.AltTraceMatch
+accepted Arena.PinWindow
+accepted Arena.PinCylTest
+accepted Arena.PinJump
+accepted Arena.PinDeficit
+accepted Arena.PointWallEntry
+accepted Arena.AltTraceLoop
+accepted Arena.AltTraceWalk
+accepted Arena.AltTraceCross
+accepted Arena.AltTraceRigid
+accepted Arena.AltTracePrimitive
+accepted Arena.AltTraceLimit
+Kernel accepted 336/555 through Arena.AltTraceLimit
+accepted Arena.AltTraceAtlas
+accepted Arena.AltTraceTransfer
+accepted Arena.AltTraceObstacle
+accepted Arena.AltTraceCounter
+accepted Arena.AltTraceCap
+accepted Arena.AltTraceAnchor
+accepted Arena.AltTraceGlue
+accepted Arena.AltTraceShape
+accepted Arena.AltTraceMasks
+accepted Arena.AltTraceSample
+accepted Arena.AltTraceTable
+accepted Arena.AltTraceGenerate
+Kernel accepted 348/555 through Arena.AltTraceGenerate
+accepted Arena.PointWallLoop
+accepted Arena.PointWallTail
+accepted Arena.PointWallBounded
+accepted Arena.PointWallClasses
+accepted Arena.PointWallNoIsles
+accepted Arena.PointWallMoves
+accepted Arena.PointWallComplete
+accepted Arena.PointWallCross
+accepted Arena.PinNoFront
+accepted Arena.FiniteMask
+accepted Arena.PinBurn
+accepted Arena.PinFinite
+Kernel accepted 360/555 through Arena.PinFinite
+accepted Arena.PinRelax
+accepted Arena.PointConeShot
+accepted Arena.PointConeNarrow
+accepted Arena.PointConeWide
+accepted Arena.PointConeGrowth
+accepted Arena.PointConeDone
+accepted Arena.PinLocalBurn
+accepted Arena.PinEscape
+accepted Arena.PinReject
+accepted Arena.PinTail
+accepted Arena.PinQuota
+accepted Arena.PinWay
+Kernel accepted 372/555 through Arena.PinWay
+accepted Arena.PinPlain
+accepted Arena.PinTable
+accepted Arena.PinCompare
+accepted Arena.PointWallReady
+accepted Arena.PinPanel
+accepted Arena.AltTraceGuard
+accepted Arena.AltTraceRim
+accepted Arena.AltTraceTest
+accepted Arena.AltTraceBorder
+accepted Arena.AltTraceReady
+accepted Arena.AltTraceWidth
+accepted Arena.PinJumpProof
+Kernel accepted 384/555 through Arena.PinJumpProof
+accepted Arena.PinCheck
+accepted Arena.PointWallStable
+accepted Arena.PointWallHigh
+accepted Arena.PointWallPattern
+accepted Arena.PointWallConsistent
+accepted Arena.PointPanel
+accepted Arena.FiniteCoverLow
+accepted Arena.FinitePresburger
+accepted Arena.FinitePresburgerSub
+accepted Arena.FinitePresburgerCut
+accepted Arena.FinitePresburgerElim
+accepted Arena.FinitePresburgerEffective
+Kernel accepted 396/555 through Arena.FinitePresburgerEffective
+accepted Arena.FinitePresburgerRel
+accepted Arena.FinitePresburgerQuant
+accepted Arena.FinitePresburgerBind
+accepted Arena.FinitePresburgerTerm
+accepted Arena.FinitePresburgerPlace
+accepted Arena.FinitePresburgerAtlas
+accepted Arena.FinitePresburgerShape
+accepted Arena.FinitePresburgerCover
+accepted Arena.FinitePresburgerLocal
+accepted Arena.FinitePanel
+accepted Arena.PointCatalog
+accepted Arena.AltTraceCode
+Kernel accepted 408/555 through Arena.AltTraceCode
+accepted Arena.AltTraceAccept
+accepted Arena.AltTraceFinish
+accepted Arena.AltTraceFan
+accepted Arena.AltTraceCover
+accepted Arena.AltTraceCorners
+accepted Arena.AltTraceDirections
+accepted Arena.AltTracePhases
+accepted Arena.AltTracePlans
+accepted Arena.AltTraceComplete
+accepted Arena.AltTraceJoin
+accepted Arena.AltTraceInterior
+accepted Arena.AltTraceActivation
+Kernel accepted 420/555 through Arena.AltTraceActivation
+accepted Arena.AltTracePlain
+accepted Arena.AltTraceAligned
+accepted Arena.FiniteExterior
+accepted Arena.FiniteMaskRay
+accepted Arena.FiniteMaskPump
+accepted Arena.FiniteMaskCut
+accepted Arena.FiniteMaskSeed
+accepted Arena.FiniteMaskBound
+accepted Arena.FiniteMaskTest
+accepted Arena.FiniteMaskRelax
+accepted Arena.FiniteMaskSupply
+accepted Arena.FiniteConeShot
+Kernel accepted 432/555 through Arena.FiniteConeShot
+accepted Arena.FiniteMaskReject
+accepted Arena.FiniteMaskNo
+accepted Arena.FiniteFinal
+accepted Arena.PointInner
+accepted Arena.PinPrepare
+accepted Arena.PinTrue
+accepted Arena.PinAxisData
+accepted Arena.AltTraceTrue
+accepted Arena.PinSeed
+accepted Arena.AltTracePanels
+accepted Arena.PinVertex
+accepted Arena.PinScope
+Kernel accepted 444/555 through Arena.PinScope
+accepted Arena.AltTraceFlat
+accepted Arena.AltTraceGate
+accepted Arena.FinitePolygon
+accepted Arena.AltTraceSetup
+accepted Arena.AltTraceChallenge
+accepted Arena.PointActive
+accepted Arena.AltTraceRestricted
+accepted Arena.PinActive
+accepted Arena.PinSound
+accepted Arena.PinChamber
+accepted Arena.PinInner
+accepted Arena.PinComplete
+Kernel accepted 456/555 through Arena.PinComplete
+accepted Arena.FiniteEscape
+accepted Arena.FinitePanelCheck
+accepted Arena.FinitePanelRoute
+accepted Arena.FinitePanelSteps
+accepted Arena.AltTraceEffective
+accepted Arena.FiniteJumpEffective
+accepted Arena.FiniteMaskEffective
+accepted Arena.FiniteEscapeEffective
+accepted Arena.FinitePanelPR
+accepted Arena.FinitePanelTest
+accepted Arena.FiniteCover
+accepted Arena.FiniteCoverEffective
+Kernel accepted 468/555 through Arena.FiniteCoverEffective
+accepted Arena.FinitePanels
+accepted Arena.AltTraceUniformPR
+accepted Arena.AltTraceAlignedPR
+accepted Arena.AltTraceMaskPR
+accepted Arena.AltTraceTestPR
+accepted Arena.AltTraceCodePR
+accepted Arena.FiniteExteriorTest
+accepted Arena.PointInnerTest
+accepted Arena.AltTraceFlatPR
+accepted Arena.FinitePolygonTest
+accepted Arena.PointPanelEffective
+accepted Arena.PointCatalogEffective
+Kernel accepted 480/555 through Arena.PointCatalogEffective
+accepted Arena.PointCatalogZone
+accepted Arena.FiniteConeShotEffective
+accepted Arena.FiniteMaskRejectEffective
+accepted Arena.FiniteMaskNoEffective
+accepted Arena.FiniteFinalEffective
+accepted Arena.PointInnerZone
+accepted Arena.PointInnerEffective
+accepted Arena.FinitePolygonEffective
+accepted Arena.FiniteMachine
+accepted Arena.Lupercio
+accepted Arena.RunPins
+accepted Arena.RunQuick
+Kernel accepted 492/555 through Arena.RunQuick
+accepted Arena.RunDecision
+accepted Arena.RunSimplify
+accepted Arena.RunProject
+accepted Arena.RunLogic
+accepted Arena.RunTerm
+accepted Arena.RunPlace
+accepted Arena.RunAtlas
+accepted Arena.RunUniform
+accepted Arena.RunShape
+accepted Arena.RunAlign
+accepted Arena.RunCover
+accepted Arena.RunPanelSteps
+Kernel accepted 504/555 through Arena.RunPanelSteps
+accepted Arena.RunPanelBasic
+accepted Arena.RunPanelBudget
+accepted Arena.RunPanel
+accepted Arena.RunSetup
+accepted Arena.RunInnerCore
+accepted Arena.RunInnerRead
+accepted Arena.RunInnerFits
+accepted Arena.RunInnerTrial
+accepted Arena.RunInnerFold
+accepted Arena.RunInner
+accepted Arena.RunPolygon
+accepted Arena.FiniteBasis
+Kernel accepted 516/555 through Arena.FiniteBasis
+accepted Arena.FiniteBasisEffective
+accepted Arena.FiniteBasisValid
+accepted Arena.FiniteBasisBridge
+accepted Arena.FiniteBasisDone
+accepted Arena.WordsFair
+accepted Arena.Original
+accepted Arena.Runtime
+accepted Arena.Answers
+accepted Arena.LowerCertificate
+accepted Arena.LowerSquare
+accepted Arena.FigureData
+accepted Arena.FigureCheck
+Kernel accepted 528/555 through Arena.FigureCheck
+accepted Arena.Figure
+accepted Arena.SixGrid
+accepted Arena.SixFront
+accepted Arena.SixOne
+accepted Arena.Threshold
+accepted Arena.SixResult
+accepted Arena.PaperExamples
+accepted Arena.Bank
+accepted Arena.ConeTest
+accepted Arena.ConeEffective
+accepted Arena.Single
+accepted Arena.Adversarial
+Kernel accepted 540/555 through Arena.Adversarial
+accepted Arena.NegativeChecks
+accepted Arena.PointWallAtlas
+accepted Arena.PointWallTest
+accepted Arena.PointWallEffective
+accepted Arena.Contrasts
+accepted Arena.WorkEscape
+accepted Arena.WorkWords
+accepted Arena.WorkLevels
+accepted Arena.WorkGround
+accepted Arena.WorkTests
+accepted Arena.WorkDecision
+accepted Arena.WorkRobust
+Kernel accepted 552/555 through Arena.WorkRobust
+accepted Arena.WorkRobustDecision
+accepted Arena.Consequences
+accepted Arena
+Kernel accepted 555/555 through Arena
+Done in 633.2 s

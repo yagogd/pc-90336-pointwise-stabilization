@@ -1,0 +1,148 @@
+\section{Positive certificates by clipped projections}\label{sec:atlas}
+
+For a finite list $\mathcal N$ of integral forms and $L\ge0$, let
+$\clip_L(t)=\max(-L,\min(L,t))$. A \emph{clipped table} records a
+value for each key
+\begin{equation}\label{eq:key}
+   \left(x\bmod(p',q'),\ \big(\clip_L(n\cdot x)\big)_{n\in\mathcal N}\right)
+\end{equation}
+with arbitrary positive periods $p',q'$. We may take common refinements
+by enlarging periods by multiples, adding forms and increasing $L$.
+A bounded exceptional set can be encoded exactly by including both
+coordinate forms. Neighbour values can be read after increasing the
+cutoff by the largest one-step change. These tables describe constant
+or periodic behaviour in open sectors, with a separate value on each
+of finitely many lanes along their boundaries.
+
+\begin{theorem}[Replacement of a stabilizer]\label{thm:atlas}
+For any stable periodic $b$, stabilizer $u$ of $b$ and finite set $S_0$,
+there are $C\in\N$ and a stabilizer $v$ given by a clipped table with
+$v\le u+C$ everywhere and equality on $S_0$.
+\end{theorem}
+
+This conclusion can also be deduced, even with $C=0$, from
+Lupercio's Theorem~1.3 \cite{Lupercio}. Apply it to the least stabilizer
+majorizing $u\1_{S_0}$. It lies between that obstacle and $u$ and
+below the constant maximum of the obstacle. Each of its finitely
+many fibres is Presburger definable. Eliminating quantifiers \cite{Cooper,Nipkow,GinsburgSpanier} gives
+Boolean combinations of linear inequalities and congruences, which
+are read by \eqref{eq:key} on taking common periods and a cutoff
+beyond all constants. This deduction does not require the formula
+to be given effectively. We include the direct geometric proof
+underlying the formalization, since parts of it will also be needed
+for the negative certificates.
+
+\begin{proof}
+\stepname{Unbounded compact raises}
+Suppose compact raises have arbitrarily large maximum. Choose one $h$
+with maximum $M>\max_{S_0}u+A_0$, using zero for an empty maximum here.
+Then $d'=M-h$ is a stabilizer with a zero, equal to $M$ off a disk.
+Take $w$ to be the minimum of the constant $M$ and all period
+translates of $d'$ equal to $M$ at all pins. A pointwise minimum
+of stabilizers is a stabilizer, by taking a minimizer at the centre.
+Outside a sufficiently large disk any translate giving a value below
+$M$ there is allowed. Indeed its support of deviation from $M$ has
+fixed diameter. Hence there $w$ equals the unrestricted periodic
+minimum over translates. This minimum is at most $A_0$, by translating
+to within $r$ steps of a zero and propagating the upper bound.
+Thus $\min(w,u+A_0)$ works and is periodic off a disk.
+
+\stepname{Reduction to a recurrent table}
+Otherwise the compact normalization preceding \Lem{lem:smallnormal}
+gives a stable recurrent $c=b+\Delta v_0$ with $0\le v_0\le A_0$.
+Apply the recurrent case below to $u+A_0-v_0$ on $c$, then add
+$v_0$ back. This preserves the required form with a common shift.
+We may therefore suppose that $b$ itself is recurrent.
+
+\stepname{The least majorant}
+Set $g=u\1_{S_0}$. Take the least stabilizer $w$ of $b$ with $w\ge g$,
+using pointwise minima. It is at most $\max g$ and at most $u$,
+so is exact at the pins. Every component of $\{w>k\}$ for $k\ge0$
+contains a pin with $g>k$. Otherwise lowering that entire component
+to $k$ preserves the obstacle and is legal as a comparison. At each
+lowered site all new neighbours are at most $k$, and at unchanged
+sites the inequality only improves.
+
+For any full-front normal $n$, $w$ vanishes for sufficiently large
+$n\cdot x$. As in \Sect{sec:forts}, stack $\max g$ separated period
+translates of the complement indicator of the front. Put every
+transition past the pins so the sum majorizes $g$. It vanishes
+sufficiently far on the positive side and bounds $w$ above.
+
+\stepname{Constant sectors}
+Take finitely many full-front normals defining $\PP_b$, using the
+rational cones of \Lem{lem:frontlabels}, and cut the plane by their
+kernel lines and the two coordinate axes. Each open sector is pointed.
+If some normal is positive there, $w$ vanishes sufficiently deep
+inside. Otherwise the closed sector, written $X,Y\ge0$ with independent
+integral forms, lies in $\PP_b^{\,*}$ by \Lem{lem:completion}.
+
+Take the least $k$ attained by $w$ arbitrarily deep in this sector,
+that is, with both $X,Y$ arbitrarily large simultaneously. Such $k$
+exists by boundedness and integrality. Then $w\ge k$ sufficiently
+deeply. There the set $P_0=\{w=k\}$ satisfies quotas away from a
+fixed boundary collar. By \Cor{cor:strip} it permits travel in either
+of $-X,-Y$ with uniformly bounded transverse error, starting at
+any of its points as long as the paths are in the quota region.
+
+Here and later we use the following barrier argument. Choose $T_0$
+well beyond the collar and all pin projections. There is a constant
+$J$ such that in $T_0\le Y\le T_0+J$ there is a path of $P_0$ from
+$X<T_0-J_X$ to a point with $X$ above any prescribed bound.
+To construct it,
+start at a point of $P_0$ with both coordinates very large. Move
+first in $-Y$ to a level just above $T_0$ with enough room for the
+transverse error of the next move and an edge jump. Then move in
+$-X$ until past $T_0-J_X$. The first move kept $X$ arbitrarily
+large up to a fixed error, and both are stopped while still in the
+quota region. These paths follow directly by offering the neighbours
+in $P_0$ until the indicated cuts in \Thm{thm:confined}. The same
+holds with $X,Y$ interchanged.
+
+If a point with both coordinates sufficiently large had $w>k$, a
+finite path in $\{w>k\}$ would reach a pin. Stop at its first step
+below $X=T_0$ or $Y=T_0$. In the second case take the first barrier
+above, choosing its right end \emph{after} the path so as to exceed its
+entire $X$ range. The left end is beyond even the possible final
+overshoot. Rectangle crossing forces an intersection. The other
+case uses the swapped barrier. Thus $w=k$ sufficiently deep in this
+sector.
+
+\stepname{Periodic strip ends}
+The remaining regions are finitely many strips of fixed width around
+the cutting lines. Widen any one so that sufficiently far along either
+end its side collars lie in the two constant sectors. A nonparallel
+cut has bounded intersection with this strip. Translate along an
+integral period parallel to it. Two distant finite transverse sections,
+including the neighbour collars, must agree by boundedness. Replace
+the earlier tail by the translated later tail. The inequalities match
+at the seam by the collars, along the sides by constancy and everywhere
+else by translation. There are no pins in the replacement. Minimality
+gives one comparison between the tails. Replacing the later tail by
+the earlier gives the reverse comparison. Thus the original tail is
+periodic. Mere repetition of a section would not suffice without
+both comparisons.
+
+Include transverse and longitudinal forms for all strips, and common
+coordinate periods divisible by the entries needed for their translation
+periods. More explicitly, on a fixed lane two congruent sites differ
+by a multiple of the primitive integral tangent. Choosing coordinate
+periods divisible by the multiplier of that tangent in each tail period
+forces this multiple to respect the period, by Bézout's identity.
+Choose the clipping level large enough to isolate the bounded remainder,
+all strip boundaries and all starting cuts. The resulting table
+determines $w$.
+\end{proof}
+
+To certify \eqref{eq:pin}, enumerate nonnegative clipped tables $v$ and
+check
+\[
+           b+\sigma_A+\Delta v\le3,\qquad
+           v(s)+a_s\text{ is constant on }S_0 .
+\]
+These are effective tests, for example by Presburger arithmetic with
+all table data fixed. Conversely apply \Thm{thm:atlas} to a stabilizer
+witnessing \eqref{eq:pin}. At the deposited centres the replacement
+has the prescribed common shift and its neighbours increased by at
+most that shift. Thus it still satisfies the stronger inequalities
+there. This proves completeness of the positive search.

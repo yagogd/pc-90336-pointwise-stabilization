@@ -1,0 +1,111 @@
+\section{Certifying impossibility with arbitrary finite omissions}\label{sec:changes}
+
+We give a general test needed for the polygon. Read a clipped set $M$
+as the proposed pattern at infinity of an improvement. Its precise
+meaning is eventual agreement, with no supplied distance at which
+agreement starts. Suppose $A'\subseteq E_s$ and $c,A',M$ are clipped
+tables. A \emph{change} is a set $T$ satisfying
+\begin{equation}\label{eq:change}
+ \begin{gathered}
+   T\ne\varnothing,\quad T\cap A'=\varnothing,\quad
+   T\subseteq M\cup E_s,\quad T\triangle M\text{ finite},\\
+   c(x)+\#\{y\sim x:y\notin T\}\le3\quad(x\in T).
+ \end{gathered}
+\end{equation}
+Only new sites of $T$ must lie in $E_s$. Sites of $M$ can be omitted
+arbitrarily far from those strips. This asymmetry makes
+\Lem{lem:fixed} alone insufficient.
+
+\begin{theorem}[Finite certificates against changes]\label{thm:changes}
+There is a decidable predicate on finite certificates which, when
+satisfied, rules out every change. It is complete for nonexistence
+under the following conditions.
+\begin{enumerate}
+\item $M$ pays its quota outside a disk.
+\item $M\setminus E_s$ is covered by finitely many closed cones
+$X,Y\ge0$, with $X,Y\in\mathcal M$ independent. In each cone,
+sufficiently deep, all sites lie in $M\setminus A'$ and $c$ agrees
+with a stable periodic $c_0$. Some nonzero integral $u\in\PP_{c_0}$
+satisfies $X(u),Y(u)\ge0$.
+\end{enumerate}
+The second condition permits an empty family when $M\subseteq E_s$.
+The data in the two conditions are not required for soundness.
+\end{theorem}
+
+\begin{proof}
+\stepname{Forced omissions}
+A run is a finite sequence of exclusions of sites of $M$. With $P'$
+the sites already excluded, one can exclude $x\in M$ if there exists
+no \emph{supply} for $x$. A supply is a set $U$ containing $x$, avoiding
+$A'\cup P'$, contained in $M\cup E_s$, with $U\setminus M$ finite,
+paying the quota at $x$ and at all sites of $U\setminus M$. The
+other sites of $M$ can be used without paying.
+
+Supply is decidable. Keep just $x$, the added sites and their neighbours
+in $U$, including the neighbours of $x$. This leaves a finite supply in
+a computable enlargement of $E_s$ containing the star of $x$. Conversely
+any such finite supply suffices. Apply \Lem{lem:fixed} with empty baseline,
+request $\{x\}$, forbidden set enlarged by $(M\cup E_s)^c$ and artificial
+height $-1$ on $M\setminus\{x\}$.
+
+Let $F$ consist of all sites occurring in some run. Any finite part
+of $F$ can be excluded in a single run, since concatenation only makes
+supply harder. A change avoids $F$, by induction on a run using the
+change itself as supply. The same conclusion holds when quotas are
+required only at added sites and at retained sites of $F$. Thus a
+change forces $F$ finite.
+
+Conversely, if $M$ is infinite and pays outside a disk, finiteness
+of $F$ suffices for a change. Exclude all of $F$ in one run.
+$M\setminus F$ avoids $A'$ since a forbidden site is never supplied.
+Only finitely many sites of $M\setminus F$ can fail their quota,
+in the exceptional disk or next to $F$. Each has a supply avoiding
+$F$, since otherwise the run could be extended. Adjoin all the extra
+sites of these supplies to $M\setminus F$. All quotas now hold by
+monotonicity, and the set is nonempty.
+
+\stepname{First certificate}
+Guess $s'\ge s$ and let $W=E_{s'}$. Require agreement with $M$ off
+$W$, keep the finite difference and all restrictions of
+\eqref{eq:change} on membership, and require quotas only in $W$.
+A certificate states that this relaxed test has \emph{no} solution,
+checked by \Lem{lem:fixed} with height $-1$ off $W$ and request all
+sites. Any change could be filled out to $M$ off $W$, preserving all
+requirements of the relaxed test. Thus the certificate is sound.
+
+If $M$ is finite, take $W$ containing it. The test is then exact.
+If $M$ is infinite, pays outside a disk and $F\subseteq W$, any
+relaxed witness avoids $F$ by the run argument, making $F$ finite
+by eventual agreement. The preceding construction produces a change.
+So this certificate suffices in all these cases.
+
+\stepname{Second certificate}
+Use binary growth from the sites of a finite run with table $c$ on
+$M$ and $-1$ outside $M$. We may freeze further sites by changing
+their heights to $-1$. All occupied sites lie in $F$. Indeed at a new
+site $x\in M$ the occupied neighbours have already been excluded in
+some common run. Any supply avoiding them would violate the quota at
+$x$ by \eqref{eq:binary}. Append $x$ to the run. The second certificate
+gives such a run and a pump for the table additionally restricted to
+a cone $X,Y>r_0$. This forces $F$ infinite, ruling out a change.
+The proof uses only the verified finite run, derivations and translation
+comparison.
+
+\stepname{Why the two certificates suffice}
+It remains to consider $F$ not contained in any $E_{s'}$. By the
+finite cover it goes arbitrarily deep in one cone. Choose $r_0$
+so in $X,Y>r_0$ all sites are in $M\setminus A'$ with $c=c_0$.
+Choose $R$ large enough that stars in $X,Y>R$ lie there too.
+Run binary growth for the cone table from
+$F\setminus\{X,Y>R\}$. This contains all of $F$ in its closure.
+In fact at an exclusion with $X,Y>R$ the earlier excluded neighbours
+must satisfy the activation inequality. Otherwise the centre and
+all neighbours not yet excluded would give a supply. Induct along
+each finite run.
+
+Apply \Lem{lem:pump}(ii). Only finitely many of the possibly infinitely
+many seeds are used to establish its finite pattern. Exclude these
+seeds in one run. Its closure contains that pattern, and the pump
+comparison and second derivation are unchanged. This gives the second
+certificate and finishes the proof.
+\end{proof}

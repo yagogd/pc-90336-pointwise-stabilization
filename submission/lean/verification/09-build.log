@@ -1,0 +1,878 @@
+✔ [1746/2873] Built Arena.Core (5.0s)
+✔ [1747/2873] Built Arena.FiniteLinear (729ms)
+✔ [1754/2873] Built Arena.FiniteCover (701ms)
+✔ [1756/2873] Built Arena.LowerCertificate (596ms)
+✔ [1757/2873] Built Arena.Words (762ms)
+✔ [1758/2873] Built Arena.Input (787ms)
+✔ [1759/2873] Built Arena.Dynamics (838ms)
+✔ [1760/2873] Built Arena.FiniteLinearElim (627ms)
+✔ [1767/2873] Built Arena.FiniteLinearCut (624ms)
+✔ [1771/2873] Built Arena.LowerSquare (689ms)
+✔ [1772/2873] Built Arena.WordsFair (787ms)
+✔ [1773/2873] Built Arena.Transfer (650ms)
+✔ [1774/2873] Built Arena.FinitePresburger (689ms)
+✔ [1778/2873] Built Arena.FiniteLinearRecover (669ms)
+✔ [1783/2873] Built Arena.FigureData (626ms)
+✔ [1784/2873] Built Arena.Cold (1.2s)
+✔ [1785/2873] Built Arena.Capacity (975ms)
+✔ [1786/2873] Built Arena.FinitePresburgerSub (537ms)
+✔ [1791/2873] Built Arena.FiniteLinearSolve (584ms)
+ℹ [1795/2873] Built Arena.FigureCheck (9.6s)
+info: Arena/FigureCheck.lean:19:0: 'Arena.LowerCertificate.Figure.checked' does not depend on any axioms
+info: Arena/FigureCheck.lean:20:0: 'Arena.LowerCertificate.Figure.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1796/2873] Built Arena.Envelope (951ms)
+ℹ [1801/2873] Built Arena.Figure (732ms)
+info: Arena/Figure.lean:64:0: 'Arena.LevineFigure.explosion' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1802/2873] Built Arena.FinitePresburgerCut (775ms)
+✔ [1803/2873] Built Arena.AltGame (763ms)
+✔ [1804/2873] Built Arena.Forts (1.2s)
+✔ [1805/2873] Built Arena.Regularization (928ms)
+✔ [1813/2873] Built Arena.FinitePresburgerElim (607ms)
+✔ [1814/2873] Built Arena.AltApprox (635ms)
+✔ [1815/2873] Built Arena.PointCross (637ms)
+✔ [1816/2873] Built Arena.FortSearch (746ms)
+✔ [1819/2873] Built Arena.Lists (747ms)
+✔ [1825/2873] Built Arena.AltSnap (676ms)
+✔ [1826/2873] Built Arena.FiniteCross (720ms)
+✔ [1827/2873] Built Arena.PointComponents (809ms)
+✔ [1828/2873] Built Arena.AltStrip (555ms)
+✔ [1829/2873] Built Arena.AltWalk (675ms)
+✔ [1830/2873] Built Arena.FiniteCompression (764ms)
+✔ [1831/2873] Built Arena.FortRadius (1.2s)
+✔ [1832/2873] Built Arena.Torus (919ms)
+✔ [1833/2873] Built Arena.Collar (1.1s)
+✔ [1834/2873] Built Arena.Axes (885ms)
+✔ [1835/2873] Built Arena.Recursion (13s)
+✔ [1836/2873] Built Arena.Questions (1.1s)
+✔ [1849/2873] Built Arena.FiniteBarrier (736ms)
+✔ [1850/2873] Built Arena.PointPlanar (901ms)
+✔ [1851/2873] Built Arena.AltPartition (613ms)
+✔ [1852/2873] Built Arena.Representatives (901ms)
+✔ [1853/2873] Built Arena.Extension (792ms)
+✔ [1854/2873] Built Arena.Pins (697ms)
+✔ [1855/2873] Built Arena.Target (10s)
+✔ [1856/2873] Built Arena.FiniteCoverEffective (1.6s)
+✔ [1857/2873] Built Arena.FiniteSearch (1.7s)
+✔ [1858/2873] Built Arena.Rounds (1.9s)
+✔ [1869/2873] Built Arena.FiniteSupport (1.0s)
+✔ [1870/2873] Built Arena.AltSlope (749ms)
+ℹ [1871/2873] Built Arena.SixGrid (3.4s)
+info: Arena/SixGrid.lean:71:0: 'Arena.Six.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/SixGrid.lean:72:0: 'Arena.Six.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1872/2873] Built Arena.PointEnvelope (1.2s)
+✔ [1873/2873] Built Arena.Partial (770ms)
+✔ [1874/2873] Built Arena.Pyramid (901ms)
+✔ [1875/2873] Built Arena.ConeTest (754ms)
+✔ [1876/2873] Built Arena.Effective (1.9s)
+✔ [1885/2873] Built Arena.AltBlocks (885ms)
+ℹ [1886/2873] Built Arena.SixFront (1.1s)
+info: Arena/SixFront.lean:117:0: 'Arena.Six.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1887/2873] Built Arena.PointFront (638ms)
+✔ [1888/2873] Built Arena.Ring (707ms)
+✔ [1889/2873] Built Arena.ConeEffective (1.8s)
+✔ [1890/2873] Built Arena.TorusEffective (1.7s)
+✔ [1891/2873] Built Arena.Adversarial (1.8s)
+✔ [1892/2873] Built Arena.Bank (7.8s)
+✔ [1894/2873] Built Arena.FiniteInt (1.0s)
+✔ [1903/2873] Built Arena.AltPotential (746ms)
+ℹ [1904/2873] Built Arena.SixOne (637ms)
+info: Arena/SixOne.lean:60:0: 'Arena.Six.exact_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1905/2873] Built Arena.Point (626ms)
+✔ [1906/2873] Built Arena.PointOffers (690ms)
+✔ [1907/2873] Built Arena.TiltCore (1.3s)
+✔ [1908/2873] Built Arena.Single (1.5s)
+✔ [1909/2873] Built Arena.PaperInput (1.4s)
+ℹ [1910/2873] Built Arena.FiniteMachine (1.4s)
+info: Arena/FiniteMachine.lean:111:0: 'Arena.Torus.pc_machine_of_problem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteMachine.lean:112:0: 'Arena.Torus.pc_machine_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1911/2873] Built Arena.FiniteLinearCode (1.6s)
+✔ [1913/2873] Built Arena.FiniteTables (1.7s)
+✔ [1923/2873] Built Arena.AltAtlas (778ms)
+✔ [1924/2873] Built Arena.AltConfined (888ms)
+✔ [1925/2873] Built Arena.PointEscape (639ms)
+✔ [1926/2873] Built Arena.TiltMax (811ms)
+✔ [1927/2873] Built Arena.NegativeChecks (1.4s)
+ℹ [1928/2873] Built Arena.FinitePresburgerEffective (1.4s)
+info: Arena/FinitePresburgerEffective.lean:148:0: 'Arena.Presburger.feasible_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FinitePresburgerEffective.lean:149:0: 'Arena.Presburger.feasible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1929/2873] Built Arena.FiniteLinearEffective (1.5s)
+✔ [1930/2873] Built Arena.FinitePatch (1.5s)
+✔ [1931/2873] Built Arena.FiniteScreen (1.4s)
+✔ [1932/2873] Built Arena.FiniteClock (1.4s)
+✔ [1943/2873] Built Arena.AltGrid (685ms)
+✔ [1944/2873] Built Arena.PointArms (633ms)
+✔ [1945/2873] Built Arena.AltPlateau (643ms)
+✔ [1946/2873] Built Arena.TiltStrip (706ms)
+✔ [1947/2873] Built Arena.FinitePresburgerRel (1.4s)
+✔ [1948/2873] Built Arena.FinitePC (6.3s)
+✔ [1955/2873] Built Arena.AltQuota (625ms)
+✔ [1956/2873] Built Arena.PointRays (950ms)
+✔ [1957/2873] Built Arena.TiltTrace (578ms)
+✔ [1958/2873] Built Arena.TiltAffine (642ms)
+✔ [1959/2873] Built Arena.FinitePresburgerQuant (1.4s)
+✔ [1960/2873] Built Arena.FiniteResidual (1.4s)
+ℹ [1961/2873] Built Arena.RunSearch (1.3s)
+info: Arena/RunSearch.lean:50:0: 'Arena.Runtime.race_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1969/2873] Built Arena.AltFront (575ms)
+✔ [1970/2873] Built Arena.TiltCylinder (806ms)
+✔ [1971/2873] Built Arena.FiniteOffer (621ms)
+✔ [1972/2873] Built Arena.FiniteBound (757ms)
+✔ [1973/2873] Built Arena.TiltTemplate (614ms)
+✔ [1979/2873] Built Arena.FinitePresburgerBind (1.5s)
+✔ [1981/2873] Built Arena.PointSeed (644ms)
+ℹ [1982/2873] Built Arena.PinRegular (565ms)
+info: Arena/PinRegular.lean:63:0: 'Arena.Slope.cylinder_of_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1983/2873] Built Arena.TiltEnds (713ms)
+✔ [1984/2873] Built Arena.FiniteOfferEffective (1.8s)
+✔ [1985/2873] Built Arena.FinitePhase (633ms)
+✔ [1986/2873] Built Arena.FiniteScaled (860ms)
+✔ [1987/2873] Built Arena.AltFace (572ms)
+✔ [1988/2873] Built Arena.TiltBand (877ms)
+✔ [1989/2873] Built Arena.RunSimplify (1.8s)
+✔ [1998/2873] Built Arena.FinitePresburgerTerm (1.6s)
+✔ [2001/2873] Built Arena.PointZero (806ms)
+✔ [2002/2873] Built Arena.TiltRay (1.1s)
+✔ [2003/2873] Built Arena.FinitePins (687ms)
+✔ [2004/2873] Built Arena.FinitePhaseEffective (1.6s)
+✔ [2005/2873] Built Arena.FiniteTemplate (741ms)
+✔ [2006/2873] Built Arena.AltCeil (586ms)
+✔ [2007/2873] Built Arena.AltPerturb (760ms)
+✔ [2008/2873] Built Arena.PointPrimitive (745ms)
+✔ [2009/2873] Built Arena.TiltError (820ms)
+ℹ [2019/2873] Built Arena.RunProject (1.4s)
+info: Arena/RunProject.lean:117:0: 'Arena.Runtime.Fast.check_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2021/2873] Built Arena.AltAtlasBarrier (814ms)
+✔ [2022/2873] Built Arena.PointDecline (813ms)
+✔ [2023/2873] Built Arena.FinitePinsOracle (572ms)
+✔ [2024/2873] Built Arena.FiniteProfile (1.4s)
+✔ [2025/2873] Built Arena.FiniteTemplateEffective (1.4s)
+✔ [2026/2873] Built Arena.FiniteMember (597ms)
+✔ [2027/2873] Built Arena.AltTrap (698ms)
+✔ [2028/2873] Built Arena.TiltJoin (815ms)
+✔ [2037/2873] Built Arena.RunLogic (1.5s)
+✔ [2039/2873] Built Arena.PinArc (739ms)
+✔ [2040/2873] Built Arena.PointSector (719ms)
+✔ [2041/2873] Built Arena.FinitePinsEffective (1.4s)
+✔ [2042/2873] Built Arena.AltBasis (667ms)
+✔ [2043/2873] Built Arena.TiltMiddle (749ms)
+✔ [2049/2873] Built Arena.RunTerm (1.6s)
+✔ [2051/2873] Built Arena.PointLabels (667ms)
+✔ [2052/2873] Built Arena.AltCofinal (607ms)
+✔ [2053/2873] Built Arena.AltPeak (1.1s)
+✔ [2054/2873] Built Arena.AltSmooth (1.6s)
+✔ [2055/2873] Built Arena.TiltPeak (940ms)
+✔ [2061/2873] Built Arena.PointGrow (657ms)
+✔ [2062/2873] Built Arena.PointHistory (861ms)
+✔ [2063/2873] Built Arena.AltColumns (930ms)
+✔ [2064/2873] Built Arena.TiltTangent (729ms)
+✔ [2069/2873] Built Arena.FiniteGrow (661ms)
+✔ [2070/2873] Built Arena.PointSink (727ms)
+✔ [2071/2873] Built Arena.AltBands (699ms)
+✔ [2072/2873] Built Arena.AltProfiles (744ms)
+✔ [2073/2873] Built Arena.TiltRise (722ms)
+✔ [2074/2873] Built Arena.TiltEdges (668ms)
+✔ [2081/2873] Built Arena.FiniteGrowEffective (1.5s)
+✔ [2082/2873] Built Arena.PointPump (610ms)
+✔ [2083/2873] Built Arena.PointWedge (1.3s)
+✔ [2084/2873] Built Arena.AltCylinder (1.4s)
+✔ [2085/2873] Built Arena.AltRates (692ms)
+✔ [2086/2873] Built Arena.FinitePass (622ms)
+✔ [2087/2873] Built Arena.TiltStop (863ms)
+✔ [2088/2873] Built Arena.FiniteNormals (701ms)
+✔ [2089/2873] Built Arena.TiltWall (720ms)
+✔ [2090/2873] Built Arena.TiltColor (646ms)
+✔ [2101/2873] Built Arena.FinitePump (637ms)
+✔ [2102/2873] Built Arena.PointCoverStrip (672ms)
+✔ [2103/2873] Built Arena.PointLift (1.0s)
+✔ [2104/2873] Built Arena.AltSeam (840ms)
+✔ [2105/2873] Built Arena.AltSelection (1.2s)
+✔ [2106/2873] Built Arena.FinitePassEffective (1.7s)
+✔ [2107/2873] Built Arena.FiniteFace (795ms)
+✔ [2108/2873] Built Arena.FiniteFront (660ms)
+✔ [2109/2873] Built Arena.TiltKeys (741ms)
+✔ [2110/2873] Built Arena.TiltOrbit (584ms)
+✔ [2121/2873] Built Arena.FinitePumpEffective (1.5s)
+✔ [2122/2873] Built Arena.PointCoverExists (813ms)
+✔ [2123/2873] Built Arena.PointFillOffers (609ms)
+✔ [2124/2873] Built Arena.AltRepeat (729ms)
+✔ [2125/2873] Built Arena.AltTail (726ms)
+✔ [2126/2873] Built Arena.AltHeights (681ms)
+✔ [2127/2873] Built Arena.FiniteFaceEffective (1.4s)
+✔ [2128/2873] Built Arena.FinitePerturb (708ms)
+✔ [2129/2873] Built Arena.FinitePolar (577ms)
+✔ [2130/2873] Built Arena.TiltLocked (709ms)
+✔ [2131/2873] Built Arena.TiltIntegral (667ms)
+✔ [2143/2873] Built Arena.FiniteBasis (1.6s)
+✔ [2144/2873] Built Arena.PointTransverse (666ms)
+✔ [2145/2873] Built Arena.AltCollar (823ms)
+✔ [2146/2873] Built Arena.AltContacts (651ms)
+✔ [2147/2873] Built Arena.FiniteRates (2.1s)
+✔ [2148/2873] Built Arena.TiltTop (583ms)
+✔ [2149/2873] Built Arena.TiltSum (602ms)
+ℹ [2157/2873] Built Arena.FiniteBasisEffective (7.9s)
+info: Arena/FiniteBasisEffective.lean:85:0: 'Arena.Torus.Skew.rectify_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteBasisEffective.lean:86:0: 'Arena.Torus.Skew.levine_primrec_of_solver' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteBasisEffective.lean:87:0: 'Arena.Torus.Skew.pc_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2158/2873] Built Arena.PointRedirect (696ms)
+✔ [2159/2873] Built Arena.AltBandWindow (960ms)
+✔ [2160/2873] Built Arena.AltShadow (634ms)
+✔ [2161/2873] Built Arena.FiniteRatesEffective (1.6s)
+✔ [2162/2873] Built Arena.AltCheckTop (614ms)
+✔ [2163/2873] Built Arena.TiltSpan (803ms)
+ℹ [2171/2873] Built Arena.FiniteBasisValid (1.8s)
+info: Arena/FiniteBasisValid.lean:111:0: 'Arena.Torus.Skew.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteBasisValid.lean:112:0: 'Arena.Torus.Skew.presents_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteBasisValid.lean:113:0: 'Arena.Torus.Skew.valid_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteBasisValid.lean:114:0: 'Arena.Torus.Skew.validStable_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2172/2873] Built Arena.PointRelative (758ms)
+ℹ [2173/2873] Built Arena.AltBandSearch (679ms)
+info: Arena/AltBandSearch.lean:71:0: 'Arena.Alt.Face.testBand_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltBandSearch.lean:72:0: 'Arena.Alt.Face.testBand_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2174/2873] Built Arena.AltEndpoint (691ms)
+✔ [2175/2873] Built Arena.AltCheckPair (693ms)
+✔ [2176/2873] Built Arena.AltRadiusCore (667ms)
+✔ [2177/2873] Built Arena.TiltLink (634ms)
+ℹ [2185/2873] Built Arena.FiniteBasisBridge (1.5s)
+info: Arena/FiniteBasisBridge.lean:113:0: 'Arena.Torus.Skew.axial_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteBasisBridge.lean:114:0: 'Arena.Torus.Skew.pc_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteBasisBridge.lean:115:0: 'Arena.Torus.Skew.levine_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2186/2873] Built Arena.PointCommon (741ms)
+✔ [2187/2873] Built Arena.FiniteShadow (1.9s)
+✔ [2188/2873] Built Arena.AltTraceHalf (847ms)
+✔ [2189/2873] Built Arena.AltBandBounds (1.5s)
+ℹ [2190/2873] Built Arena.AltResult (624ms)
+info: Arena/AltResult.lean:46:0: 'Arena.Alt.Face.violationD_of_falls' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltResult.lean:47:0: 'Arena.Alt.Face.violation_of_falls' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2191/2873] Built Arena.AltRadiusHull (753ms)
+✔ [2192/2873] Built Arena.AltRadiusBasis (712ms)
+✔ [2193/2873] Built Arena.AltRadiusSlide (727ms)
+✔ [2194/2873] Built Arena.TiltLimit (701ms)
+✔ [2205/2873] Built Arena.FiniteDirection (648ms)
+✔ [2206/2873] Built Arena.PointFiniteRise (740ms)
+✔ [2207/2873] Built Arena.PointSelection (658ms)
+ℹ [2208/2873] Built Arena.AltTraceWindow (685ms)
+info: Arena/AltTraceWindow.lean:83:0: 'Arena.Alt.Face.windowTest_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceWindow.lean:84:0: 'Arena.Alt.Face.windowTest_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2209/2873] Built Arena.AltBandEffective (1.6s)
+info: Arena/AltBandEffective.lean:88:0: 'Arena.Alt.Face.testBand_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2210/2873] Built Arena.PointWing (719ms)
+✔ [2211/2873] Built Arena.AltRadiusGap (704ms)
+✔ [2212/2873] Built Arena.TiltGap (706ms)
+✔ [2221/2873] Built Arena.FiniteVertex (602ms)
+✔ [2222/2873] Built Arena.PointPatch (2.4s)
+ℹ [2223/2873] Built Arena.AltTraceMatch (799ms)
+info: Arena/AltTraceMatch.lean:120:0: 'Arena.Alt.Face.windowMatch_cyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceMatch.lean:121:0: 'Arena.Alt.Face.windowMatch_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceMatch.lean:122:0: 'Arena.Alt.Face.windowMatch_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2224/2873] Built Arena.FiniteShadowEffective (1.6s)
+✔ [2225/2873] Built Arena.PointFalls (865ms)
+✔ [2226/2873] Built Arena.PointEdge (746ms)
+✔ [2227/2873] Built Arena.PointFacet (798ms)
+✔ [2228/2873] Built Arena.AltRadiusApprox (643ms)
+ℹ [2229/2873] Built Arena.AltAtlasBound (952ms)
+info: Arena/AltAtlasBound.lean:129:0: 'Arena.Alt.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2230/2873] Built Arena.TiltInterior (726ms)
+✔ [2241/2873] Built Arena.FiniteVertexEffective (1.5s)
+✔ [2242/2873] Built Arena.PointNormalize (606ms)
+✔ [2243/2873] Built Arena.PinWindow (607ms)
+ℹ [2244/2873] Built Arena.AltTraceEffective (1.5s)
+info: Arena/AltTraceEffective.lean:65:0: 'Arena.Alt.Face.windowMatch_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2245/2873] Built Arena.PointFan (588ms)
+✔ [2246/2873] Built Arena.PointFaceList (589ms)
+✔ [2247/2873] Built Arena.PointOrder (622ms)
+ℹ [2248/2873] Built Arena.AltRadius (664ms)
+info: Arena/AltRadius.lean:35:0: 'Arena.Alt.Radius.Data.within' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2249/2873] Built Arena.FiniteAtlas (1.3s)
+✔ [2250/2873] Built Arena.FiniteLinePass (549ms)
+✔ [2251/2873] Built Arena.TiltTriangle (751ms)
+✔ [2263/2873] Built Arena.PointOrigin (607ms)
+ℹ [2264/2873] Built Arena.PinCylTest (560ms)
+info: Arena/PinCylTest.lean:55:0: 'Arena.Alt.Face.cylTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2265/2873] Built Arena.PointNeighbor (680ms)
+ℹ [2266/2873] Built Arena.AltRadiusEffective (1.5s)
+info: Arena/AltRadiusEffective.lean:29:0: 'Arena.Alt.Radius.bound_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2267/2873] Built Arena.RunInnerRead (1.5s)
+info: Arena/RunInnerRead.lean:35:0: 'Arena.Runtime.positiveRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2268/2873] Built Arena.FiniteUniform (814ms)
+✔ [2269/2873] Built Arena.FiniteAtlasEffective (1.5s)
+✔ [2270/2873] Built Arena.TiltChord (778ms)
+ℹ [2279/2873] Built Arena.AltAtlasConstant (728ms)
+info: Arena/AltAtlasConstant.lean:132:0: 'Arena.Alt.constant_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2280/2873] Built Arena.PointVertex (628ms)
+✔ [2281/2873] Built Arena.FiniteShoot (546ms)
+✔ [2282/2873] Built Arena.FiniteShape (732ms)
+✔ [2283/2873] Built Arena.FiniteAtlasYes (1.5s)
+✔ [2284/2873] Built Arena.TiltSmall (692ms)
+✔ [2291/2873] Built Arena.AltAtlasOutside (671ms)
+✔ [2292/2873] Built Arena.AltAxisCost (546ms)
+✔ [2293/2873] Built Arena.PointPolygon (568ms)
+✔ [2294/2873] Built Arena.FiniteStrip (659ms)
+✔ [2295/2873] Built Arena.FiniteShapeCode (662ms)
+✔ [2296/2873] Built Arena.TiltRadius (566ms)
+✔ [2303/2873] Built Arena.AltAtlasCone (578ms)
+✔ [2304/2873] Built Arena.AltAxisTrace (720ms)
+ℹ [2305/2873] Built Arena.AltCheck (556ms)
+info: Arena/AltCheck.lean:100:0: 'Arena.Alt.Face.faceTest_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltCheck.lean:101:0: 'Arena.Alt.Face.faceTest_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltCheck.lean:102:0: 'Arena.Alt.Face.doubleTest_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltCheck.lean:103:0: 'Arena.Alt.Face.doubleTest_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2306/2873] Built Arena.PointSegment (572ms)
+✔ [2307/2873] Built Arena.FiniteStripEffective (1.4s)
+ℹ [2308/2873] Built Arena.RunPlace (1.5s)
+info: Arena/RunPlace.lean:122:0: 'Arena.Runtime.allSites' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunPlace.lean:123:0: 'Arena.Runtime.someSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunPlace.lean:124:0: 'Arena.Runtime.exteriorSites' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2309/2873] Built Arena.FiniteShapeEffective (1.4s)
+✔ [2310/2873] Built Arena.AltSolveBounds (1.4s)
+✔ [2311/2873] Built Arena.TiltSurround (1.1s)
+ℹ [2321/2873] Built Arena.AltAtlasSectors (587ms)
+info: Arena/AltAtlasSectors.lean:99:0: 'Arena.Alt.sectors_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2322/2873] Built Arena.AltAxis (619ms)
+info: Arena/AltAxis.lean:109:0: 'Arena.Point.Rim.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltAxis.lean:110:0: 'Arena.Point.Vertex.coercive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2323/2873] Built Arena.AltCheckEffective (1.4s)
+info: Arena/AltCheckEffective.lean:73:0: 'Arena.Alt.Face.faceTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltCheckEffective.lean:74:0: 'Arena.Alt.Face.doubleTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2324/2873] Built Arena.FiniteLineFacet (642ms)
+✔ [2325/2873] Built Arena.PointSharp (738ms)
+✔ [2326/2873] Built Arena.PointCodes (550ms)
+✔ [2327/2873] Built Arena.RunAtlas (1.6s)
+✔ [2328/2873] Built Arena.FinitePresburgerPlace (1.6s)
+✔ [2329/2873] Built Arena.TiltStrict (752ms)
+✔ [2330/2873] Built Arena.TiltFront (598ms)
+✔ [2341/2873] Built Arena.AltAtlasSide (649ms)
+ℹ [2342/2873] Built Arena.PinJump (551ms)
+info: Arena/PinJump.lean:42:0: 'Arena.Alt.Face.jumpTest_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2343/2873] Built Arena.PointCandidates (559ms)
+✔ [2344/2873] Built Arena.FinitePresburgerAtlas (1.5s)
+✔ [2345/2873] Built Arena.PointLinked (618ms)
+✔ [2346/2873] Built Arena.TiltExit (756ms)
+✔ [2347/2873] Built Arena.PinAsym (643ms)
+✔ [2350/2873] Built Arena.TiltZero (602ms)
+✔ [2357/2873] Built Arena.FiniteMask (612ms)
+✔ [2358/2873] Built Arena.AltAtlasCut (671ms)
+ℹ [2359/2873] Built Arena.FiniteJumpEffective (1.4s)
+info: Arena/FiniteJumpEffective.lean:61:0: 'Arena.Alt.Face.cylTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteJumpEffective.lean:62:0: 'Arena.Alt.Face.jumpTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2360/2873] Built Arena.PinDeficit (592ms)
+info: Arena/PinDeficit.lean:75:0: 'Arena.Point.strict_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PinDeficit.lean:76:0: 'Arena.Point.Rim.jump_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2361/2873] Built Arena.PointTube (630ms)
+✔ [2362/2873] Built Arena.PointScan (581ms)
+✔ [2363/2873] Built Arena.TiltShadow (655ms)
+✔ [2364/2873] Built Arena.PinShield (690ms)
+✔ [2365/2873] Built Arena.PointPerturb (635ms)
+ℹ [2374/2873] Built Arena.AltTraceFlat (627ms)
+info: Arena/AltTraceFlat.lean:104:0: 'Arena.Alt.Trace.flatTest_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceFlat.lean:105:0: 'Arena.Alt.Trace.flatTest_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2377/2873] Built Arena.FiniteMaskRay (751ms)
+✔ [2378/2873] Built Arena.PinBurn (549ms)
+ℹ [2379/2873] Built Arena.AltAtlasPump (660ms)
+info: Arena/AltAtlasPump.lean:99:0: 'Arena.Alt.strip_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2380/2873] Built Arena.PointTubeEscape (761ms)
+✔ [2381/2873] Built Arena.AltSolveTest (555ms)
+✔ [2382/2873] Built Arena.PointCodesEffective (1.5s)
+✔ [2383/2873] Built Arena.PointLine (585ms)
+✔ [2384/2873] Built Arena.TiltFace (595ms)
+✔ [2385/2873] Built Arena.PinTrap (693ms)
+✔ [2386/2873] Built Arena.PointPolarity (558ms)
+ℹ [2397/2873] Built Arena.AltTraceFlatPR (1.4s)
+info: Arena/AltTraceFlatPR.lean:50:0: 'Arena.Alt.Trace.flatTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2399/2873] Built Arena.FiniteMaskPump (690ms)
+ℹ [2400/2873] Built Arena.PinFinite (566ms)
+info: Arena/PinFinite.lean:91:0: 'Arena.Exterior.Burn.make' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2401/2873] Built Arena.AltAtlasPeriod (624ms)
+✔ [2402/2873] Built Arena.PointTubeZero (756ms)
+✔ [2403/2873] Built Arena.AltSolveAxis (556ms)
+✔ [2404/2873] Built Arena.PointScanEffective (1.4s)
+✔ [2405/2873] Built Arena.FiniteLine (627ms)
+✔ [2406/2873] Built Arena.TiltLex (614ms)
+✔ [2407/2873] Built Arena.PinPull (689ms)
+✔ [2409/2873] Built Arena.PointNecessary (574ms)
+✔ [2419/2873] Built Arena.FiniteMaskCut (680ms)
+✔ [2420/2873] Built Arena.WorkWords (583ms)
+✔ [2421/2873] Built Arena.WorkEscape (721ms)
+✔ [2422/2873] Built Arena.PinRelax (549ms)
+ℹ [2423/2873] Built Arena.AltAtlasLeast (825ms)
+info: Arena/AltAtlasLeast.lean:109:0: 'Arena.Alt.atlas_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2424/2873] Built Arena.PointConeShot (576ms)
+✔ [2425/2873] Built Arena.PointStripCert (506ms)
+ℹ [2426/2873] Built Arena.AltSolve (535ms)
+info: Arena/AltSolve.lean:51:0: 'Arena.Alt.solve_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2427/2873] Built Arena.TiltOffer (676ms)
+✔ [2428/2873] Built Arena.PinEnds (1.0s)
+✔ [2430/2873] Built Arena.PointNullSide (567ms)
+✔ [2441/2873] Built Arena.FiniteMaskSeed (593ms)
+✔ [2442/2873] Built Arena.WorkGround (625ms)
+✔ [2443/2873] Built Arena.WorkLevels (636ms)
+✔ [2444/2873] Built Arena.FiniteChambers (681ms)
+✔ [2445/2873] Built Arena.AltTraceLoop (567ms)
+✔ [2446/2873] Built Arena.AltAtlasRepair (1.4s)
+✔ [2447/2873] Built Arena.FiniteConeShot (570ms)
+✔ [2448/2873] Built Arena.PointConeNarrow (765ms)
+✔ [2449/2873] Built Arena.PointStripSound (673ms)
+✔ [2450/2873] Built Arena.FinitePinsTest (602ms)
+ℹ [2451/2873] Built Arena.AltSolveEffective (1.3s)
+info: Arena/AltSolveEffective.lean:76:0: 'Arena.Alt.solve_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltSolveEffective.lean:77:0: 'Arena.Alt.solve_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2452/2873] Built Arena.PinRigid (874ms)
+info: Arena/PinRigid.lean:82:0: 'Arena.Pinned.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2453/2873] Built Arena.TiltSimple (606ms)
+ℹ [2467/2873] Built Arena.FiniteMaskBound (595ms)
+info: Arena/FiniteMaskBound.lean:93:0: 'Arena.Finite.Mask.Data.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2468/2873] Built Arena.WorkRobust (592ms)
+✔ [2469/2873] Built Arena.WorkTests (7.1s)
+✔ [2470/2873] Built Arena.FiniteSeam (602ms)
+✔ [2471/2873] Built Arena.FinitePlaneEnds (659ms)
+✔ [2472/2873] Built Arena.FiniteLocalCut (664ms)
+✔ [2473/2873] Built Arena.AltTraceWalk (596ms)
+✔ [2474/2873] Built Arena.AltAtlasCompact (3.3s)
+✔ [2475/2873] Built Arena.FiniteConeShotEffective (1.5s)
+✔ [2476/2873] Built Arena.PointConeWide (802ms)
+✔ [2477/2873] Built Arena.FinitePinsTestEffective (1.4s)
+✔ [2478/2873] Built Arena.FiniteStripNo (598ms)
+✔ [2479/2873] Built Arena.TiltCorner (613ms)
+✔ [2480/2873] Built Arena.TiltLine (566ms)
+ℹ [2495/2873] Built Arena.FiniteMaskTest (625ms)
+info: Arena/FiniteMaskTest.lean:155:0: 'Arena.Finite.maskRequestTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2496/2873] Built Arena.FiniteTail (828ms)
+✔ [2497/2873] Built Arena.AltTraceCross (825ms)
+ℹ [2498/2873] Built Arena.AltAtlasResult (1.4s)
+info: Arena/AltAtlasResult.lean:82:0: 'Arena.Alt.repair_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltAtlasResult.lean:83:0: 'Arena.Alt.atlas_for_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2499/2873] Built Arena.PointConeGrowth (822ms)
+✔ [2500/2873] Built Arena.PinRoof (635ms)
+✔ [2501/2873] Built Arena.PointStripData (695ms)
+✔ [2502/2873] Built Arena.TiltComplete (528ms)
+ℹ [2511/2873] Built Arena.FiniteMaskEffective (1.4s)
+info: Arena/FiniteMaskEffective.lean:151:0: 'Arena.Finite.maskRequestTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteMaskEffective.lean:152:0: 'Arena.Finite.maskChangeTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2512/2873] Built Arena.FiniteEscape (683ms)
+✔ [2513/2873] Built Arena.FiniteShapeClosure (674ms)
+✔ [2514/2873] Built Arena.AltTraceRigid (608ms)
+✔ [2515/2873] Built Arena.FiniteAtlasDecision (1.3s)
+ℹ [2516/2873] Built Arena.PointConeDone (668ms)
+info: Arena/PointConeDone.lean:97:0: 'Arena.Point.coneShot_either' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2517/2873] Built Arena.FinitePresburgerShape (1.4s)
+ℹ [2518/2873] Built Arena.PinSide (745ms)
+info: Arena/PinSide.lean:95:0: 'Arena.Pinned.vertex_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2519/2873] Built Arena.PointStripPeak (600ms)
+ℹ [2520/2873] Built Arena.Levine (1.3s)
+info: Arena/Levine.lean:32:0: 'Arena.Alt.solve_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Levine.lean:33:0: 'Arena.Alt.solve_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Levine.lean:34:0: 'Arena.levine_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Levine.lean:35:0: 'Arena.levine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Levine.lean:36:0: 'Arena.levine_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Levine.lean:37:0: 'Arena.levine_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2531/2873] Built Arena.FiniteEscapeEffective (1.4s)
+info: Arena/FiniteEscapeEffective.lean:44:0: 'Arena.Finite.stripAllTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteEscapeEffective.lean:45:0: 'Arena.Finite.stripAllTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2532/2873] Built Arena.AltTracePrimitive (529ms)
+info: Arena/AltTracePrimitive.lean:49:0: 'Arena.Alt.Trace.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2533/2873] Built Arena.PinLocalBurn (555ms)
+ℹ [2534/2873] Built Arena.PinFan (642ms)
+info: Arena/PinFan.lean:130:0: 'Arena.Pinned.polygon_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2535/2873] Built Arena.PointPlateau (688ms)
+ℹ [2536/2873] Built Arena.RunPoint (1.4s)
+info: Arena/RunPoint.lean:60:0: 'Arena.Runtime.point_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunPoint.lean:61:0: 'Arena.Runtime.levine_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2543/2873] Built Arena.AltTraceLimit (604ms)
+✔ [2544/2873] Built Arena.FiniteMaskRelax (538ms)
+ℹ [2545/2873] Built Arena.PinEscape (581ms)
+info: Arena/PinEscape.lean:72:0: 'Arena.Exterior.Chamber.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2546/2873] Built Arena.PinZero (633ms)
+✔ [2547/2873] Built Arena.PointStripMax (587ms)
+ℹ [2553/2873] Built Arena.RunQuick (1.4s)
+info: Arena/RunQuick.lean:83:0: 'Arena.Runtime.quick_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2555/2873] Built Arena.AltTraceAtlas (741ms)
+✔ [2556/2873] Built Arena.FiniteMaskSupply (611ms)
+ℹ [2557/2873] Built Arena.PinReject (580ms)
+info: Arena/PinReject.lean:69:0: 'Arena.Exterior.Reject.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PinReject.lean:70:0: 'Arena.Exterior.Reject.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2558/2873] Built Arena.PinAcross (590ms)
+info: Arena/PinAcross.lean:71:0: 'Arena.Pinned.Fixed.vertex_across' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2559/2873] Built Arena.PointStripTrim (642ms)
+✔ [2565/2873] Built Arena.AltTraceTransfer (614ms)
+ℹ [2566/2873] Built Arena.FiniteMaskReject (565ms)
+info: Arena/FiniteMaskReject.lean:110:0: 'Arena.Finite.rejectTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2567/2873] Built Arena.PinTable (581ms)
+✔ [2568/2873] Built Arena.PointStrongArm (737ms)
+✔ [2569/2873] Built Arena.PointStripShape (772ms)
+✔ [2575/2873] Built Arena.AltTraceObstacle (633ms)
+ℹ [2576/2873] Built Arena.FiniteMaskRejectEffective (1.4s)
+info: Arena/FiniteMaskRejectEffective.lean:108:0: 'Arena.Finite.rejectTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2577/2873] Built Arena.FiniteMaskNo (528ms)
+ℹ [2578/2873] Built Arena.PinCompare (577ms)
+info: Arena/PinCompare.lean:70:0: 'Arena.Finite.Shape.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2579/2873] Built Arena.PointStrongPull (829ms)
+info: Arena/PointStrongPull.lean:115:0: 'Arena.Pinned.upper_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2580/2873] Built Arena.PointStripShift (934ms)
+ℹ [2587/2873] Built Arena.AltTraceCounter (564ms)
+info: Arena/AltTraceCounter.lean:89:0: 'Arena.Alt.Trace.capped_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2588/2873] Built Arena.FiniteMaskNoEffective (1.4s)
+info: Arena/FiniteMaskNoEffective.lean:26:0: 'Arena.Finite.noChangeTest_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteMaskNoEffective.lean:27:0: 'Arena.Finite.noChangeTest_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteMaskNoEffective.lean:28:0: 'Arena.Finite.noChangeTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2589/2873] Built Arena.PointStrongAcross (568ms)
+info: Arena/PointStrongAcross.lean:54:0: 'Arena.Pinned.Fixed.vertex_across_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2590/2873] Built Arena.PointStripDone (648ms)
+info: Arena/PointStripDone.lean:94:0: 'Arena.Point.strip_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2595/2873] Built Arena.AltTraceCap (619ms)
+info: Arena/AltTraceCap.lean:114:0: 'Arena.Alt.Trace.rim_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2596/2873] Built Arena.PointGuard (2.4s)
+ℹ [2597/2873] Built Arena.FiniteStripNoEffective (1.4s)
+info: Arena/FiniteStripNoEffective.lean:109:0: 'Arena.Finite.stripNoTest_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteStripNoEffective.lean:110:0: 'Arena.Finite.stripNoTest_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteStripNoEffective.lean:111:0: 'Arena.Finite.stripNoTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2601/2873] Built Arena.AltTraceAnchor (661ms)
+ℹ [2602/2873] Built Arena.PointGuardSplice (753ms)
+info: Arena/PointGuardSplice.lean:84:0: 'Arena.Pinned.FinitePeak.splice' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2603/2873] Built Arena.PCProgress (1.4s)
+info: Arena/PCProgress.lean:54:0: 'Arena.Finite.pc_of_polygon' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2607/2873] Built Arena.AltTraceGlue (700ms)
+info: Arena/AltTraceGlue.lean:137:0: 'Arena.Alt.Trace.glue_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2608/2873] Built Arena.PinTail (702ms)
+info: Arena/PinTail.lean:128:0: 'Arena.Pinned.TailLocal.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PinTail.lean:129:0: 'Arena.Pinned.FinitePeak.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2609/2873] Built Arena.PointWall (766ms)
+info: Arena/PointWall.lean:120:0: 'Arena.Pinned.Wall.raised' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2613/2873] Built Arena.FiniteCoverLow (515ms)
+✔ [2614/2873] Built Arena.AltTraceGuard (562ms)
+✔ [2615/2873] Built Arena.AltTraceShape (698ms)
+ℹ [2616/2873] Built Arena.PinQuota (598ms)
+info: Arena/PinQuota.lean:114:0: 'Arena.Pinned.patched_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PinQuota.lean:115:0: 'Arena.Pinned.TailLocal.no_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2617/2873] Built Arena.PointWallArms (703ms)
+info: Arena/PointWallArms.lean:125:0: 'Arena.Pinned.bar_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2623/2873] Built Arena.FinitePresburgerCover (1.4s)
+✔ [2624/2873] Built Arena.AltTraceRim (553ms)
+✔ [2625/2873] Built Arena.AltTraceMasks (1.5s)
+✔ [2626/2873] Built Arena.FiniteFinal (587ms)
+ℹ [2627/2873] Built Arena.PointWallEntry (691ms)
+info: Arena/PointWallEntry.lean:63:0: 'Arena.Pinned.WallData.raised' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2633/2873] Built Arena.FinitePresburgerLocal (1.5s)
+✔ [2634/2873] Built Arena.AltTraceTable (1.4s)
+✔ [2635/2873] Built Arena.AltTraceSample (1.4s)
+ℹ [2636/2873] Built Arena.FiniteFinalEffective (1.4s)
+info: Arena/FiniteFinalEffective.lean:25:0: 'Arena.Finite.finalTest_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteFinalEffective.lean:26:0: 'Arena.Finite.finalTest_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteFinalEffective.lean:27:0: 'Arena.Finite.finalTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2639/2873] Built Arena.PointWallBounded (618ms)
+ℹ [2643/2873] Built Arena.AltTraceMaskPR (1.4s)
+info: Arena/AltTraceMaskPR.lean:93:0: 'Arena.Alt.Trace.mask_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceMaskPR.lean:94:0: 'Arena.Alt.Trace.maskTables_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceMaskPR.lean:95:0: 'Arena.Alt.Trace.maskTrace_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2644/2873] Built Arena.AltTraceGenerate (1.6s)
+info: Arena/AltTraceGenerate.lean:125:0: 'Arena.Alt.Trace.enumerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2646/2873] Built Arena.PointWallMoves (605ms)
+ℹ [2649/2873] Built Arena.PointWallLoop (1.4s)
+info: Arena/PointWallLoop.lean:73:0: 'Arena.Pinned.strip_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2650/2873] Built Arena.AltTraceTest (1.4s)
+info: Arena/AltTraceTest.lean:75:0: 'Arena.Alt.Trace.matchTest_of_breach' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2653/2873] Built Arena.PointWallAtlas (583ms)
+✔ [2655/2873] Built Arena.PointWallTail (1.4s)
+ℹ [2656/2873] Built Arena.AltTraceBorder (1.5s)
+info: Arena/AltTraceBorder.lean:96:0: 'Arena.Alt.Trace.borders' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2657/2873] Built Arena.AltTraceTestPR (1.4s)
+info: Arena/AltTraceTestPR.lean:21:0: 'Arena.Alt.Trace.matchTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2661/2873] Built Arena.PointWallTest (645ms)
+info: Arena/PointWallTest.lean:116:0: 'Arena.Finite.drainTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointWallTest.lean:117:0: 'Arena.Finite.spillTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointWallTest.lean:118:0: 'Arena.Finite.crossTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2663/2873] Built Arena.PointWallClasses (1.4s)
+✔ [2664/2873] Built Arena.AltTraceReady (1.4s)
+ℹ [2667/2873] Built Arena.PointWallEffective (1.5s)
+info: Arena/PointWallEffective.lean:80:0: 'Arena.Finite.drainTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointWallEffective.lean:81:0: 'Arena.Finite.spillTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointWallEffective.lean:82:0: 'Arena.Finite.crossTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2669/2873] Built Arena.PointWallStable (1.5s)
+info: Arena/PointWallStable.lean:133:0: 'Arena.Pinned.Tail.added' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2670/2873] Built Arena.PointWallNoIsles (1.4s)
+✔ [2672/2873] Built Arena.AltTraceWidth (1.7s)
+✔ [2675/2873] Built Arena.PointWallPattern (1.5s)
+ℹ [2676/2873] Built Arena.PointWallHigh (1.9s)
+info: Arena/PointWallHigh.lean:94:0: 'Arena.Pinned.WallData.right_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2677/2873] Built Arena.PointWallComplete (1.6s)
+info: Arena/PointWallComplete.lean:98:0: 'Arena.Pinned.drain_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointWallComplete.lean:99:0: 'Arena.Pinned.spill_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2678/2873] Built Arena.AltTraceAccept (1.8s)
+info: Arena/AltTraceAccept.lean:72:0: 'Arena.Alt.Trace.Ready.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2682/2873] Built Arena.AltTraceCode (1.7s)
+info: Arena/AltTraceCode.lean:78:0: 'Arena.Alt.Trace.checkRays_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceCode.lean:79:0: 'Arena.Alt.Trace.tryMatch_of_breach' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2685/2873] Built Arena.PointWallConsistent (1.8s)
+info: Arena/PointWallConsistent.lean:77:0: 'Arena.Pinned.WallData.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointWallConsistent.lean:78:0: 'Arena.Pinned.WallData.consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2686/2873] Built Arena.PointWallCross (1.9s)
+info: Arena/PointWallCross.lean:83:0: 'Arena.Pinned.cross_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointWallCross.lean:84:0: 'Arena.Pinned.cross_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2687/2873] Built Arena.AltTraceFinish (1.7s)
+info: Arena/AltTraceFinish.lean:89:0: 'Arena.Alt.Trace.glue_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceFinish.lean:90:0: 'Arena.Alt.Trace.glue_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2691/2873] Built Arena.AltTraceCodePR (1.6s)
+info: Arena/AltTraceCodePR.lean:62:0: 'Arena.Alt.Trace.checkRays_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceCodePR.lean:63:0: 'Arena.Alt.Trace.tryMatch_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2693/2873] Built Arena.PointWallReady (1.6s)
+info: Arena/PointWallReady.lean:75:0: 'Arena.Pinned.cross_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2694/2873] Built Arena.PinNoFront (1.8s)
+info: Arena/PinNoFront.lean:84:0: 'Arena.Pinned.cross_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PinNoFront.lean:85:0: 'Arena.Pinned.pull_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2697/2873] Built Arena.AltTraceFan (1.8s)
+info: Arena/AltTraceFan.lean:176:0: 'Arena.Alt.Trace.fan_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceFan.lean:177:0: 'Arena.Alt.Trace.FanRays.contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2699/2873] Built Arena.PinWay (1.6s)
+info: Arena/PinWay.lean:72:0: 'Arena.Pinned.Way.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PinWay.lean:73:0: 'Arena.Pinned.Way.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2701/2873] Built Arena.AltTraceCover (1.7s)
+info: Arena/AltTraceCover.lean:125:0: 'Arena.Alt.Trace.FanRays.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceCover.lean:127:0: 'Arena.Alt.Trace.FanRays.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2703/2873] Built Arena.PinPlain (1.0s)
+info: Arena/PinPlain.lean:90:0: 'Arena.Pinned.PlainData.patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2705/2873] Built Arena.AltTraceCorners (1.6s)
+info: Arena/AltTraceCorners.lean:41:0: 'Arena.Alt.Trace.corner_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2707/2873] Built Arena.PinPanel (1.6s)
+ℹ [2709/2873] Built Arena.AltTraceDirections (1.7s)
+info: Arena/AltTraceDirections.lean:113:0: 'Arena.Alt.Trace.FanRays.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceDirections.lean:114:0: 'Arena.Alt.Trace.rear_t' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2711/2873] Built Arena.FinitePanel (1.7s)
+ℹ [2712/2873] Built Arena.PinJumpProof (1.7s)
+info: Arena/PinJumpProof.lean:62:0: 'Arena.Pinned.JumpProof.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PinJumpProof.lean:63:0: 'Arena.Pinned.jump_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2715/2873] Built Arena.AltTracePhases (1.6s)
+info: Arena/AltTracePhases.lean:83:0: 'Arena.Alt.Trace.Phases.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTracePhases.lean:84:0: 'Arena.Alt.Trace.Phases.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2717/2873] Built Arena.RunShape (1.7s)
+info: Arena/RunShape.lean:85:0: 'Arena.Runtime.Place.shapeRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunShape.lean:86:0: 'Arena.Runtime.readPanel_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunShape.lean:87:0: 'Arena.Runtime.coercive' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2718/2873] Built Arena.FinitePanelRoute (1.7s)
+✔ [2719/2873] Built Arena.FinitePanelCheck (1.7s)
+ℹ [2720/2873] Built Arena.PinCheck (1.7s)
+info: Arena/PinCheck.lean:91:0: 'Arena.Pinned.PanelCheck.plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PinCheck.lean:92:0: 'Arena.Pinned.PanelCheck.wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2721/2873] Built Arena.AltTracePlans (1.5s)
+info: Arena/AltTracePlans.lean:76:0: 'Arena.Alt.Trace.FanRays.codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTracePlans.lean:77:0: 'Arena.Alt.Trace.FanRays.coverLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2724/2873] Built Arena.AltTraceTrue (1.5s)
+info: Arena/AltTraceTrue.lean:66:0: 'Arena.Alt.Trace.true_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2729/2873] Built Arena.RunCover (1.6s)
+info: Arena/RunCover.lean:62:0: 'Arena.Runtime.coverAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunCover.lean:63:0: 'Arena.Runtime.coverLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2730/2873] Built Arena.RunPanelSteps (1.6s)
+info: Arena/RunPanelSteps.lean:133:0: 'Arena.Runtime.Panel.crossStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunPanelSteps.lean:134:0: 'Arena.Runtime.Panel.spillStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunPanelSteps.lean:135:0: 'Arena.Runtime.Panel.drainStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2731/2873] Built Arena.FinitePanelSteps (1.5s)
+info: Arena/FinitePanelSteps.lean:68:0: 'Arena.Finite.crossStep_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FinitePanelSteps.lean:69:0: 'Arena.Finite.spillStep_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FinitePanelSteps.lean:70:0: 'Arena.Finite.drainStep_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2732/2873] Built Arena.PinPrepare (1.8s)
+info: Arena/PinPrepare.lean:85:0: 'Arena.Pinned.prepare_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PinPrepare.lean:86:0: 'Arena.Pinned.prepare_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2733/2873] Built Arena.PointPanel (1.7s)
+info: Arena/PointPanel.lean:134:0: 'Arena.Pinned.Fits.local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointPanel.lean:135:0: 'Arena.Pinned.PanelCheck.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2735/2873] Built Arena.AltTraceComplete (1.4s)
+info: Arena/AltTraceComplete.lean:88:0: 'Arena.Alt.Trace.enumerate_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceComplete.lean:89:0: 'Arena.Alt.Trace.Coded.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceComplete.lean:90:0: 'Arena.Alt.Trace.Coded.masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2741/2873] Built Arena.FinitePanelPR (1.5s)
+ℹ [2742/2873] Built Arena.PointPanelEffective (2.1s)
+info: Arena/PointPanelEffective.lean:71:0: 'Arena.Pinned.fits_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointPanelEffective.lean:72:0: 'Arena.Pinned.wallBit_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointPanelEffective.lean:73:0: 'Arena.Pinned.wallBit_zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointPanelEffective.lean:74:0: 'Arena.Pinned.wallTables_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2743/2873] Built Arena.PointCatalog (1.5s)
+info: Arena/PointCatalog.lean:127:0: 'Arena.Pinned.catalog_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointCatalog.lean:128:0: 'Arena.Pinned.catalog_map' depends on axioms: [propext, Quot.sound]
+info: Arena/PointCatalog.lean:129:0: 'Arena.Pinned.totalBits_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2745/2873] Built Arena.AltTraceJoin (1.6s)
+info: Arena/AltTraceJoin.lean:92:0: 'Arena.Alt.Trace.joined_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceJoin.lean:93:0: 'Arena.Alt.Trace.joined_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceJoin.lean:94:0: 'Arena.Alt.Trace.joined_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2749/2873] Built Arena.FinitePanelTest (1.4s)
+info: Arena/FinitePanelTest.lean:85:0: 'Arena.Finite.readPanel_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FinitePanelTest.lean:86:0: 'Arena.Finite.panelTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FinitePanelTest.lean:87:0: 'Arena.Finite.panelTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2750/2873] Built Arena.PointCatalogEffective (1.4s)
+info: Arena/PointCatalogEffective.lean:58:0: 'Arena.Pinned.catalog_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointCatalogEffective.lean:59:0: 'Arena.Pinned.totalBits_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointCatalogEffective.lean:60:0: 'Arena.Pinned.plainBase_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2751/2873] Built Arena.AltTraceInterior (1.7s)
+info: Arena/AltTraceInterior.lean:94:0: 'Arena.Alt.Trace.Joinable.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceInterior.lean:95:0: 'Arena.Alt.Trace.Joinable.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2755/2873] Built Arena.FinitePanels (1.5s)
+info: Arena/FinitePanels.lean:59:0: 'Arena.Finite.panelsTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FinitePanels.lean:60:0: 'Arena.Finite.panelsTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2756/2873] Built Arena.PointCatalogZone (1.4s)
+info: Arena/PointCatalogZone.lean:60:0: 'Arena.Pinned.wallFits_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointCatalogZone.lean:61:0: 'Arena.Pinned.totalBits_zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PointCatalogZone.lean:62:0: 'Arena.Pinned.plainBase_zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2757/2873] Built Arena.AltTraceActivation (1.4s)
+info: Arena/AltTraceActivation.lean:73:0: 'Arena.Alt.Trace.Phases.joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2761/2873] Built Arena.RunPanelBasic (1.5s)
+info: Arena/RunPanelBasic.lean:56:0: 'Arena.Runtime.Panel.jump' depends on axioms: [propext]
+info: Arena/RunPanelBasic.lean:57:0: 'Arena.Runtime.Panel.way' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunPanelBasic.lean:58:0: 'Arena.Runtime.Panel.pins' does not depend on any axioms
+ℹ [2762/2873] Built Arena.AltTracePlain (1.5s)
+info: Arena/AltTracePlain.lean:59:0: 'Arena.Alt.Trace.Coded.plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTracePlain.lean:60:0: 'Arena.Alt.Trace.Coded.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2765/2873] Built Arena.RunPanelBudget (1.5s)
+info: Arena/RunPanelBudget.lean:41:0: 'Arena.Runtime.Panel.fitsBudget_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2766/2873] Built Arena.PinTrue (1.5s)
+info: Arena/PinTrue.lean:90:0: 'Arena.Pinned.Genuine.chamber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PinTrue.lean:91:0: 'Arena.Pinned.Genuine.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2767/2873] Built Arena.AltTraceAligned (1.5s)
+info: Arena/AltTraceAligned.lean:53:0: 'Arena.Alt.Trace.aligned_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2771/2873] Built Arena.RunPanel (1.5s)
+info: Arena/RunPanel.lean:94:0: 'Arena.Runtime.panelTest_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunPanel.lean:95:0: 'Arena.Runtime.panelsTest_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2772/2873] Built Arena.PinAxisData (1.7s)
+info: Arena/PinAxisData.lean:104:0: 'Arena.Pinned.axis_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PinAxisData.lean:105:0: 'Arena.Pinned.boundary_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2773/2873] Built Arena.RunUniform (1.4s)
+ℹ [2774/2873] Built Arena.AltTraceUniformPR (1.3s)
+info: Arena/AltTraceUniformPR.lean:45:0: 'Arena.Alt.Trace.shapeData_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2775/2873] Built Arena.AltTracePanels (1.4s)
+info: Arena/AltTracePanels.lean:86:0: 'Arena.Alt.Trace.AllVertices.coverLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTracePanels.lean:87:0: 'Arena.Alt.Trace.AllVertices.coverAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2776/2873] Built Arena.FiniteExterior (1.3s)
+ℹ [2783/2873] Built Arena.PinSeed (1.4s)
+info: Arena/PinSeed.lean:94:0: 'Arena.Pinned.Seed.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2784/2873] Built Arena.RunAlign (1.4s)
+info: Arena/RunAlign.lean:23:0: 'Arena.Runtime.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2785/2873] Built Arena.AltTraceAlignedPR (1.4s)
+info: Arena/AltTraceAlignedPR.lean:55:0: 'Arena.Alt.Trace.base_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceAlignedPR.lean:56:0: 'Arena.Alt.Trace.aligned_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2786/2873] Built Arena.AltTraceGate (1.4s)
+info: Arena/AltTraceGate.lean:63:0: 'Arena.Alt.Trace.gate_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2787/2873] Built Arena.PointInner (1.4s)
+info: Arena/PointInner.lean:84:0: 'Arena.Pinned.inner_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2793/2873] Built Arena.PinVertex (1.4s)
+info: Arena/PinVertex.lean:88:0: 'Arena.Pinned.genuine_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PinVertex.lean:89:0: 'Arena.Pinned.all_genuine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2794/2873] Built Arena.FiniteExteriorTest (1.4s)
+info: Arena/FiniteExteriorTest.lean:139:0: 'Arena.Finite.setupTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteExteriorTest.lean:140:0: 'Arena.Finite.setupTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2795/2873] Built Arena.PointInnerTest (1.4s)
+info: Arena/PointInnerTest.lean:63:0: 'Arena.Pinned.innerTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2797/2873] Built Arena.FinitePolygon (1.4s)
+ℹ [2801/2873] Built Arena.PinScope (1.4s)
+info: Arena/PinScope.lean:96:0: 'Arena.Pinned.scope_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PinScope.lean:97:0: 'Arena.Pinned.total_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2802/2873] Built Arena.RunSetup (1.4s)
+info: Arena/RunSetup.lean:49:0: 'Arena.Runtime.setupTest_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2803/2873] Built Arena.PointInnerZone (1.4s)
+info: Arena/PointInnerZone.lean:70:0: 'Arena.Pinned.innerCase_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2804/2873] Built Arena.RunInnerCore (1.4s)
+info: Arena/RunInnerCore.lean:49:0: 'Arena.Runtime.innerWith_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2805/2873] Built Arena.AltTraceSetup (1.4s)
+info: Arena/AltTraceSetup.lean:67:0: 'Arena.Alt.Trace.true_setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2808/2873] Built Arena.FinitePolygonTest (1.4s)
+info: Arena/FinitePolygonTest.lean:97:0: 'Arena.Finite.polygonNoTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FinitePolygonTest.lean:98:0: 'Arena.Finite.gateTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2813/2873] Built Arena.PinChamber (1.5s)
+info: Arena/PinChamber.lean:76:0: 'Arena.Pinned.mask_chambers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PinChamber.lean:77:0: 'Arena.Pinned.test_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2814/2873] Built Arena.PointInnerEffective (1.4s)
+info: Arena/PointInnerEffective.lean:55:0: 'Arena.Pinned.innerTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2815/2873] Built Arena.RunInnerFold (1.4s)
+info: Arena/RunInnerFold.lean:73:0: 'Arena.Runtime.innerStream_eq' depends on axioms: [propext, Quot.sound]
+ℹ [2816/2873] Built Arena.RunInnerFits (1.4s)
+info: Arena/RunInnerFits.lean:52:0: 'Arena.Runtime.innerFits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunInnerFits.lean:53:0: 'Arena.Runtime.innerLanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2817/2873] Built Arena.AltTraceChallenge (1.4s)
+info: Arena/AltTraceChallenge.lean:80:0: 'Arena.Alt.Trace.challenge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/AltTraceChallenge.lean:81:0: 'Arena.Alt.Trace.Challenge.enumerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2823/2873] Built Arena.PinInner (1.4s)
+info: Arena/PinInner.lean:52:0: 'Arena.Pinned.true_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2824/2873] Built Arena.FinitePolygonEffective (1.4s)
+info: Arena/FinitePolygonEffective.lean:53:0: 'Arena.Finite.polygonNoTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2825/2873] Built Arena.RunInnerTrial (1.4s)
+info: Arena/RunInnerTrial.lean:55:0: 'Arena.Runtime.innerWallBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunInnerTrial.lean:56:0: 'Arena.Runtime.innerTrial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2826/2873] Built Arena.PointActive (1.4s)
+info: Arena/PointActive.lean:66:0: 'Arena.Pinned.select_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2828/2873] Built Arena.AltTraceRestricted (1.4s)
+info: Arena/AltTraceRestricted.lean:38:0: 'Arena.Alt.Trace.Challenge.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2833/2873] Built Arena.PinComplete (1.4s)
+info: Arena/PinComplete.lean:38:0: 'Arena.Finite.PolygonNo.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2834/2873] Built Arena.RunInner (1.6s)
+info: Arena/RunInner.lean:98:0: 'Arena.Runtime.innerCase_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunInner.lean:99:0: 'Arena.Runtime.innerTest_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2835/2873] Built Arena.PinActive (1.4s)
+info: Arena/PinActive.lean:82:0: 'Arena.Pinned.Active.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2839/2873] Built Arena.RunPolygon (1.4s)
+info: Arena/RunPolygon.lean:46:0: 'Arena.Runtime.polygon_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunPolygon.lean:47:0: 'Arena.Runtime.polygon_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2840/2873] Built Arena.PinSound (1.4s)
+info: Arena/PinSound.lean:34:0: 'Arena.Finite.PolygonNo.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2843/2873] Built Arena.Lupercio (1.4s)
+info: Arena/Lupercio.lean:56:0: 'Arena.Finite.PolygonNo.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Lupercio.lean:57:0: 'Arena.Finite.PolygonNo.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Lupercio.lean:58:0: 'Arena.Finite.polygonNoTest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Lupercio.lean:59:0: 'Arena.lupercio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Lupercio.lean:60:0: 'Arena.lupercio_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Lupercio.lean:61:0: 'Arena.lupercio_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Lupercio.lean:62:0: 'Arena.lupercio_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2845/2873] Built Arena.RunPins (1.6s)
+info: Arena/RunPins.lean:92:0: 'Arena.Runtime.Verifier.rejected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunPins.lean:93:0: 'Arena.Runtime.Verifier.residual_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2847/2873] Built Arena.FiniteBasisDone (1.4s)
+info: Arena/FiniteBasisDone.lean:70:0: 'Arena.levine_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteBasisDone.lean:71:0: 'Arena.levine_basis_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteBasisDone.lean:72:0: 'Arena.levine_basis_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteBasisDone.lean:73:0: 'Arena.lupercio_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteBasisDone.lean:74:0: 'Arena.lupercio_basis_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/FiniteBasisDone.lean:75:0: 'Arena.lupercio_basis_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2849/2873] Built Arena.RunDecision (1.5s)
+info: Arena/RunDecision.lean:65:0: 'Arena.Runtime.Verifier.raw_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/RunDecision.lean:66:0: 'Arena.Runtime.Verifier.effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2851/2873] Built Arena.Original (1.4s)
+info: Arena/Original.lean:103:0: 'Arena.levine_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Original.lean:104:0: 'Arena.deposit_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Original.lean:105:0: 'Arena.lupercio_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Original.lean:106:0: 'Arena.lupercio_site_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2853/2873] Built Arena.Runtime (1.4s)
+info: Arena/Runtime.lean:67:0: 'Arena.Runtime.decisions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Runtime.lean:68:0: 'Arena.Runtime.machines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Runtime.lean:69:0: 'Arena.Runtime.site_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Runtime.lean:70:0: 'Arena.Runtime.site_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Runtime.lean:71:0: 'Arena.Runtime.basis_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Runtime.lean:72:0: 'Arena.Runtime.basis_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Runtime.lean:73:0: 'Arena.Runtime.levineBasis_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Runtime.lean:74:0: 'Arena.Runtime.pcBasis_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2855/2873] Built Arena.WorkDecision (1.4s)
+info: Arena/WorkDecision.lean:102:0: 'Arena.Questions.work_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/WorkDecision.lean:103:0: 'Arena.Questions.work_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/WorkDecision.lean:104:0: 'Arena.Questions.decideWork_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2856/2873] Built Arena.WorkRobustDecision (1.5s)
+info: Arena/WorkRobustDecision.lean:66:0: 'Arena.Questions.decideRobust_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/WorkRobustDecision.lean:67:0: 'Arena.Questions.robust_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2857/2873] Built Arena.Answers (1.5s)
+info: Arena/Answers.lean:78:0: 'Arena.Questions.levine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Answers.lean:79:0: 'Arena.Questions.pc90336' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Answers.lean:80:0: 'Arena.Questions.lupercio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Answers.lean:81:0: 'Arena.Questions.machines' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2859/2873] Built Arena.Threshold (1.4s)
+info: Arena/Threshold.lean:88:0: 'Arena.Runtime.threshold_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Threshold.lean:89:0: 'Arena.Runtime.threshold_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Threshold.lean:90:0: 'Arena.Runtime.threshold_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2863/2873] Built Arena.Consequences (1.5s)
+info: Arena/Consequences.lean:68:0: 'Arena.Questions.criticalMass_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Consequences.lean:69:0: 'Arena.Questions.criticalMass_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Consequences.lean:70:0: 'Arena.Questions.criticalMass_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Consequences.lean:71:0: 'Arena.Questions.criticalMass_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/Consequences.lean:72:0: 'Arena.Questions.robust_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2864/2873] Built Arena.SixResult (1.6s)
+info: Arena/SixResult.lean:68:0: 'Arena.Six.pc_answers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/SixResult.lean:69:0: 'Arena.Six.levine_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/SixResult.lean:70:0: 'Arena.Six.first_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2867/2873] Built Arena.PaperExamples (1.5s)
+info: Arena/PaperExamples.lean:41:0: 'Arena.LevineFigure.figure_levine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PaperExamples.lean:42:0: 'Arena.LevineFigure.figure_pc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PaperExamples.lean:43:0: 'Arena.LevineFigure.figure_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Arena/PaperExamples.lean:57:0: 'Arena.Six.original_answers' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2869/2873] Built Arena.Contrasts (2.2s)
+✔ [2871/2873] Built Arena (1.5s)
+Build completed successfully (2873 jobs).

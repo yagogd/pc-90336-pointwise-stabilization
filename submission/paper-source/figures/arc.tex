@@ -1,0 +1,23 @@
+\begin{tikzpicture}[x=1.04cm,y=1cm,>=Stealth,font=\small]
+\foreach \d in {0,6.65}{
+ \begin{scope}[xshift=\d cm]
+ \fill[sky] (0,0) rectangle (1.52,1.08);
+ \draw[ink!70,->] (-.34,0)--(5.15,0) node[below] {$X$};
+ \draw[ink!70,->] (0,-.32)--(0,3.8) node[left] {$Y$};
+ \draw[dim,densely dashed] (0,1.08)--(1.52,1.08)--(1.52,0);
+ \node[ink] at (.76,.54) {$B_M$};
+ \node[dim,below left] at (0,0) {$(i,j)$};
+ \draw[rust,semithick,densely dashed,->] (.87,.8)--(1.08,1.27)--(2.07,1.02)--(2.6,1.52)--(3.11,1.19)--(4.65,1.37);
+ \draw[very thick,sea] (3.21,-.19)--(3.33,.68)--(3.06,1.66)--(3.29,1.8)--(2.84,2.4);
+ \fill[sea] (2.84,2.4) circle (2pt) node[above right] {$z$};
+ \end{scope}
+}
+\draw[very thick,sea] (-.17,2.07)--(.91,2.14)--(1.27,1.74)--(2.13,2.54)--(2.84,2.4);
+\node[ink,below,font=\small\sffamily] at (2.57,-.44) {Two finite arms};
+\begin{scope}[xshift=6.65cm]
+\fill[pale] (1.6,2.82) rectangle (2.86,3.85);
+\draw[sea,very thick,->] (2.84,2.4)--(2.33,2)--(1.98,2.71)--(2.48,3.13)--(2.04,3.76);
+\draw[dim,densely dashed] (1.6,2.82)--(1.6,3.87) (2.86,2.82)--(2.86,3.87);
+\node[ink,below,font=\small\sffamily] at (2.57,-.44) {One arm climbs};
+\end{scope}
+\end{tikzpicture}

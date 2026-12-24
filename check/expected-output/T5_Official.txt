@@ -1,0 +1,14 @@
+'Official.development_legal_sequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Official.first_clause_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Official.official_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Official.official' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Official.recursive_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+Official.official_iff: 5567 constants; decision results used: #[]; Arena modules: 10
+   #[Arena.Capacity, Arena.Core, Arena.Dynamics, Arena.Input, Arena.Lists, Arena.PaperInput, Arena.Questions, Arena.Rounds, Arena.Torus, Arena.TorusEffective]
+Official.extra_clauses: 2207 constants; decision results used: #[]; Arena modules: 10
+   #[Arena.Capacity, Arena.Core, Arena.Dynamics, Arena.Input, Arena.Lists, Arena.PaperInput, Arena.Questions, Arena.Rounds, Arena.Torus, Arena.TorusEffective]
+Official.first_clause_suffices: 4596 constants; decision results used: #[]; Arena modules: 10
+   #[Arena.Capacity, Arena.Core, Arena.Dynamics, Arena.Input, Arena.Lists, Arena.PaperInput, Arena.Questions, Arena.Rounds, Arena.Torus, Arena.TorusEffective]
+Official.development_legal_sequences: 2172 constants; decision results used: #[]; Arena modules: 5
+   #[Arena.Core, Arena.Questions, Arena.Rounds, Arena.Torus, Arena.Words]
+Official.official: 17181 constants; decision results used: #[Arena.Questions.pc90336, Arena.Questions.decidePC, Arena.Questions.pc_correct, Arena.lupercio, Arena.levine, Arena.Runtime.pc]; Arena modules: 510

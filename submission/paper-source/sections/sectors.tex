@@ -1,0 +1,218 @@
+\section{Descent inside an accepted sector}\label{sec:sectors}
+
+We reverse the implication. In this section and the next we assume
+only that a candidate passed the tests. In particular its vertex phases
+need not be local. We work with an arbitrary normalized physical $h$
+of gradient at most $D$, so $h(0)=0$. Fix a vertex and its accepted
+phase $f$, and use $X,Y$ from \Sect{sec:coordinates}. Write
+\[
+  U_l=\{X,Y\ge l\}\ \text{in a polygon},\qquad
+  U_l=\{Y\ge l\}\ \text{for a segment}.
+\]
+In a polygon, if the two edge costs are $m,m'$, then
+\begin{equation}\label{eq:cost}
+                  f=\frac{m}{X(T)}X+\frac{m'}{Y(T')}Y+O(1).
+\end{equation}
+This holds by evaluating the linear parts on $T,T'$. On a segment
+$f=aY/N+O(1)$ where $a$ is the absolute endpoint rate. Hence $f$ is
+bounded below in $U_0$.
+
+\begin{proposition}[Sector descent]\label{prop:decay}
+There are positive integers $C,A$, independent of $h,l,V$, such that
+for every $l\in\N$, $V\in\Z$,
+\begin{equation}\label{eq:decay}
+  h-f\le V\ \text{on }U_l
+       \quad\Longrightarrow\quad
+  h-f\le\max\{V-1,A(l+1)\}\ \text{on }U_{l+C}.
+\end{equation}
+In particular if $V_0$ is an upper bound on $U_0$ then
+\begin{equation}\label{eq:iter}
+  h-f\le\max\{V_0-\floor{l/C},A(l+1)\}\quad\text{on }U_l .
+\end{equation}
+\end{proposition}
+
+Here is the idea. If the bound $V$ is attained far inside, its contact
+set has local quotas and must send paths towards the two sides. A
+path avoiding contacts can be forced out from near the corner unless
+there is already a contact there. Planarity then forces a contact near
+the corner, where the gradient bound controls the height.
+
+\subsection{Controls at the sides}
+
+Let $P_0=\{x\in U_l:h(x)-f(x)=V\}$ and $c_0=c_f$. At every contact
+whose star is in $U_l$ the quota for $c_0$ holds on $P_0$. Indeed,
+$\Delta(h-f)\ge c_0-3$ and every neighbour off $P_0$ costs at least
+one. Write $J_X=|X|,J_Y=|Y|$ for upper bounds on one-step changes
+(the $\ell^1$ norms of the coefficient vectors). To prove
+\eqref{eq:decay} it suffices to show
+\begin{equation}\label{eq:push}
+ P_0\cap U_{l+C}\ne\varnothing\quad\Longrightarrow\quad
+ \exists x\in P_0,\quad |X(x)|,|Y(x)|\le l+K
+\end{equation}
+with fixed $C,K$. The contact on the right has $|x|=O(l+1)$ by
+independence and hence $V=O(l+1)$ from above.
+
+For a nonzero vertex consider the test for $(X,Y)$. In simple mode
+$Y$ is bounded above on $P_0$ since $f=aY/N+O(1)$ for $a>0$, and
+$h$ is bounded above. Also $Y(u)>0$ rules out a full front of normal
+$Y$. In double mode there is a uniform $d_X$ such that
+\begin{equation}\label{eq:gap}
+          X\ \text{is bounded above on }P_0\cap\{Y\ge l+d_X\}.
+\end{equation}
+The bound on $X$ may depend on $h,l,V$. For $m>0$ this follows from
+\eqref{eq:cost}. For $m=0$ orient the transverse step $S_*$ by the
+sign of the endpoint. Thus $Y(S_*)=N$, $f(x+S_*)=f(x)+a$ with
+$a>0$, and $f$ is $T$-periodic. By the strict stopped-rate test and
+\Lem{lem:rise}, for some $\lambda<a$ and fixed $B$ all physical
+$T$-periodic $g$ of gradient at most $D$ satisfy
+\[
+                g(x+jS_*)-g(x)\le \lambda j+B
+                \quad (j\ge0).
+\]
+Choose $j$ with $(a-\lambda)j>B$. Replace $h$ by its maximum with a
+constant so low as to preserve the bound $f+V$ on $U_l$ and all
+previous contacts. This is possible since $f$ is bounded below there.
+The new function $h'$ has the same gradient bound. The trace
+$g(x)=\limsup_{n\to\infty}h'(x+nT)$ is physical, $T$-periodic and
+has gradient at most $D$ as in \Thm{thm:plane}. On $Y\ge l$ it is
+at most $f+V$. Equality at $Y\ge l+jN$ is impossible by comparing
+to $x-jS_*$. The old contacts already have $Y$ bounded above, hence
+occupy finitely many $T$-orbits in this range. Unbounded $X$ would
+give equality in the trace on one such orbit. This proves
+\eqref{eq:gap} with $d_X=jN$.
+
+\subsection{Two ways to extract a forbidden offer}\label{sec:arms}
+
+\begin{lemma}[Top of a component]\label{lem:toparm}
+Put $b_Y=(N+1)(J_Y+1)$. Suppose $E$ contains $z$, is bounded above
+in $Y$ and below in $X$, and satisfies the quota for $c_0$ at its
+sites with $Y\ge Y(z)-b_Y+J_Y$. Then it gives a simple offer
+for $(X,Y)$. If $X$ is also bounded above on $E$ it gives a double
+offer.
+\end{lemma}
+\begin{proof}
+Maximize $Y$ on each occupied residue, with maxima $H_i$. Mark these
+residues by the integers
+$\floor{(Y(z)-H_i)_+/(J_Y+1)}$. Some $j\in\{0,\ldots,N\}$ is missing,
+and zero occurs. Keep the classes marked below $j$. Their maxima are
+in the quota range, and each neighbour in $E$ of such a maximum has
+mark at most $j$ and hence below $j$. Among the maximizing points
+choose one minimizing $X$ in each retained residue. The extremum
+argument following \Lem{lem:last} applies, using just the neighbours
+in $E$ at these sites. For a double offer repeat with $-X$ using the
+same primary maxima.
+\end{proof}
+
+\begin{lemma}[No escape along a bounded strip]\label{lem:stripe}
+Assume $c_0$ recurrent with no full front of normal $X$. A set in
+$a\le X\le b'$ satisfying its quotas at all sufficiently high
+$Y$-levels has $Y$ bounded above.
+\end{lemma}
+\begin{proof}
+Otherwise retain every pair (residue, $X$-value) occurring at
+arbitrarily large $Y$ in the set. Their full preimage is a nonempty
+fort in the strip. At an occurrence sufficiently high all neighbours
+in the set have retained pairs, by finiteness of possible pairs, so
+the quota transfers. A component of the fort is infinite by recurrence.
+It has two distinct sites of equal pair, joined by a path in the fort.
+The difference is a period parallel to the strip. Take the union of
+all translates of the fort by multiples of this difference. It remains
+a fort in the strip and contains a doubly infinite repeated path
+crossing every interval of $Y$. No path in the complement can connect
+$X<a$ to $X>b'$, by crossing in a sufficiently long rectangle in
+$(X,Y)$-coordinates. Adjoin all complementary components meeting
+$X>b'$. Every new site has all its neighbours in the union. This
+gives a full front of normal $X$.
+\end{proof}
+
+\subsection{Returning a deep contact to the corner}
+
+\begin{proof}[Proof of \Prop{prop:decay}]
+First suppose the vertex is zero. In a cone use strong polarity along
+its boundary rays and \Cor{cor:strip} to advance from any contact
+in $-X$ with transverse error $W_X$, or in $-Y$ with error $W_Y$.
+For example to reach a cut $X=t$ from above, apply the first rule to
+$P_0\cap\{X\ge t\}$. If there is no contact with $t\le X<t+J_X$
+in the half-strip, the truncation preserves the quotas there provided
+the original stars stay in $U_l$. The rule would force unbounded
+$-X$, impossible. Take $t=l+W_Y+J_X+1$ and start at depth
+$l+C$ with $C>W_X+W_Y+J_X+J_Y+1$. The first cut preserves the
+necessary $Y$ margin. From the resulting contact reach the second
+cut $Y=l+J_Y+1$ in the same manner. This proves \eqref{eq:push}.
+In a half-plane use one of $X,-X$ to reach within $J_X$ of $X=0$,
+then advance in $-Y$ to the cut $Y=l$. Strong polarity holds in
+both boundary directions and in an inward transverse direction.
+
+Now let $v\ne0$. Let $d$ exceed the two step bounds and every
+margin in \eqref{eq:gap}. Put $s_0=l+d$ and
+$U=\{X>s_0,Y>s_0\}$. In the segment case change the sign of $X$
+if necessary so that $X(u)\ge0$. In all cases $X(u),Y(u)\ge0$,
+with at least one strictly positive. There is a fixed $K_1$ such
+that if
+\[
+              E=\{s_0<X\le s_0+K_1,\ s_0<Y\le s_0+K_1\}
+\]
+has no contact, paths in $U\setminus P_0$ from $E$ reach arbitrarily
+large $\max(X,Y)$, and arbitrarily large $Y$ in the half-plane case.
+
+To prove this claim use \Cor{cor:strip} with
+$A_1(x)=-u\cdot x$, $B_1(x)=u^\perp\cdot x$,
+$u^\perp=(-u_2,u_1)$. All excluded normals are positive on $u$.
+Choose an allowed starting residue, and in it $a_0$ with both
+coordinates $X,Y$ equal to $s_0+M+O(1)$, by rounding in a fundamental
+cell. Here $M$ is a fixed sufficiently large buffer. The points
+$a_j=a_0+jNu$ are allowed starts for all $j\ge0$. In the half-strip
+from $a_j$ with $A_1(x)\le A_1(a_0)$ the difference $x-a_0$ is a
+nonnegative multiple of $u$ plus a uniformly bounded transverse
+vector. Thus all these sites lie in $U$ by choice of $M$. The collar
+$A_1(a_0)-|A_1|\le A_1(x)\le A_1(a_0)$ there is in $E$ by taking
+$K_1$ sufficiently large. Let $L$ be the set reachable from $E$
+in $U\setminus P_0$. If $a_j\notin L$, apply the strip rule to
+$\{A_1\le A_1(a_0)\}\setminus L$ from $a_j$. The collar is absent,
+so the upper cut loses no neighbours. Contacts keep their quota of
+contact neighbours. At a noncontact there are no neighbours in $L$,
+since the path could be continued. This would force $A_1$ unbounded
+above, a contradiction. Thus every $a_j$ is reachable, proving the
+claim.
+
+If $E$ contains a contact we are done. Otherwise set $M_1=s_0+K_1$
+and suppose in the polygon case that a contact $z$ satisfies
+$X(z)>M_1+b_X$ and $Y(z)>M_1+b_Y$, defining $b_X$ as in
+\Lem{lem:toparm}. Consider its component in
+$P_0\cap\{Y\ge Y(z)-b_Y\}$. If it does not reach $X\le s_0$, it is
+bounded below in $X$ and has the quotas in \Lem{lem:toparm}. In
+double mode for $(X,Y)$ it is bounded above in $X$ by
+\eqref{eq:gap}. It is also bounded above in $Y$. Indeed the other
+test gives this directly in double mode. In simple mode that other
+test bounds $X$ above and excludes a full front of normal $X$.
+Use \Lem{lem:stripe}, since the exclusion of offers ensures recurrence.
+Now \Lem{lem:toparm} contradicts the vertex test. We have proved
+the existence of a contact path from $z$ to $X\le s_0$ staying above
+$Y=M_1$. Interchanging coordinates gives a contact path to
+$Y\le s_0$ staying to the right of $X=M_1$.
+
+These paths prevent the paths from $E$ proved above. Interpolate the
+grid in the independent coordinates $(X,Y)$, and cut the contact
+paths at the first crossings of the two lines at $s_0+1/2$.
+Their union contains a simple arc between these sides outside the
+square $(s_0+1/2,M_1]^2$. Together with the two side intervals to
+the corner it bounds a Jordan region containing that square, since
+the arc stays above or to the right of it. Choose a noncontact path
+ending beyond this finite region. Its coordinates stay at least
+$s_0+1$, so it must cross the contact arc. In the linearly transformed
+grid this entails a common vertex, impossible.
+
+For a segment, all contacts have $Y$ bounded above. If
+$Y(z)>M_1+b_Y$, take the same truncated component. Either a lower or
+an upper bound on $X$ would give a forbidden simple offer for one
+of the two signs. Thus it extends arbitrarily far in both signs of $X$.
+First choose a path without contacts from $E$ to above the upper
+bound on contact heights. Then join two points of the component
+strictly to either side of the entire path. This gives another
+impossible rectangle crossing.
+
+We have proved \eqref{eq:push} by taking $C$ larger than the fixed
+margins in each case. This gives \eqref{eq:decay} by integrality.
+Iterate at depths $0,C,\ldots,\floor{l/C}C$ using the common
+secondary bound $A(l+1)$ to obtain \eqref{eq:iter}.
+\end{proof}

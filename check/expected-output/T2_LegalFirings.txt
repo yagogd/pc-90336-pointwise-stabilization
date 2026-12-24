@@ -1,0 +1,2 @@
+'AuditWords.same_supremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditWords.finiteAt_iff_plays' depends on axioms: [propext, Classical.choice, Quot.sound]

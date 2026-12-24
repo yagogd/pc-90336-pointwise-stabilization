@@ -1,0 +1,152 @@
+\section{How to recognize an explosive background}\label{sec:fields}
+
+\subsection{Transport and capacity}
+A single failed stabilization, at some unknown mass, has a useful
+consequence for \emph{every} stabilizer of the unperturbed background.
+
+\begin{lemma}[Transport]\label{lem:transport}
+A stabilizer for $\eta+4m\delta_x$ gives one for $\eta+m\delta_y$
+whenever $x\sim y$. Consequently, if $b+\sigma_A$ explodes then so does
+\[
+             b+\left(\sum_j4^{|s_j|}n_j\right)\delta_0 .
+\]
+\end{lemma}
+\begin{proof}
+To the first stabilizer add $m(1-\delta_x)$. Its Laplacian changes by
+$4m$ at $x$, by $-m$ at each neighbour and by zero elsewhere. Iterate
+along shortest paths, keeping the other additions in the initial
+configuration.
+\end{proof}
+
+We will often work with the negative of a stabilizer, up to a constant.
+Call $h\colon\lat\to\Z$ \emph{good} if
+\begin{equation}\label{eq:good}
+                 \Delta h(x)\ge b(x)-3\quad(x\in\lat).
+\end{equation}
+Call it \emph{physical} if it is good and bounded above. Precisely these
+functions are of the form $C-w$ for stabilizers $w$ of $b$. A good
+function need not be physical. Say that $h$ is \emph{locally realizable},
+or \emph{local} for short, if it agrees on each finite set with some
+physical function, which may depend on the set. All local functions are
+good. Write $\HH$ for their class.
+
+\begin{lemma}[Closure]\label{lem:local}
+The class $\HH$ contains the constants and is closed under addition of
+integer constants, translation by periods, nonempty pointwise suprema
+finite at each site and pointwise limits with integer values.
+A good function equal to a local one off a finite set is local.
+\end{lemma}
+\begin{proof}
+Two good functions have a good maximum. At a centre take one which
+attains the maximum and use that its neighbours can only increase.
+The same is true for physical functions. On a given finite set only
+finitely many terms are needed to attain an integer supremum. Realize
+these there and take their maximum. Integer convergence is eventually
+exact on every finite set. Finally, to perform a finite modification,
+realize the old function on the requested set and on the two-step
+neighbourhood of the modification. Make the same changes to that
+physical representative. The inequalities involving any changed value
+now hold by hypothesis.
+\end{proof}
+
+A function has gradient bound $D$ if $|h(x)-h(y)|\le D$ on adjacent
+sites. For $s\in\lat$ define the directed capacities
+\[
+           d_s(x)=\sup_{h\text{ physical}}\big(h(x)-h(s)\big),
+               \qquad d=d_0 .
+\]
+These are nonnegative, possibly infinite. One obtains the same values
+using $\HH$.
+
+\begin{proposition}[Capacity criterion]\label{prop:cap}
+A mass $m\ge0$ at $s$ stabilizes exactly when
+\begin{equation}\label{eq:capacity}
+                    m\le3-b(s)+\sum_{y\sim s} d_s(y).
+\end{equation}
+In particular $\lev(b)$ is equivalent to a common finite gradient bound
+for all physical functions, equivalently for all local functions.
+If mass $m$ at zero explodes, $4^r m-1$ is such a bound.
+\end{proposition}
+\begin{proof}
+Use a stabilizer of $b+m\delta_s$ with reversed sign to obtain
+necessity. Conversely normalize the physical functions to zero at $s$.
+For each neighbour realize its capacity up to the cutoff $m$ and take
+the maximum of the four witnesses and zero. Its inequality at $s$ now
+covers $m$ grains. This proves \eqref{eq:capacity}.
+
+A common bound $D$ makes any mass greater than $3+4D$ explosive.
+If mass $m$ at zero explodes, take any $s$ and a period translate of zero
+at distance at most $r$ from $s$. By transport and monotonicity,
+$4^rm$ at $s$ explodes. Thus all four directed differences are strictly
+smaller than this number. Apply the result at both ends of each edge.
+\end{proof}
+
+Under $\lev(b)$, the function $d$ is local by \Lem{lem:local} and is
+the largest local function vanishing at zero. In particular
+\begin{equation}\label{eq:triangle}
+  d(x+\lambda)\le d(x)+d(\lambda)\qquad(\lambda\in\Lambda).
+\end{equation}
+Indeed $d(\cdot+\lambda)-d(\lambda)$ is normalized and local. Any
+finite set of values of $d$ can be attained simultaneously by a
+nonnegative, bounded physical function normalized at zero, using a
+maximum with zero. The same observations apply with a different
+normalizing site.
+
+\subsection{An effective gradient for the converse}\label{sec:regular}
+
+The capacity criterion still asks for an unknown bound on an infinite
+family. In proving that a finite test implies $\lev(b)$, it will suffice
+to control linear growth for functions with a \emph{specified} gradient
+bound. The following reduction is what makes that choice possible.
+
+For $R\in\N$, set $T=R+1$, $B=T(2r+1)$ and
+\begin{equation}\label{eq:D}
+       L_B(t)=4t+3+3B,\qquad D(R)=L_B^{\,r}(0)+B ,
+\end{equation}
+where the superscript denotes iteration.
+
+\begin{lemma}[Regularization]\label{lem:reg}
+Suppose for some $C\in\N$ every bounded good integer function $h$ of
+gradient at most $D(R)$ satisfies
+\begin{equation}\label{eq:growth}
+                 h(x)-h(0)\le R|x|+C\quad(x\in\lat).
+\end{equation}
+Then $\lev(b)$ holds.
+\end{lemma}
+\begin{proof}
+Take a stabilizer $w_0$ of $b$ and put $w=\min(w_0,w_0(0))$.
+The cap is again a stabilizer and preserves every positive drop
+from zero. Form the infimum over periods with a cost for
+translation,
+\[
+                 v(x)=\min_{\lambda\in\Lambda}
+                     \{w(x+\lambda)+T|\lambda|\}.
+\]
+It is attained, $0\le v\le w$, and $\Delta v\le3-b$ by taking a
+minimizer at the centre. Also $|v(x+\lambda)-v(x)|\le T|\lambda|$.
+
+Fix $x$ and denote by $l$ the minimum of $v$ within distance $r$ of $x$.
+Throughout the ball of radius $r+1$ one has $v\ge l-B$, by moving to
+a representative in the smaller ball using a period of length at most
+$2r+1$. If $v(z)\le l+t$ in the smaller ball then any neighbour has
+value at most $l+L_B(t)$, by the three other lower bounds and
+$\Delta v(z)\le3$. Propagate along a shortest path from a minimizing
+point to $x$. This gives $v(x)\le l+L_B^r(0)$ and hence the claimed
+gradient bound for $v$.
+
+Apply \eqref{eq:growth} to $-v$. For a minimizing $\lambda$ at zero,
+\[
+              T|\lambda|\le v(0)-v(\lambda)\le R|\lambda|+C ,
+\]
+so $|\lambda|\le C$. On the ball of radius $C+1$ we have $w\ge v$,
+hence $w$ is at least $v(0)-B'$ for $B'=R(C+1)+C$. Starting with
+$w(\lambda)\le v(0)$, the same propagation gives
+$w(0)\le v(0)+L_{B'}^C(0)$. Thus the drops from zero to its neighbours
+in $w_0$ are bounded by $L_{B'}^C(0)+R+C$.
+Use \eqref{eq:capacity}.
+\end{proof}
+
+The proof also works with the group of all periods in the minimum.
+The constant $C$ in \eqref{eq:growth} need never be computed. The
+algorithm will prescribe $R$ from a proposed finite set and use
+\eqref{eq:D} in its tests.

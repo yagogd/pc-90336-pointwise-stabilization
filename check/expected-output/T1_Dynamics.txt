@@ -1,0 +1,6 @@
+'Audit.finiteAt_iff_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.unstable_but_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.row_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.fours_explode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.spark_explodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.both_answers' depends on axioms: [propext, Classical.choice, Quot.sound]

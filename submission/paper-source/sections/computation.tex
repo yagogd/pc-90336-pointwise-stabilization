@@ -1,0 +1,111 @@
+\addtocontents{toc}{\protect\newpage}
+\partline{VII\quad Algorithms, examples and formal verification}
+\section{Decision of pointwise stabilization}\label{sec:computation}
+
+\subsection{Effective interpretation of finite data}
+
+We spell out the logical status of the tests used above. Encode an
+integer by its sign and magnitude and finite lists by any standard
+primitive recursive length-and-entry coding. Periods, slopes, constants,
+tables, finite paths, runs and derivations are all finite data.
+For a \emph{fixed} candidate, multiplication in its conditions is by
+known integers. Clipped comparisons can be expanded as disjunctions
+over keys, each a conjunction of linear inequalities and congruences.
+For the floor of a known linear form with positive denominator $k$ use
+$kl\le v\cdot x<k(l+1)$. Choose the maximizing form by a finite
+disjunction. A radius constraint uses the four signed linear expressions
+for $|x|$. In particular \eqref{eq:fits}, \eqref{eq:low} and their
+negations are effective even when a radius is quantified. We do not
+multiply the quantified radius by a quantified coordinate.
+
+For clarity, the elementary integer elimination needed here can be
+performed as follows, in the spirit of Cooper \cite{Cooper,Nipkow}.
+Eliminate one existentially quantified integer from a disjunction
+of conjunctions. Negations can be handled by reversing inequalities
+or enumerating the remaining residue classes. In one conjunction
+let $a$ be the least common multiple of the absolute nonzero
+coefficients of the variable, using one for an empty list. Replace
+the variable $x$ by $y=ax$ with $y\equiv0\bmod a$. Multiply each
+constraint involving $x$ by $a/|c|$ for its old coefficient $c$,
+multiplying the modulus too in a congruence. The new coefficient is
+$1$ or $-1$. There are now lower and upper bounds on $y$ and periodic
+tests of a common period $d$, the least common multiple of the moduli.
+With a lower bound, try the greatest lower bound plus
+$0,\ldots,d-1$, splitting into cases for the greatest bound and
+using inclusive integer inequalities. Any solution can be reduced
+to such a representative. With only upper bounds do the reverse
+at their minimum. With no bounds try one full period. Universal
+quantifiers follow by negation. This proves termination and correctness
+of the arithmetic tests used in the exposition. For tests on unknown
+subsets of infinite strips the additional finite-state arguments were
+essential.
+
+\subsection{Putting the searches in order}
+
+\begin{proof}[Proof of \Thm{thm:B}]
+Use the following fixed-pin subroutine only for an explosive stable
+background which failed the point test.
+\begin{procedure}{Feasibility of a pin table}
+\item In increasing order of natural-number codes, decode possible
+positive witnesses from \Sect{sec:atlas} and possible negative
+certificates from \Sect{sec:strip} or \Sect{sec:masks}. Discard
+invalid codes.
+\item Return true on a valid positive witness and false on a valid
+negative certificate.
+\end{procedure}
+The tests are finite. A positive answer is sound and complete for
+feasibility by \Thm{thm:atlas} and the comparison following it.
+Both negative tests are sound by \Prop{prop:segno} and
+\Thm{thm:polygon}. If the pins are infeasible, the true hull is either
+a segment or a polygon on this branch. The respective completeness
+result supplies a finite code. Thus exactly one answer is witnessed,
+and the subroutine terminates without knowing the dimension of the hull
+or the value of $D_*$.
+
+\begin{procedure}{Pointwise stabilization of a table with a list of additions}
+\item Apply \Prop{prop:clock} to the table alone. Return false on
+explosion of the table. Otherwise keep its stable result $b$ and
+the original list.
+\item If \Thm{thm:A} returns false on $b$, return true. If the
+point test of \Thm{thm:point} succeeds, search for a finite patch
+or a count overshoot as in \Sect{sec:pins} and return the indicated bit.
+\item In increasing order test masses at zero with its pin zero
+until the fixed-pin subroutine first returns false. Denote this
+mass by $m$. Compute $D_1=4^r(m+1)-1$.
+\item For the supplied list put $L=\sum_j |s_j|$.
+Try the pin tables in $[0,2D_1 L]^{S_0}$ with the fixed-pin
+subroutine. Return true exactly when one is feasible.
+\end{procedure}
+The periodic prefix, the transport lemma and the point-case argument
+prove correctness and termination through step two.
+\Lem{lem:remove} proves them for the last two steps. The list
+represents every nonnegative finitely supported addition, by listing
+each nonzero site once. Combining repeated entries leaves all counts
+unchanged. By \Lem{lem:least} the complementary bit decides infinite
+activity at any supplied point, and \Prop{prop:clock} supplies the
+uniform bound in the stabilizing case.
+\end{proof}
+
+All inputs enter a single program. In the formal implementation
+the simultaneous searches use primitive recursive tests of finite
+certificates followed by unbounded minimization with an existence
+proof. For \Thm{thm:C} use the positive-mass search described after
+its statement, starting at one and protected by the decision of
+\Thm{thm:A}. In the stable explosive case this search stops by
+\eqref{eq:E}. Monotonicity gives the exact threshold assertion,
+also in the finite-word sense. For each site and each threshold
+there is a finite legal word attaining the threshold there whenever
+the mass is explosive.
+
+\subsection{Complexity}
+
+The bounded construction in \Sect{sec:decision} proves primitive
+recursiveness for the first problem. This is a recursion-theoretic
+upper bound. Already the list of subsets of the candidate increment
+box and the section bounds in \Lem{lem:seam} can be very large.
+For the second problem the certificate arguments justify terminating
+searches. In the explosive branch the search for the first explosive
+mass at a single pin terminates as well.
+No useful time bound for those searches is inferred here. Even an
+exact answer for a small table proved by a separate argument should
+not be read as a timing measurement of the general program.

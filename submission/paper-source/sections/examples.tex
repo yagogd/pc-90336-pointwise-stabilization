@@ -1,0 +1,136 @@
+\section{Examples and exact checks}\label{sec:examples}
+
+The first examples illustrate distinctions in the input and give
+short proofs that test both conclusions without searching over large
+certificate families. We include the last two to compare with the
+specific examples in the problem sources.
+
+\subsection{Two thresholds on one checkerboard}
+
+Put height two at the even sites $x_1+x_2\equiv0\bmod2$ and three
+at the odd sites. Then
+\begin{equation}\label{eq:parities}
+        \theta(\text{centred at height two})=2,\qquad
+        \theta(\text{centred at height three})=5 .
+\end{equation}
+Thus the higher site needs more grains for explosion. Also, two grains
+at the even origin explode, while one there and one at \emph{any}
+different even site leave the board stable. In particular two
+congruent positions must not be identified.
+Figure~\ref{fig:thresholds} shows the first local moves.
+
+\begin{figure}[htb]
+\centering
+\input{figures/thresholds}
+\caption{Checkerboard near the source after firing only the origin
+until it is stable. In the middle panel all heights are at most three.
+On the left and right the four highlighted neighbours can fire.
+The centre has background height three in both the middle and
+the right panel.}
+\label{fig:thresholds}
+\end{figure}
+
+We adapt the face propagation argument of
+\cite[Theorem~4.1]{FLP}. Suppose all heights are at least two
+and every row has a site of height at least three with $|x_1|\le l$,
+and every column one with $|x_2|\le l$. If the segment $[-l,l]\times\{0\}$
+topples, then the whole plane topples. Each adjoining row has such a
+site on this interval, which fires from the previous row. Propagate
+left and right since one horizontal and one vertical input suffice.
+Iterate up and down and then extend across columns in the same way.
+Equivalently each conclusion holds for the positive set of any
+stabilizer above the required segment, by the inequality at a
+putative zero. A zero of the odometer is therefore impossible.
+
+At height two, one grain leaves the table stable and two grains start
+the segment with $l=1$. At height three, up to four grains are
+covered by the stabilizer $\delta_0$. With five grains the origin
+can fire twice, providing the two inputs to the neighbours of
+height two. Again take $l=1$. This proves \eqref{eq:parities}.
+
+The example also illustrates the passage from capacity to pins.
+By \eqref{eq:capacity}, $\sum_{y\sim0}d_0(y)$ is zero at a source
+of background height two and four at one of height three. Rotation
+symmetry makes the individual capacities zero and one, respectively.
+With just the pin $a_0=0$ the true envelope \eqref{eq:H} is $d_0$,
+so the star test \eqref{eq:star} gives exactly the two thresholds.
+
+\subsection{An initially unstable family}
+
+Take height five on even horizontal rows and one on odd rows.
+In one round without additions each even row loses four and receives
+two horizontal grains. Each odd row receives two vertical grains.
+The result is the constant three. By \Prop{prop:clock}, the empty
+addition stabilizes pointwise despite infinitely many topplings in
+the first round, while \emph{every} nonzero nonnegative addition
+causes explosion. This conclusion even permits infinite additions
+as a mathematical implication. The decision input remains finite.
+
+\subsection{The six-site example of Lupercio}
+
+Use the table of \cite[Examples~5.5 and~9.1]{Lupercio}, writing
+the pairs at even and odd abscissae in that order. On rows
+$0,1,2$ modulo three they are $(3,3),(2,3),(3,0)$, respectively.
+We consider the source $(1,0)$. For the decision with arbitrary
+additions on this table see \cite[Theorem~A]{ZCFront}.
+For one grain the exact odometer is
+\[
+           \1_{\{y\ge0\}\cup\{y=-1,\ x\ {\rm even}\}} .
+\]
+Substitution checks the upper bound. In particular at the source
+the south neighbour is outside this set, and on row $-1$ the
+unfired odd sites receive three grains. The full row zero is forced.
+Upwards, once a previous row fires, a row of threes fires and a
+row of alternating twos and threes fires by horizontal propagation.
+On a row of alternating threes and zeros the threes fire first.
+They enable threes in the next all-three row, which then fires
+throughout. The zeros now have four inputs. This argument repeats,
+and row zero forces the claimed sites on row $-1$.
+
+For two grains define
+\[
+   w(x,y)=\max\left(0,\floor{\frac{1+\1_{\{x\ {\rm odd}\}}-y}{3}}\right),
+   \qquad b'=b-\Delta w .
+\]
+On $y>0$ the table $b'$ is $b$. On $y\le0$ the pairs at row
+residues $0,1,2$ are $(3,2),(3,3),(0,3)$. These formulas follow
+by substitution, including the join at zero. Any stabilizer for
+the original two-grain input gives one for the modified input by
+adding $w$. But on $b'$ the source can fire, and the two rows
+zero and one propagate together. Starting at an odd abscissa in
+row zero, the next even site in row zero and the odd site above
+the start fire. The intervening even site in row one now has two
+inputs. The next odd site in row one and then the odd site beneath
+it fire. Continue in both horizontal directions. Above and below
+these rows use the same row argument as for one grain, with the
+threes and zeros interchanged in parity on the lower side. All
+sites must fire, so the modified input admits no stabilizer.
+The threshold with the table recentered at this source is exactly two.
+
+\subsection{Levine's sublattice and the mass 5000}
+
+In the example of \cite[Figure~1]{LevineProblem}, also illustrated
+in \cite[Proposition~1.3 and Figure~2]{FLP}, put height three on the sublattice
+generated by $(1,10),(10,1)$ and two elsewhere. The sublattice
+condition is $x-10y\equiv0\bmod99$, by inclusion and index.
+Thus the face argument applies with $l=49$. The required lower
+bound on visits to the middle segment can be verified by a small
+independent finite calculation.
+
+Start the square $[-49,49]^2$ at uniform height two with 5000 extra
+grains at zero. Lose outgoing boundary grains. Queue the origin.
+Remove sites in first-in first-out order, firing a removed site of
+height $a$ exactly $\floor{a/4}$ times consecutively. Queue each
+neighbour whose height crosses from below four to at least four.
+Use the neighbour order east, west, north, south. This is a legal
+word in the plane if one simply leaves exterior sites unfired.
+It remains legal with the extra background grains. Termination in
+the square follows also by weighting grains there by
+$2\cdot50^2-x^2-y^2$, which is positive there, nonnegative on
+exterior neighbours and decreases the weighted sum by at least
+four per firing. The accompanying script \lean{levine_square.py}
+gives $2\,796\,045$ firings, $4\,285$ at the origin and minimum
+count seven on the middle segment. Thus the segment fires and
+the input explodes. The Lean proof uses a separate finite lower
+certificate checked by kernel reduction. Neither calculation
+asserts minimality of 5000.

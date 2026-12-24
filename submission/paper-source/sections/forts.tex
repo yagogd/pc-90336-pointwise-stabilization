@@ -1,0 +1,256 @@
+\section{Forts, fronts and the point test}\label{sec:forts}
+
+\subsection{Binary changes of height}
+
+For a stable periodic table $c$, a \emph{fort} is a nonempty set $U$
+satisfying
+\begin{equation}\label{eq:fort}
+        c(x)+\#\{y\sim x:y\notin U\}\le3\quad(x\in U).
+\end{equation}
+We call the condition at a member its quota. It requires at least
+$c(x)+1$ neighbours in the set. We use \eqref{eq:fort} also for
+arbitrary integer tables. At $c(x)\le-1$ the condition is vacuous.
+At $c(x)\ge4$ the site cannot belong to a fort and enters the growth
+process \eqref{eq:binary} even without occupied neighbours.
+Unions and whole connected components preserve quotas.
+For any good $f$ for $b$ write $c_f=b-\Delta f$.
+Then $f+\1_U$ is good exactly when the quota holds for $c_f$ on $U$.
+The set where a good integer function attains its global maximum
+is a fort for its background, if the set is nonempty.
+
+For $n\in\lat\setminus\{0\}$ a \emph{half-plane fort} in direction $n$
+lies in some half-plane $n\cdot x\ge l$. A \emph{full front} also
+contains a half-plane $n\cdot x\ge h$ in the same direction. Define
+the polar cone and its stronger counterpart by
+\[
+ \begin{split}
+ \PP_c&=\{u\in\R^2:n\cdot u\le0\text{ for every full-front normal }n\},\\
+ \PP_c^{\,*}&=\{u\in\R^2:n\cdot u\le0\text{ for every half-plane-fort normal }n\}.
+ \end{split}
+\]
+The word \emph{recurrent} here means that there is no finite fort.
+We use just this deterministic property.
+
+Directional recurrence in the weak Dhar criterion of Derycke and
+Le Borgne \cite[Definition~16 and Proposition~17]{DLB} is different.
+In direction $s\in\lat\setminus\{0\}$ it amounts to absence of a half-plane fort
+of normal $-s$. Indeed force one toppling at each site of
+$s\cdot x>t$. No site can topple a second time before a neighbour
+does so, since the original table is stable. Outside that half-plane
+a site is reached when $4-c(x)$ neighbours have been reached.
+Any sites left over form a fort, and a fort on the unforced side
+can never be entered. Varying $t$ gives the equivalence.
+The fixed-direction decision is already in
+\cite[Theorem~4.2]{Derycke}.
+
+The label argument below specializes the relative-fort
+inequalities of \cite[(5.3)]{Lupercio}. See also the ordinary
+version in \cite[\S13]{ZCPins}. The all-residue condition for a
+full front is precisely the cone construction in the proof of
+\cite[Proposition~5.4]{Lupercio}. We need both conditions and the
+relation between them proved in \Sect{sec:frontcomplete}.
+
+\begin{lemma}[Periodic labels]\label{lem:frontlabels}
+A half-plane fort exists in direction $n$ exactly when one can choose
+a nonempty collection of residues and integer labels $p_i$ there such
+that each chosen row has at least $c_i+1$ incidences to chosen rows
+satisfying
+\begin{equation}\label{eq:front}
+                      p_j-p_i\le n\cdot(y-x).
+\end{equation}
+For a full front require all rows.
+\end{lemma}
+\begin{proof}
+Take the minimum projection in the fort in each occupied residue,
+and inspect the neighbours of a minimizing site. For a full front
+all classes occur. Conversely take in each chosen residue the sites
+with $n\cdot x\ge p_i$. The indicated incidences stay inside.
+\end{proof}
+
+After fixing which edges are used, sums around directed cycles test
+\eqref{eq:front}. Necessity follows by telescoping. For sufficiency
+with no negative cycle take shortest distances from an extra source
+with zero edges to all rows. Minimum distances are attained by simple
+paths. In particular full-front normals form, on integral vectors, a
+finite union of rational polyhedral cones with zero deleted.
+The polar tests, including their restrictions to any specified rational
+sector, are effective by finite rational inequalities. A rational
+solution for a direction can be scaled to an integral one.
+
+\begin{corollary}[Paths from quotas]\label{cor:strip}
+Let $X,Y$ be independent integral linear forms on the physical lattice.
+If there is no full front with normal $-aX-bY$ for integers $a>0,b$,
+there are a nonempty periodic set of starts and a common $B$ such
+that a quota set through any of these starts reaches arbitrarily far
+in $X$ within
+\[
+              X(x)-X(x_0)\ge-B,\qquad
+              |Y(x)-Y(x_0)|\le B .
+\]
+Quotas are needed only there. If there is no half-plane fort in those
+directions, all starts are allowed.
+\end{corollary}
+\begin{proof}
+Use \Thm{thm:confined} with offers of at least $c_i+1$ edges and labels
+the $X,Y$ differences. Slow offers for weights $aX+bY$ are exactly
+\eqref{eq:front} with the stated negative normal.
+\end{proof}
+
+In particular the first conclusion holds if $Y(u)=0$ and $X(u)<0$
+for some $u\in\PP_c$. It describes motion towards $-u$.
+
+\subsection{Completing a partial front}\label{sec:frontcomplete}
+
+\begin{lemma}[Front alternative]\label{lem:completion}
+If $c$ is recurrent and has a half-plane fort with normal $n$, then
+either it has a full front in direction $n$ or it has full fronts
+in two opposite nonzero directions $m,-m$. In particular, if
+$\PP_c$ has interior then $\PP_c=\PP_c^{\,*}$.
+\end{lemma}
+\begin{proof}
+Let $P_0$ be the union of all period translates of the fort and $U$
+the union using only displacements $d$ with $n\cdot d\ge0$. Both
+satisfy quotas. The latter is bounded below in projection and contains
+every sufficiently high site of $P_0$, by fixing one original site per
+occupied residue.
+
+If all components of the complement of $P_0$ have uniformly bounded
+width in this projection, adjoin all such components lying wholly above
+the cutoff for $U$, increased by $|n|$. Each added site keeps all its
+neighbours. This gives a full front. For the width condition it
+suffices that every path in the complement between equal residues
+has zero projected displacement. There are then at most $N$ projection
+values per component and successive values differ by at most $|n|$
+by connectedness.
+
+Otherwise the complement has a path between distinct equal-residue
+sites. So does $P_0$, since its components are forts and hence infinite.
+By periodicity each path repeats and, by crossing, all these
+displacements in either set are parallel to one fixed nonzero vector.
+Both sets therefore have components of uniformly bounded width in a
+perpendicular integral direction $m$. Take the components of $P_0$
+wholly at nonnegative $m$-levels. They contain all sufficiently high
+$P_0$-sites, so the same filling argument completes a full front.
+Repeat for $-m$. Opposed normals would force $\PP_c$ into a line,
+which proves the last assertion.
+\end{proof}
+
+\subsection{An explicit finite test for bounded oscillation}
+
+We want to recognize a stronger condition than bounded gradients,
+namely a common bound on $\sup_{x,y}(w(x)-w(y))$ for all stabilizers
+of $b$. The distinction is important even for bounded stabilizers,
+whose individual bounds may vary.
+
+A \emph{compact raise} is a nonnegative finitely supported good function
+for $b$. If compact raises have a common upper bound, let $H$ be their
+pointwise maximum. It agrees with a compact raise on every finite set
+by finite maxima, and is periodic and good. No nonzero nonnegative
+compactly supported function can be added to $H$ preserving goodness.
+Indeed realize $H$ on the support and its neighbours before making the
+addition. Hence $c=b-\Delta H$ is stable and recurrent. A negative
+residual would permit a unit increase at one site, and a finite fort
+would permit a unit increase throughout that fort. Thus we obtain a
+representative
+\begin{equation}\label{eq:rep}
+             c=b+\Delta v,\qquad 0\le v\le A_0,\quad v\ \Lambda
+             \text{-periodic},
+\end{equation}
+by taking $v=\max H-H$ and using \eqref{eq:osc}. A common oscillation
+bound implies the compact-raise hypothesis by considering
+$\max h-h$ for each such raise. Oscillation bounds transfer in either
+direction between $b,c$ at extra cost $\osc v$ by adding $v$ or
+$\max v-v$ to a stabilizer of $c$ or $b$, respectively.
+
+A full front for $c$ precludes a common oscillation bound. In fact
+$\1_{U^c}$ for that front is a stabilizer of $c$. Sum arbitrarily many
+period translates with the transition strips separated by more than
+two edge jumps in projection. On each star at most one summand is
+nonconstant, so the sum remains a stabilizer, with oscillation equal
+to the number of summands. By \Lem{lem:completion}, a recurrent
+representative with a common bound therefore has no half-plane fort.
+
+\begin{lemma}[Small normals]\label{lem:smallnormal}
+Put
+\[
+       A=N+1,\qquad Q_0=4A,\qquad T_1=2A^2(2Q_0+1),\qquad
+       R_0=2AQ_0T_1 .
+\]
+If some fort avoids the square $\norm{x}_\infty\le R_0$, there is a
+half-plane fort with $0<\norm n_\infty\le Q_0$.
+\end{lemma}
+\begin{proof}
+For a fixed nonzero integral $n$ put $d_0=|n|+1$ and $L_0=A d_0$. Consider nonnegative
+integer labels $f$ on all sites, zero somewhere. Require the quota of
+inequalities \eqref{eq:front} only at centres with $f(x)<L_0$, using
+$f$ in place of $p$. One can minimize over period translates
+separately at each site. At a tested centre use a minimizing translate,
+whose neighbours can only be lowered. The resulting labels are
+periodic. Among the $A$ intervals $[jd_0,(j+1)d_0)$,
+$0\le j<A$, one is vacant. Its index is positive. From labels below
+it every successful edge stays below it, since the allowed increase
+is at most $d_0-1$. Thus \Lem{lem:frontlabels} applies on a nonempty set.
+
+It even suffices to find nonnegative integer $g$, zero somewhere,
+with the quota of relaxed inequalities
+\[
+             g(y)\le g(x)+A n\cdot(y-x)+1
+             \quad\text{at centres with }g(x)<A L_0 .
+\]
+Minimize by residues as before and choose a remainder $k$ modulo $A$
+missing from the $N$ resulting labels. Then $0<k<A$ and there is a
+unique integer $f(x)$ with $g(x)<Af(x)+k<g(x)+A$. It is nonnegative
+and keeps a zero. At a tested centre $g(x)<AL_0$. For a successful
+edge,
+\[
+ Af(y)+k<g(y)+A\le g(x)+A n\cdot(y-x)+1+A
+                   \le Af(x)+k+A n\cdot(y-x)+A ,
+\]
+which removes the unit of slack by integrality.
+
+Choose a point $z$ of the distant fort minimizing Euclidean norm and
+put $M=\norm z_\infty>R_0$. There are $1\le j\le Q_0$ and $n$ with
+$0<\norm n_\infty\le Q_0$ and $\norm{n-jz/M}_\infty\le1/Q_0$.
+The dominant coordinate is exact and the other follows by comparing
+$Q_0+1$ fractional parts, as in \Thm{thm:radius}. For $x=z+w$ in the
+fort with $s=|w|\le T_1$, minimality gives
+$2z\cdot w\ge-\norm w_2^2\ge-T_1s$. Thus
+\[
+        A n\cdot w\ge -AjT_1s/(2M)-As/Q_0\ge-s/2.
+\]
+Set $g(x)=A n\cdot w+|w|$ on this part of the fort and $AL_0$
+elsewhere. It is at least $s/2$ on the indicated part and vanishes
+at $z$. A tested centre has $s<2AL_0\le T_1$. All its neighbours
+in the fort therefore use the same formula, giving the relaxed
+inequality by the triangle inequality. The quota holds, as required.
+\end{proof}
+
+\begin{theorem}[Point test]\label{thm:point}
+Enumerate the tables in \eqref{eq:rep} giving stable $c$. Accept if
+some such $c$ has no half-plane fort among the normals in
+\Lem{lem:smallnormal}. Acceptance is equivalent to a common oscillation
+bound on stabilizers of $b$. One may then use
+\[
+                         D_{\rm pt}=4^{2R_0+r}-1+A_0 .
+\]
+\end{theorem}
+\begin{proof}
+Necessity was proved by normalization and front completion.
+For sufficiency, every fort for $c$ meets the square of radius $R_0$,
+hence every period translate of it. The minimum set of a stabilizer
+is a fort by the maximum observation with reversed sign. Every site
+is within distance $2R_0+r$ of this minimum set. Subtract the minimum
+and propagate $u\mapsto4u+3$ along such paths. Transfer the resulting
+bound to $b$ by \eqref{eq:rep}.
+\end{proof}
+
+All parts of this test are finite. For example the labels in the first
+paragraph of \Lem{lem:smallnormal} can be capped at $L_0$. A half-plane
+fort supplies them by using the excess over its minimum projection on
+the fort and $L_0$ elsewhere, then minimizing by residues. Equivalently
+a square hitting all forts eventually activates the entire lattice
+under the rule that a site is added to the active set once $c$ plus
+its number of active neighbours reaches four. Indeed the never-active
+set, if nonempty, is a fort, and a fort disjoint from the initial
+active set remains inactive. This binary rule is used for certificates
+only.

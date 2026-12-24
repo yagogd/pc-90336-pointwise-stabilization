@@ -1,0 +1,110 @@
+\section{The complete polygon certificate}\label{sec:masks}
+
+We assemble the tests. In this section $M$ denotes a proposed set
+of bits at infinity. The levels called $M$ in individual sector
+tests have already been chosen. The two cover conditions below do
+different jobs. One controls hits of a bounded physical competitor
+far out. The other restricts additions at \emph{every} site, even
+before any eventual periodicity has set in.
+
+\begin{procedure}{Rejection for prescribed pins by a polygon certificate}
+\item Supply a nonnegative good shape $H$ with denominator $N$ in
+\eqref{eq:shape}, respecting the caps and failing \eqref{eq:star}.
+Supply a finite list of sectors passing \Sect{sec:panel} with common
+$n_*$, the common clipped data of \Sect{sec:uniformwall}, and the
+rays with their widths, bounds and low-site test \eqref{eq:low}.
+When any wall or ray is present require the test in \Sect{sec:flat}.
+Construct the auxiliary comparison tables from their defining
+expressions, or verify those identities by the integer tests of
+\Sect{sec:computation}.
+\item Choose forms $\mathcal M$ including both forms of every sector
+and every transverse ray form. Choose $s\ge n_*,A,|i|,|j|$ for all
+sector cuts, with $|x|\le s$ on all pins. Require that every point
+outside $E_s$ be in some depth-$n_*$ sector. Supply a common window
+size $B$.
+\item For every subset of sectors, take every wall pattern
+$C_e$ of \Prop{prop:wall} for each selected wall, including the
+whole deep sector. Take every ray bit table \eqref{eq:raybits} for the
+selected ordinary sectors. Skip this choice if any ray fails
+\eqref{eq:matching} or any selected wall fails \eqref{eq:fits}.
+\item For each remaining choice put $M=\beta\cup\bigcup_e C_e$ using
+the selected walls. Supply a certificate from \Thm{thm:changes}
+ruling out \eqref{eq:change} for $c=c_H$ and $A'=A_{\rm lock}$.
+Return a rejection of the pins only if all required certificates pass.
+\end{procedure}
+
+Thus a proposed rejection is finite. The last line has an existential
+quantifier \emph{inside} a finite universal one. A tuple of codes, one
+per required choice, suffices. No iteration of the changes test with
+an unproved stopping rule is part of verification.
+
+\begin{theorem}[Polygon rejection]\label{thm:polygon}
+On the residual branch of \Sect{sec:pin}, a successful polygon
+certificate implies that \eqref{eq:pin} fails. If the true hull is
+two-dimensional and \eqref{eq:pin} fails, a certificate exists.
+\end{theorem}
+\begin{proof}
+\stepname{Soundness}
+Suppose some capped physical function exceeds the proposed $H$.
+Obtain $h,\mathcal T,G$ as in \Sect{sec:exterior}. Select exactly
+the active sectors. For each of them take the set $U_e$ defined in
+\Sect{sec:walls}. By \eqref{eq:patch} the union
+\[
+                         T'=\mathcal T\cup\bigcup_e U_e
+\]
+is nonempty, avoids the locked pins and pays the $c_H$-quota.
+Choose the wall patterns of \Prop{prop:wall} and the ray bits of
+\Lem{lem:encode}. This is a choice which is not skipped.
+For the ordinary sectors the enlarged hits agree off a disk with the
+hits together with $\beta_0$. The walls and ray bits therefore give
+$T'\triangle M$ finite.
+
+We still need $T'\subseteq M\cup E_s$ \emph{everywhere}. An original
+hit off $E_s$ lies in a deep sector by the second cover and thus
+activates it. A site of $U_e$ off $E_s$ has $X>i,\ Y>j$ by
+\eqref{eq:patch}. Since $|X|,|Y|>s$, it is deep in that same selected
+sector. All selected deep sites belong to $M$, by equality in the
+ordinary case and by the forced bits at walls. This proves the
+inclusion, contradicting step four. Hence no physical competitor
+exceeds $H$. Failure of the star test implies infeasibility by
+\Lem{lem:star}.
+
+\stepname{Completeness}
+Use the true $H$, which fails the star test by infeasibility.
+\Thm{thm:rigid} and \Lem{lem:panel} supply the shape and sector data.
+Use the genuine rays and \eqref{eq:low}, and the zero-phase test
+when required. The closed sectors cover the plane, so the second
+cover holds for large enough $s$. Fix the common clipped system
+and the finite families of tables.
+
+We make one further enlargement of $s$ before choosing the inner
+certificates. For every wall pattern for which the first line of
+\eqref{eq:fits} holds off some disk, take $s$ beyond that disk.
+This is possible simultaneously because there are finitely many
+patterns and that line depends neither on $s$ nor on the matching
+window. Take $B$ from \Lem{lem:glue}. Both choices are existential
+in this completeness proof.
+
+For any choice not skipped, $H+\1_\beta$ agrees with a local function
+off a disk by \Lem{lem:glue}. Thus $H+\1_M$ is local at infinity by
+\Lem{lem:joinwall}. It is good off a disk, so $M$ pays its quota
+there. There cannot be a change $T'$ as in \eqref{eq:change}. Indeed
+$H+\1_{T'}$ would still be local at infinity by finite difference.
+It would be globally good by the quotas, hence local, and it respects
+the caps by avoidance of the locked pins and integrality. This
+contradicts maximality of the true $H$.
+
+To obtain an actual finite certificate, check the remaining hypothesis
+of \Thm{thm:changes}. Use just the selected closed sectors. Every
+site of $M$ off $E_s$ belongs to one of them. For the ordinary
+equalities this follows from \eqref{eq:panel} and the choice of $s$.
+The ray additions lie in $E_s$. For the walls use the enlargement of
+$s$ and \eqref{eq:fits}. In each chosen sector all sufficiently deep
+sites belong to $M$ and avoid the pins. By \Thm{thm:rigid} with one
+extra collar their residual is the stable periodic $c_f$. The
+nonzero polar in the closed sector is part of the genuine vertex
+data, and at zero one can take any nonzero integral direction there.
+Thus \Thm{thm:changes} yields the required certificate for this
+choice, also when the selection is empty. There are finitely many
+choices, completing the proof.
+\end{proof}

@@ -1,0 +1,309 @@
+\partline{V\quad Certifying the absence of an improvement}
+\section{One-unit improvements and growth in strips}\label{sec:cuts}
+
+\subsection{Shapes and competitors}
+
+Write $c_H=b-\Delta H$. We allow signed values in quota tests.
+A \emph{shape} is the sum of an integer clipped table and
+\begin{equation}\label{eq:shape}
+       \pi(x)=\floor{\frac{\max_{v\in V\cup\{0\}}v\cdot x}{k}},
+        \qquad V\subset\lat\text{ finite},\quad k\in\N_{>0}.
+\end{equation}
+Shapes are bounded below. Their first differences are clipped tables.
+Indeed one can select a maximizer from the signs of pairwise differences.
+For a fixed step only forms whose deficits are at most twice the largest
+step cost can compete at the neighbour. Include the exact deficits up
+to this cutoff, and residues modulo $k$ to carry out the rounding.
+Thus $c_H$ is a clipped table for any shape. Comparisons with fixed
+rational affine functions plus periodic terms are also clipped tests,
+by adding the cross-multiplied difference forms. This includes checks
+against constants. All finite points can be distinguished if needed.
+
+For $H$ under the caps put
+\[
+           A_{\rm lock}=\{s\in S_0:H(s)=a_s\}.
+\]
+These are the locked pins. If $g$ is capped
+and physical with $g>H$ somewhere, $l=\max(g-H)\ge1$ exists since
+$g$ is bounded above. Replace $g$ by $g-l+1$. Then
+\begin{equation}\label{eq:hit}
+  g\le H+1,\qquad
+  T=\{g>H\}\ne\varnothing,\qquad
+  T\cap A_{\rm lock}=\varnothing,\qquad
+  \sup_T H<\infty .
+\end{equation}
+At $x\in T$ we have $\Delta(g-H)(x)\le-\#\{y\sim x:y\notin T\}$.
+Consequently $T$ pays the quota for $c_H$. In particular every form
+in $V$ is bounded above on $T$. This argument does not require $H$
+to be local. If $H$ is good, then $H+\1_T$ is good for any such fort.
+Its physical realizability is a separate issue. The one-unit
+change at a maximum of a difference has a precedent, with signs
+reversed, in the smoothing lemma of Kalinin and Shkolnikov
+\cite[Lemma~4.2 in the arXiv version]{KS}. Here we have a periodic
+right-hand side, caps and possible changes on infinite sets.
+
+The negative search for a polygon will select a suitable competitor
+and enlarge its contact set to a quota set $T'$ avoiding the locks.
+For some enumerated pattern $M$, $T'$ and $M$ will differ at only
+finitely many sites. Moreover every site of $T'\setminus M$ must
+lie in a prescribed union of strips and a disk. There is no such
+restriction on $M\setminus T'$. This asymmetry explains the test in
+\Sect{sec:changes}. The final assembly is in \Sect{sec:masks}.
+
+For the true $H=H_*$ of \eqref{eq:H}, write $\pi_Q$ for \eqref{eq:shape}
+with $k=N$ and $V$ the vectors $v^\sharp$ of the vertices of $Q$.
+By \Cor{cor:sharp},
+\begin{equation}\label{eq:sharpH}
+                        H=\pi_Q+O(1).
+\end{equation}
+Indeed, shift a local profile of each vertex down sufficiently to
+respect the caps and use maximality for the lower bound. For the upper
+bound use the cap at zero.
+
+\begin{lemma}[Two matching cuts]\label{lem:twoseams}
+Suppose that off fixed-width strips about finitely many rational lines
+through zero, the correction in \eqref{eq:sharpH} is periodic by
+residue in each open sector cut out by these lines, outside a disk.
+Then $H$ is a shape with first term $\pi_Q$.
+\end{lemma}
+\begin{proof}
+Add the coordinate axes and take common periods. On either end of
+one strip, $\pi_Q$ has a common additive increment under a sufficiently
+divisible period along the end. Forms failing to maximize on the
+oriented tangent eventually lose everywhere in the strip. All others
+have the same tangent increment. This holds also on any fixed
+enlargement. Widen the strip until both side collars, sufficiently far
+out, are in the periodic sectors. The other strips meet the widened
+one in bounded sets.
+
+At successive translates of a cross-section record the bounded
+correction on a transverse slice with a collar thicker than one
+longitudinal step. More precisely, for a longitudinal integral
+coordinate $Z$ take the sites with $|Z-nd|\le 2J_Z+1$ in the widened
+strip, where $d$ is the longitudinal advance of the period. One may
+increase $d$ first. There are finitely many records up to translation.
+If there are $s$ possibilities, every $s+1$ consecutive records give
+an equal pair. Some fixed gap between equal records therefore recurs
+arbitrarily far out. Write $t$ for the resulting translation and $a$
+for its increment in $\pi_Q$.
+
+Choose two such matches beyond the pins. Between their first cuts take
+the finite region $U$ in the widened strip. At every outside neighbour
+of $U$, $H(x+t)-a=H(x)$ by the two matches and side periodicity.
+The same is true with the reverse translation on the outside collar
+of $U+t$. On $U$ raise $H$ to $\max(H,H(\cdot+t)-a)$. This is a good
+finite edit by the collar agreement, hence local by \Lem{lem:local}.
+It respects the caps, so maximality forbids any increase. The reverse
+comparison on $U+t$ gives equality. Keeping the first cut fixed and
+taking the other arbitrarily far proves eventual periodicity.
+The encoding at the end of \Thm{thm:atlas} now applies. The use of
+two matches ensures that both comparisons were finite edits. A good
+modification on an entire end would require a further proof of locality.
+\end{proof}
+
+\subsection{A finite test on a union of strips}
+
+For a fixed finite family $\mathcal M$ of nonzero integral forms write
+\begin{equation}\label{eq:exception}
+        E_s=\{x:|x|\le s\}\ \cup\
+                    \bigcup_{Z\in\mathcal M}\{x:|Z(x)|\le s\}.
+\end{equation}
+All sets given by clipped tables are identified with their indicators.
+
+The use of finite states in strips follows the same principle as
+\cite[Lemma~7.5]{Lupercio} and \cite[\S\S7--8]{ZCPins}. The following
+test also enforces prescribed data and a finite change of baseline.
+
+\begin{lemma}[Fixed strips]\label{lem:fixed}
+Given $W=E_s$, a baseline $M$, a forbidden set $A'$, a requested set
+$R'$ and a signed table $c$, all given by clipped tables, one can decide
+whether there is a set $T$ such that
+\[
+   T\triangle M\text{ is finite and contained in }W,\qquad
+   T\cap A'=\varnothing,\quad T\cap R'\ne\varnothing ,
+\]
+and $T$ pays its $c$-quota at all its sites.
+\end{lemma}
+\begin{proof}
+Combine parallel strips. Beyond a computable centre, the strip ends
+with two neighbour collars are disjoint, and the input is periodic
+along each end. Indeed take a multiple of the primitive integer tangent
+fixing all residues. Parallel projections are unchanged. Each
+nonparallel projection has fixed sign and is past its clipping level
+far enough along the end, even on the collars. The needed cutoffs can
+be found by solving pairs of independent linear inequalities.
+
+Test all prescriptions and quotas involving only fixed sites by
+integer linear arithmetic. Divide each end into consecutive translates
+of a finite slice, increasing the period so no edge skips a slice.
+The free bits are those inside $W$. Quotas at the fixed sites adjacent
+to these bits must also be tested. For the periodic part the tests
+therefore depend on three consecutive slices. Try the finite centre
+and interface bits exhaustively, checking every local condition that
+meets the centre and including sufficient slices to test the interfaces.
+On each remaining end use a finite graph with consecutive slice pairs
+as states. Append a slice if the tests centred in the middle slice
+pass. Record by an additional bit whether a requested site has been
+met. Agreement with $M$ after finitely many changes means reaching the
+repeating $M$ pair with its constant continuation legal. The request
+may be met in the fixed set, in the centre, on an approach to a
+repeating pair or in its continuation. Finite reachability and a
+disjunction over those possibilities decide the question. With no
+strips only a finite centre and the fixed tests remain.
+\end{proof}
+
+This graph proof can equivalently be implemented by shortening between
+repeated sections, retaining one witness of the request. That is the
+form used in the verification. For future use, even the following
+assertion about \emph{all} quota sets is decidable for fixed $B$ and
+a periodic quota. From every start $x$ in the set one must reach
+arbitrarily high $X$ within
+\[
+       W_x=\{X\ge X(x)-B,\quad |Y-Y(x)|\le B\}
+\]
+when quotas hold at the sites of the set in $W_x$. Here reaching means
+the existence of sites, with quotas computed relative to the whole
+set. Test one $x$ per residue. A counterexample occupies only finitely
+many sites in $W_x$, by independence, and may be filled everywhere
+else. Use \Lem{lem:fixed} with baseline $W_x^c$, changes allowed only
+in $W_x$ inside a sufficiently wide strip, request $\{x\}$ and
+quota height $-1$ outside $W_x$. In applying the lemma one can enforce
+the filling by simply allowing changes throughout the strip and then
+adding all outside sites back. This only helps quotas. To obtain paths, retain the component of $x$ inside
+$W_x$ and all the original sites outside $W_x$. Every supporting
+neighbour of a component site is retained. The assertion applied to
+this new set gives arbitrarily distant points in the component.
+We will use this version with explicitly certified widths.
+
+\subsection{Binary growth and finite proofs of escape}\label{sec:pump}
+
+For an integer table $c$ and a seed set $D$ write $[D]_c$ for the
+union of the iterates of the rule
+\begin{equation}\label{eq:binary}
+       D\longmapsto D\cup
+       \{x:c(x)+\#\{y\sim x:y\in D\}\ge4\}.
+\end{equation}
+We may restrict new sites to a region by setting $c=-1$ elsewhere.
+Sites of height at least four enter freely. This binary growth
+is the type of auxiliary wave process studied
+in \cite[Lemma~3.4, Proposition~4.5 and Corollary~4.6]{Lupercio}
+and \cite[\S\S4--6]{ZCPins}. We will require repeatable histories
+where only a half-plane or the inside of a cone is periodic.
+Every fort disjoint from $D$ stays disjoint from $[D]_c$ by induction.
+The complement of $[D]_c$ pays the quota, by finite degree. Every
+membership has a finite derivation. When $c\le3$ a new site has a
+predecessor path back to a seed.
+
+A \emph{pump} in direction $X$ is a nonempty finite pattern $P_0$
+in the closure, a level $h$ and an integer translation $v$ such that
+\begin{equation}\label{eq:pump}
+ \begin{split}
+   X(v)&>0,\qquad c(x+v)\ge c(x)\quad\text{for }X(x)\ge h,\\
+   P_0+v&\subseteq [P_0]_c\quad
+                    \text{using new sites only where }X\ge h .
+ \end{split}
+\end{equation}
+Here and below inclusions of finite patterns in closures are accompanied
+by finite derivations. The comparison of clipped tables is decidable.
+Translation and induction give every $P_0+nv$ for $n\ge0$. The issue
+is to prove the converse in the geometry we need.
+
+\begin{lemma}[Escape from periodic regions]\label{lem:pump}
+Let $c_0$ be stable periodic and $u\ne0$ an integral vector in
+$\PP_{c_0}$. Let $X$ be a nonzero integral form.
+\begin{enumerate}
+\item In a half-plane suppose $X(u)>0$, $c=c_0$ on $X\ge r_0$ and all
+seeds have $X<r_0$. If $[D]_c$ reaches arbitrarily high $X$, it has
+a pump in direction $X$.
+\item In a cone with independent integral coordinates $X,Y$, suppose
+$X(u),Y(u)\ge0$. Let $c$ be $c_0$ on $X,Y>r_0$ and $-1$ outside.
+Suppose the seeds lie outside $\{X,Y>R\}$ for some $R\ge r_0$.
+If $[D]_c$ contains points with $\min(X,Y)$ arbitrarily large, it
+has a pump in a coordinate positive on $u$. Its initial pattern lies
+in the periodic cone.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+In the cone interchange the coordinates if necessary so $X(u)>0$.
+Use axial periods $p_0,q_0$ of $c_0$ throughout this proof, also
+for the periodic starts in \Cor{cor:strip}. Put
+$W(x)=\det(u,x)$ and $v_0=p_0q_0u$. Translation by $v_0$ fixes $W$,
+advances $X$ and preserves the periodic table. It cannot lower the
+guarded cone table since the latter equals $-1$ outside and the cone
+is forward invariant. In the half-plane the comparison is needed
+only above $r_0$.
+
+\stepname{Repetition in a bounded band}
+It suffices to find arbitrarily long advances above levels $h\ge r_0$
+in bands of uniformly bounded $W$-width. More precisely, start from
+already occupied sites below $h$ and reach $X\ge h+L$ with every
+site used at $X\ge h$ in the band, allowing $h$ and the position of
+the band to depend on $L$. In the cone require those sites to lie in
+the periodic part. Take a finite derivation. For successive levels
+$h_i=h+iX(v_0)$ up to $h+L-J_X$ record just the sites of this
+derivation in $h_i\le X\le h_i+J_X$, translated by $-iv_0$. The
+record need not include other sites of the closure. All records are nonempty
+by a predecessor path. The number of possible records is bounded
+independently of the band's location, by the invertibility of $(X,W)$
+and the uniform transverse width. Two agree for $L$ large.
+
+Take as $P_0$ the earlier section. It generates the later one using
+only new sites above the earlier cut. Indeed retain the derivation
+in order above its upper collar, treating all sites in the section as
+already occupied. No edge can jump the collar, and sites of the later
+section within it are already present. Thus \eqref{eq:pump} holds
+with translation a positive multiple of $v_0$. This proof permits a
+further restriction of growth when finding the long advances, since
+dropping the restriction can only help.
+
+\stepname{Choosing a band}
+By \Cor{cor:strip} there is a nonempty periodic class of starts from
+which quota sets permit travel towards arbitrarily small $X$ with
+transverse error at most $K$ in $W$. Indeed a forbidden normal
+$aX-bW$, $a>0$, would be positive on $u$. Put $e=K+J_W$.
+Choose $J$ so that strictly between any levels $a$ and $a+J$ there
+is a $W$-interval of radius $e$ centred at such a start. For
+a period $\lambda$ with $d=|W(\lambda)|>0$, take $J>2e+d$.
+Translating a single start by multiples of $\lambda$ suffices. In the cone choose $M\ge R$ larger than
+$r_0+|\det(X,Y)|J$, and consider the occupied components in
+$X,Y>M$. In the half-plane consider the components in $X\ge r_0$.
+
+\stepname{Narrow components}
+Suppose their $W$-spans are bounded by $D'$. In the cone take $z$
+arbitrarily deep and let $h=X(z)-L$. Every $x$ of its component with
+$X(x)\ge h$ satisfies
+\begin{equation}\label{eq:detW}
+ \begin{split}
+ X(u)(Y(z)-Y(x))
+   &=Y(u)(X(z)-X(x))+\det(X,Y)(W(z)-W(x))\\
+   &\le Y(u)L+|\det(X,Y)|D'.
+ \end{split}
+\end{equation}
+Choose $z$ with both coordinates so large that these $x$, with their
+stars, are still in $X,Y>M$. There are no seeds there, so all
+predecessors are in the same component. Retain the derivation to
+$z$, taking sites of the component below $h$ as seeds. This gives
+the required band. In a half-plane take $h>r_0+J_X$ fixed and $z$
+arbitrarily high. The same retention works.
+
+\stepname{A wide component}
+Otherwise take an occupied path in the specified region from $x$ to
+$y$ with $W(y)>W(x)+J$. Insert the band of radius $e$ strictly between
+$W(x)$ and $W(x)+J$. Take a favourable start $z$ on its centre line
+arbitrarily far forward by adding multiples of $v_0$. Seed the path
+and allow growth in the band. We claim that $z$ enters.
+
+If it does not, its unoccupied component in the band cannot reach
+$X\le r_0$ in the cone, or $X<r_0$ in the half-plane. A path back
+would cross the original occupied path in coordinates $(W,X)$,
+since $X(z)$ exceeds the entire path's range. In the cone, if
+$Y(u)>0$, choose $Y(z)$ above the path as well and use $(W,Y)$ to
+exclude $Y\le r_0$. If $Y(u)=0$, \eqref{eq:detW} applied to $x$ and
+any band point shows that the loss in $Y$ from $x$ is at most
+$|\det(X,Y)|J$. Thus the component uses $c_0$ everywhere. In the
+narrower band of radius $K$ all its sites pay their $c_0$-quotas,
+since every unoccupied neighbour is still in the band and belongs
+to the component. The retreat from $z$ contradicts the lower bound on
+$X$. This proves the claim. Take $h$ above the whole starting path.
+The resulting advances have fixed width, as desired.
+\end{proof}

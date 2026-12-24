@@ -1,0 +1,51 @@
+\clearpage
+\section{Scope, open questions and contributions}\label{sec:conclusion}
+
+\subsection{What the decisions leave open}
+
+The proof of \Thm{thm:A} uses the planar square lattice both for
+integrality of the extreme points of template cells and for paths forced by
+local inequalities. The proof of \Thm{thm:B} also uses planarity to
+prevent interleaving periodic components. None of these proofs
+provides a general decision on other graphs, even for abelian dynamics.
+The treatment of initially unstable periodic tables uses the
+nonnegativity of the perturbation. Removing grains from a raw table
+can invalidate the comparison with the periodic prefix. The
+extension to the signed changes allowed in
+\cite[Conjecture~9.4]{Lupercio} is outside these results.
+
+The output of \Thm{thm:B} concerns pointwise counts.
+\Cor{cor:work} uses an additional search to decide whether total
+work is finite. A positive witness for the pin problem bounds
+the odometer but need not give its exact values,
+even at the prescribed sites. Adding a nonnegative constant to a
+stabilizer preserves all its differences. Questions suggested by the proof
+include whether the second decision admits a primitive recursive bound,
+whether the critical mass can be bounded sharply in terms of the
+period cell, and how to search for small certificates without the
+full enumerations. No claim about the practical complexity of a
+particular implementation follows from the present results. We
+also leave aside the separate Presburger timetable question of
+\cite[Remark~9.2]{Lupercio}. Deciding the finiteness of the counts
+does not by itself construct such a timetable.
+
+\subsection{Attribution and AI assistance}\label{sec:disclosure}
+
+Yago Garc\'ia-Arg\"uelles selected the research questions, designed
+and iteratively refined the AI-assisted research methodology, directed
+the investigation, and established the evaluation and verification
+criteria.
+
+The mathematical exploration, discovery, proof development, Lean 4
+formalization, and manuscript preparation were carried out by AI
+systems under his direction. OpenAI GPT-6.3 Astra served as the
+principal research model, with Anthropic Claude Sonnet 5.5 and
+Haiku 5.5 contributing to preliminary assessment and literature
+analysis, and Claude Opus 5.6 conducting the final
+manuscript-to-formalization comparison and release preparation.
+
+The principal mathematical results are accompanied by machine-checked
+formal proofs, with verification procedures and their scope documented
+in \Sect{sec:formal}. The mathematical derivations have not been
+independently verified by the author or external human reviewers.
+This preprint has not undergone peer review.

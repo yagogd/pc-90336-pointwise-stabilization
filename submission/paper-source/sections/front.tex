@@ -1,0 +1,100 @@
+\thispagestyle{plain}
+\pdfbookmark[1]{Title and abstract}{title}
+\begin{center}
+  {\sffamily\small\color{sea}\bfseries PREPRINT\enspace\textperiodcentered\enspace VERSION 1.0}\\[1.9em]
+  {\color{ink}\bfseries\LARGE
+  Deciding Explosiveness and Pointwise\\[.21em]
+  Stabilization for Periodic Abelian Sandpiles\\[.21em]
+  on the Square Lattice\par}
+  \vspace{1.4em}
+  {\large Yago García-Argüelles\par}
+  \vspace{.45em}
+  {\small December 2026\par}
+\end{center}
+\bigskip
+\begin{list}{}{\setlength{\leftmargin}{6mm}\setlength{\rightmargin}{6mm}}
+\item\relax
+\noindent\textbf{\color{ink}Abstract.}\enspace
+We give two uniform decision procedures for the nearest-neighbour abelian
+sandpile on the square lattice. Given a stable periodic background, a
+primitive recursive procedure decides whether some finite addition at the
+origin makes every site topple infinitely often. Given a nonnegative
+periodic background and a specified finite list of additions, a total
+computable procedure decides whether the origin topples only finitely often.
+The second procedure allows initially unstable backgrounds. It tests
+pointwise finiteness even when infinitely many distinct sites topple.
+Together the procedures compute the least positive explosive mass
+whenever one exists. We also decide whether a specified input entails
+finitely many topplings in total and give a primitive recursive test
+for robustness under all finite additions.
+For the first decision we bound a finite set of integral increments of
+locally realizable functions and test proposed convex hulls by inequalities
+on the period cell and by finite calculations on cylinders. For the second,
+we prescribe relative values at the sources. A negative certificate
+bounds all competitors satisfying the prescribed caps by ruling out
+unit improvements, including those with unbounded support. The proofs of
+correctness and termination, with executable decision functions, are
+formalized in Lean~4.
+\end{list}
+\medskip
+\noindent{\small\textbf{\color{ink}Keywords.}\enspace
+Abelian sandpile, chip-firing, periodic background, explosiveness,
+pointwise stabilization, decidability, Lean~4.}
+\par\medskip
+\noindent{\small\textbf{\color{ink}Mathematics Subject Classification (2020).}\enspace
+Primary 68Q17. Secondary 37B15, 05C10.}
+\par\vfill
+\noindent{\color{sea}\rule{\linewidth}{.6pt}}\par\medskip
+\noindent\begin{minipage}{\linewidth}\small
+The accompanying Lean sources contain the statements in
+\lean{Arena/Questions.lean} and their solutions in \lean{Arena/Answers.lean}.
+This work was produced with substantial use of AI systems, as described
+in \Sect{sec:disclosure}. This preprint is released under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\end{minipage}
+\clearpage
+\pdfbookmark[1]{Contents}{contents}
+\begingroup\small\tableofcontents\endgroup
+
+\bigskip
+\section*{Guide to the proofs}
+\pdfbookmark[1]{Guide to the proofs}{guide}
+\noindent
+The decisions use two different stopping arguments. In the first,
+an explicit bound makes the entire search finite. In the second,
+either answer has a finite witness, but the proof gives no useful
+bound on how far to search. The following routes lead from each
+question to the corresponding procedure.
+
+\medskip
+\noindent{\color{sea}\rule{\linewidth}{.6pt}}\par\nobreak\smallskip
+\noindent\textbf{\color{ink}\Thm{thm:A}.\quad Can a mass cause explosion?}\par
+\noindent
+Start with the capacity criterion (\Prop{prop:cap}) and regularization
+(\Lem{lem:reg}). The radius bound (\Thm{thm:radius}) makes a list of
+possible geometries available. The point case is \Thm{thm:point}.
+For the other candidates, \Sect{sec:test} gives the tests,
+\Sect{sec:selection} proves that one must pass in the explosive case,
+and Sections~\ref{sec:sectors}--\ref{sec:faces} prove the converse.
+The algorithm is in \Sect{sec:decision}.
+
+\medskip
+\noindent\textbf{\color{ink}\Thm{thm:B}.\quad Does a specified addition stabilize pointwise?}\par
+\noindent
+Reduce the periodic background by \Prop{prop:clock}. For a stable
+background use the answer to \Thm{thm:A}, then the fixed-value
+criterion of \Sect{sec:pins}. The positive test is \Thm{thm:atlas}.
+Two negative tests, \Prop{prop:segno} and \Thm{thm:polygon}, cover
+the remaining geometries. \Sect{sec:computation} assembles the searches
+without assuming a correct guess of the geometry.
+
+\medskip
+\noindent\textbf{\color{ink}Critical mass and total activity}\par
+\noindent
+\Thm{thm:C} uses the first answer to decide whether to start a search
+by mass with the second procedure. For the total number of topplings,
+\Sect{sec:work} passes from the highest infinite level of a finite-valued
+odometer to a binary growth problem. Quantifying over all additions
+gives the robustness criterion of \Cor{cor:robust}.
+\par\smallskip\noindent{\color{sea}\rule{\linewidth}{.6pt}}
+\clearpage

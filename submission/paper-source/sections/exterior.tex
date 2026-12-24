@@ -1,0 +1,253 @@
+\section{Cylinders and the period of a competitor}\label{sec:exterior}
+
+Here is the remaining proof strategy. Guess a nonnegative good shape
+$H$ under the caps failing the star test. For a competitor as in
+\eqref{eq:hit}, a sector will be called active if the improvement
+reaches a prescribed depth there. For each active sector we shall
+enlarge the improvement to include a prescribed part of the equality
+set of its phase. Usually the whole equality set is included outside
+a disk. At an edge of zero cost there can be an additional strip in
+which the choice depends on the competitor. There are also hits
+along rays which need not activate any sector.
+
+We will bound the \emph{period} needed to describe these choices,
+without bounding where the periodic behaviour begins. This leaves a
+finite list of patterns $M$ for \Thm{thm:changes}. To prove completeness
+one must also show that for the true $H$ a suitable finite list
+contains only patterns that could be realized locally at infinity.
+This requires tests on the cylinders of the zero-cost edges.
+
+\subsection{Effective tests on a cylinder}\label{sec:cyltest}
+
+Use the frame $T=Pt,S=Ps$ of \Sect{sec:coordinates}, where $(t,s)$
+is unimodular. A physical cylinder is a physical function invariant
+by $T$. In particular the period is primitive in the supplied period
+lattice. It need not be primitive in $\lat$. Use the coordinates
+$x=r_i+zT+yS$ and call the $N$ sites at a fixed $y$ modulo $T$ a slice.
+See \cite[\S\S6--11]{ZCFront} for related normalized windows and
+cycle tests on a prescribed cylinder. Our applications require
+certifying gradient bounds and differences between two sites.
+
+\begin{lemma}[Windows, gradients and pairs]\label{lem:cyltest}
+The following are finite tests.
+\begin{enumerate}
+\item For prescribed values on a finite central band and a trial
+gradient bound $D$, a window test accepts every prescription coming
+from a physical cylinder with this bound. Acceptance gives a physical
+extension of the prescription.
+\item It is decidable whether \emph{all} physical cylinders have a
+specified gradient bound $D$. Once it has been certified, any proposed
+upper bound on $g(y')-g(x')$ for all physical cylinders is decidable.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+\stepname{Windows}
+Let $w\ge1$ bound all slice jumps of an incidence. A central slice and
+its $w$-slice collars normalized at the central representative admit
+only finitely many $D$-bounded patterns, by distances between physical
+representatives. Take these as states in a graph. Connect consecutive
+states when the overlaps agree up to the change in normalization,
+recording that change as an integer edge weight. Its size is at most
+$D|S|$. Test the good inequalities at central sites and the edge
+bounds on their stars, including all residue transitions. Try every
+possible extension across the finite band and its collars with one
+common normalization restored.
+
+Towards either end the successive sums of the weights must be
+bounded above, since within-state differences are bounded. This is
+possible precisely when a cycle of nonpositive weight is reachable
+in the graph in that direction, with weights taken in that direction.
+If all reachable simple cycles have positive weight, deleting them
+from longer and longer initial paths leaves bounded simple paths and
+removes unbounded positive weight. Conversely repeat a reachable
+nonpositive cycle. The overlap conditions give a physical extension
+on both ends. This graph construction may retain the gradient bound
+throughout. The shorter interface in (i) also permits the two separate
+seam searches of the formalization, as in \Lem{lem:seam} with an
+arbitrary prescribed middle and continuations on both sides. We use
+only the two implications in (i).
+
+\stepname{Trial bounds}
+To look for a violation of $g(y')-g(x')\le n$, normalize at zero and
+enumerate prescriptions in a band containing both points and zero,
+bounded on its representatives by $D$ times their distance from zero.
+Check for a violation passing (i). If none passes, the bound holds
+for all physical cylinders of gradient at most $D$. If one passes,
+there is a violation on a physical cylinder, with no bound assumed
+on the gradient of this extension. At a trial $D$ these are the
+precise implications we require.
+
+\stepname{Certifying the gradient}
+Use this pair check with trial bound $D(D_0)$ from \eqref{eq:D}
+and proposed difference bound $D_0$ on all ordered edges out of
+period representatives. These comparisons transfer to every ordered
+edge by translating the function. If all cylinders have gradient
+at most $D_0$ they pass. Conversely, for any physical cylinder write
+$g=C-u$ and form
+\[
+      w(x)=\min_{\lambda\in\Lambda}
+            \{u(x+\lambda)+(D_0+1)|\lambda|\}.
+\]
+It is a $T$-periodic stabilizer and has gradient at most $D(D_0)$
+by the local part of \Lem{lem:reg}, which did not need the initial
+cap. Thus $-w$ is among the cylinders controlled by the trial
+and $w$ has gradient at most $D_0$. An optimizing $\lambda$ gives
+\[
+        (D_0+1)|\lambda|\le w(x)-w(x+\lambda)
+                                      \le D_0|\lambda|.
+\]
+It vanishes, whence $u=w$. This proves (ii), including exactness of
+the pair check at a certified bound.
+\end{proof}
+
+All cylinders in the present branch have \emph{some} gradient bound,
+by \Prop{prop:cap}. We can ask for and verify such a bound per cylinder
+without any supplied bound on the plane.
+
+\subsection{Strict inequality under a transverse translation}\label{sec:jump}
+
+In a sector with one free direction interchange the two
+sector coordinates if necessary, so that
+$X$ has positive cost and the tangent period $T$ satisfies
+$X(T)=0,\ Y(T)>0$. We use the normalized $X$, a quarter-turn of $T$
+with the appropriate sign. In particular $f$ is $T$-periodic.
+We may test that there is a specified multiple $w$ of the complementary
+period $S$ such that, writing $e=f(x+w)-f(x)$,
+\begin{equation}\label{eq:jump}
+       g(x+w)>g(x)+e\qquad
+       \text{for all physical cylinders $g$ and all $x$.}
+\end{equation}
+Use \Lem{lem:cyltest} with the reversed pair and upper bound $-e-1$,
+on a period cell. For a genuine double test at this zero-cost edge,
+\eqref{eq:jump} holds for a suitable $w$. Indeed use the strict
+stopped-rate gap and \Lem{lem:rise} with a common gradient bound.
+Orient $S_*$ into positive $X$. For sufficiently large $j$ the gain
+of every cylinder in $jS_*$ is strictly smaller than that of $f$.
+Apply this at $x-jS_*$ and put $w=-jS_*$.
+
+Put $d=|X(w)|$. If $h$ is physical and $h\le f+l$ on $X,Y\ge R$,
+its contacts there with $X\ge R+d$ are bounded above in $Y$.
+Indeed this is the trace argument of \eqref{eq:gap}. Take a maximum
+with a sufficiently low floor and the limsup of the positive
+$T$-translates to obtain a physical cylinder. On $X\ge R$ its values
+are at most $f+l$, and \eqref{eq:jump} forbids equality on $X\ge R+d$.
+Contacts have bounded $X$ by the cost, so an unbounded sequence in $Y$
+would give a contact on one of finitely many $T$-orbits in this range.
+Here $d$ is uniform. The upper bound on the contact heights may depend
+on the physical function.
+
+\subsection{Forcing a recurrent periodic comparison}\label{sec:flat}
+
+When any ray or wall sector (\Sect{sec:walls}) will be used, include the following
+finite test. Specify $i\in\lat\setminus\{0\}$, put $t_0=Pi$, and
+require that no good integral periodic $f$ and periodic labels
+$\lambda$ on the supplied residues satisfy
+\begin{equation}\label{eq:flat}
+ \begin{split}
+   L(x)&=t_0\cdot x+\lambda_{[x]},\\
+   c_f(x)+\#\{y\sim x:L(y)<L(x)\}&\le3\quad(x\in\lat).
+ \end{split}
+\end{equation}
+Use the finite normalized profiles and integer difference constraints
+after guessing the lost incidences.
+
+Passing this test ensures there is a periodic phase $f_0$ with
+stable recurrent residual. Indeed start at zero and, while possible,
+raise by one on the residue footprint of a finite fort of the signed
+residual. This keeps goodness by the quota. Failure to continue
+suffices since a negative entry gives a singleton fort. For each
+step the represented classes admit comparisons as in \eqref{eq:flat}
+restricted to themselves. Take $\lambda_j$ to be minus the minimum
+of $t_0\cdot x$ over fort representatives of class $j$. At a minimizing
+site the fort neighbours have score at least its score, so the quota
+holds when unrepresented neighbours are counted as lost.
+If the rises continue, normalized profiles repeat. Apply the proof of
+\Lem{lem:last} with these single scores, giving higher priority to
+earlier last increases. The same incidence inequality gives
+\eqref{eq:flat} on all classes, a contradiction.
+
+For the true polygon, whenever this test is needed there is an edge
+whose outward period $Pi$ has zero support. For this $i$,
+\eqref{eq:flat} would give a template fitting $f$ and $f+\epsilon L$
+for small $\epsilon>0$, as in \Sect{sec:direction}. The change of
+increment has strictly positive product with $i$ since
+$t_0\cdot Pi>0$. By \Thm{thm:integral} and flat transfer there would
+be a linked increment with positive product, a contradiction.
+
+\subsection{The original period suffices at infinity}
+
+\begin{lemma}[Components of a periodic strip]\label{lem:loop}
+Let a set in a strip of finite width be invariant under a nonzero
+translation $T$ along the strip. Each infinite component is invariant
+under $T$. More generally, two infinite components, even of different
+periodic sets with a common period, cannot be disjoint if they meet
+the same top transverse line and lie on or below it.
+\end{lemma}
+\begin{proof}
+A component contains two sites differing by a nonzero multiple of
+$T$, by finiteness of the quotient strip. Hence it is invariant by
+that multiple. For two disjoint components as in the second assertion,
+choose four points alternating along the top line, two from each,
+using the repetitions. Join each pair in its component. Extend the
+four endpoints by short parallel segments to a slightly higher line,
+in the open half-plane above all paths. The two connections on the
+lower side of that line must intersect, which on the square grid
+implies a common site. For the first assertion compare an infinite
+component with its one-period translate on its highest transverse
+line. A highest line exists using an integral transverse coordinate.
+\end{proof}
+
+\begin{proposition}[A competitor with exact periods on strips]\label{prop:trace}
+Let $H$ be the guessed shape, and suppose \eqref{eq:flat} has been
+excluded for the specified $i$. If some capped physical function
+exceeds $H$, one can choose such a function $h$ satisfying
+\eqref{eq:hit} and the following for every nonzero $T\in\Lambda$.
+There is a physical $T$-periodic $G_T$ such that, on each fixed-width
+strip parallel to $T$, $h$ agrees with $G_T$ sufficiently far towards
+$+T$.
+\end{proposition}
+\begin{proof}
+Choose the recurrent comparison $f_0$ just proved and a shift
+$a'=f_0+l$ dominating the given competitor everywhere. On the stable
+recurrent background $c_{f_0}$ take the least stabilizer $u$ above
+the obstacle $(a'(s)-a_s)_+$ at the pins and zero elsewhere.
+It is bounded, clipped and constant in deep sectors by the recurrent
+case in \Thm{thm:atlas}, whose proof used only a finite nonnegative
+obstacle. Equivalently $h_0=a'-u$ is the greatest good function below
+$a'$ and the pin caps. Hence it still exceeds $H$ somewhere.
+
+Fix $T$ and take $k$ divisible by the clipping periods of $h_0$.
+The values $h_0(x+nkT)$ are eventually constant in $n$ by
+\eqref{eq:key}. Their limit $G$ is $kT$-periodic, good by passing
+finite stars to the limit, and bounded above by $a'$. On any fixed
+strip it agrees with $h_0$ sufficiently far forward since there are
+finitely many classes modulo $kT$ there. Moreover $G'=G(\cdot+T)$
+agrees with $G$ at large absolute transverse coordinates. Indeed the
+cutting forms nonzero on $T$ take their eventual signs along either
+sequence. Those vanishing on $T$ are far from their cuts at these
+transverse coordinates. Thus the two sites have the same eventual
+sector constant for $u$, and $a'$ is $T$-periodic.
+
+There is no increasing finite good edit of $G$ below $a'$. Such an
+edit with a neighbour collar could be copied to a remote $nkT$
+translate beyond the pins where $h_0$ agrees with $G$, contradicting
+maximality. The same holds for $G'$. Hence each component of
+$\{G<G'\}$ and of $\{G>G'\}$ is infinite, since on a finite component
+the smaller function could be raised to the larger one. If there is a
+disagreement, take its highest transverse slice. On an orbit there the
+$k$-periodic sequence of values along $T$ has both an increasing and
+a decreasing step. Two disjoint infinite components thus meet the
+same top slice in a fixed strip, contradicting \Lem{lem:loop}.
+We have proved $G'=G$.
+
+Finally take $h=h_0-\max(h_0-H)+1$. This only shifts all traces by
+the same constant and gives \eqref{eq:hit}.
+\end{proof}
+
+When there are neither walls nor rays we need no
+periodic traces and can use \eqref{eq:hit} directly. In what follows
+write
+\[
+             \mathcal T=\{h>H\},\qquad G=\max(H,h)=H+\1_{\mathcal T}.
+\]
+The assumed goodness of the proposed $H$ makes $G$ good.

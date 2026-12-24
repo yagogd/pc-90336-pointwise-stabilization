@@ -1,0 +1,194 @@
+\partline{II\quad A finite set of possible increments}
+\section{Periodic edge constraints and their geometry}\label{sec:templates}
+
+In this part assume $\lev(b)$. Thus $d$ is finite and all local
+functions have some common gradient bound $D_*$, which is not an
+input to the algorithm. We seek a finite description of the possible
+linear growth of $d$. It will suffice to keep a particular family of
+attainable increments. To show that the family fits in a computable box
+we need both integrality and a way of transferring attainability.
+
+\subsection{Two coordinate planes}
+
+A profile $F$ of increment $v$ satisfies
+\[
+           F(x+Pn)=F(x)+v\cdot n,\qquad
+           F(r_i+Pn)=F_i+v\cdot n .
+\]
+Unless indicated otherwise, profile data are rational. Integral profiles
+have integer values at all sites, hence integral increments. In physical
+coordinates the slope is $\widehat v=P^{-T}v$ and
+$F(x)=\widehat v\cdot x+O(1)$. Write $v^\sharp=N\widehat v=(qv_1,pv_2)$.
+A vector $t$ in period coordinates tests increments by $v\cdot t$.
+The corresponding physical translation is $Pt$, so
+$v^\sharp\cdot Pt=Nv\cdot t$.
+
+A \emph{template} assigns an integer $\ell(x,y)$ to each oriented
+physical edge, periodically under $\Lambda$. It is valid if
+\begin{equation}\label{eq:template}
+        \sum_{y\sim x}\ell(x,y)\ge b(x)-3 .
+\end{equation}
+A function $F$ fits if $F(y)-F(x)\ge\ell(x,y)$ on each such edge.
+Fitting functions are closed under constant shifts, minima, maxima and
+convex combinations. Both floor and ceiling preserve fitting because the
+labels are integral. Thus an integer function fitting a valid template
+is good. This gives a way to take a minimum, which would generally fail
+for two unrelated good functions.
+
+The cell $K_\ell$ consists of the increments of fitting profiles.
+For an edge from $r_i$ to $r_j+Pn_e$ the constraint is
+$F_j-F_i+v\cdot n_e\ge\ell_e$. After fixing one table entry to zero,
+this is a bounded rational polyhedron if nonempty. Indeed each edge
+difference is bounded on both sides by the two oriented labels. Paths
+to a representative and to its two period translates bound all the
+unknowns. We use the real polytope and its rational points interchangeably
+for rational feasibility and linear optimization. In all finite
+calculations one can clear denominators and use rational elimination.
+Explicitly, eliminate a variable by pairing each lower bound with each
+upper bound, retaining unpaired constraints independent of the variable.
+The comparison is strict if either bound is strict. Back-substitution
+between rational bounds gives a rational witness whenever there is a
+real one. This also applies to the strict inequalities below.
+
+\begin{lemma}[Size and translation]\label{lem:span}
+If $\ell$ is valid, any two members of $K_\ell$ differ by at most
+$3p$ and $3q$ in their respective coordinates. If $v,w$ share a valid
+cell, so do $v+Lu,w+Lu$ for every $u\in\lat$, where
+\[
+                         L=2pq,\qquad C=3(p+q).
+\]
+In particular $C$ bounds the maximum-norm diameter.
+\end{lemma}
+\begin{proof}
+Sum the east differences in a rectangle to obtain $qv_1$ and the
+west differences to obtain $-qv_1$. Similarly the north and south sums
+are $pv_2,-pv_2$. Thus the total slack above all labels is at most
+$3pq$ by validity. For the east differences the two sums exceed the
+same label sum by amounts in $[0,3pq]$. Use the same argument for
+north. For the translation add the integer linear function
+$2u^\sharp\cdot x$ to the profiles and its differences to the labels.
+The Laplacian of this function is zero.
+\end{proof}
+
+\subsection{Why the extreme increments are integers}
+
+The following planar fact will be used repeatedly. Two doubly infinite
+walks obtained by repeating finite nearest-neighbour paths with linearly
+independent translation vectors have a common vertex. Indeed, after a
+linear change of coordinates the two walks are confined to horizontal
+and vertical strips and run between opposite ends. In a sufficiently
+large square take subpaths crossing between the two vertical and the
+two horizontal sides, respectively. Such arcs intersect by planar
+separation (erase loops and apply the Jordan curve theorem). In the
+original grid edges can meet only at a common vertex or along a common
+edge. The same argument applies to two connected periodic lifts
+containing these walks.
+
+\begin{theorem}[Integral cells]\label{thm:integral}
+Every nonempty template cell is the convex hull of its integral
+increments. At each integral increment in the cell there is an integral
+fitting profile. The row condition \eqref{eq:template} is unnecessary.
+\end{theorem}
+\begin{proof}
+Take a profile $F$ above an extreme increment $v$. Colour the plane by
+$F\bmod1$. Tight edges have equal colours at their ends. Translation by
+$Pn$ adds the same colour $v\cdot n\bmod1$ everywhere. A winding is
+an $n$ for which a monochromatic path joins some $x$ to $x+Pn$.
+Such a path repeats in both directions. If there are two independent
+windings, the repeated paths meet, and the first also meets every
+period translate of the second. Thus the second path keeps its colour
+under every period translation, so $v$ is integral.
+
+Otherwise choose a nonzero integral vector $w$ orthogonal to all
+windings. There is a function $G$ constant on each monochromatic
+connected component with increment $w$. Choose one component in each
+translation orbit, put zero on it and $w\cdot n$ on its $Pn$-translate.
+This is well-defined because a translation stabilizing a component
+gives a winding. All tight differences are unchanged by adding
+$\epsilon G$ to $F$. The finitely many remaining edge types have slack,
+so both signs of a sufficiently small $\epsilon$ are feasible.
+This contradicts extremality. Finally $\floor{F}$ still fits and has
+the same increment if $v$ is integral.
+\end{proof}
+
+\subsection{Linked increments}\label{sec:link}
+
+An integral increment is \emph{accessible} if some integral profile
+of that increment is local. Each coordinate has absolute value at most
+$rD_*$ by following a period path. Starting with zero, repeatedly
+adjoin any accessible integral increment lying in a valid cell meeting
+the convex hull of increments already obtained. Call the resulting set
+$\VV$ the \emph{linked increments} and write
+\[
+          Q=\conv\VV,\qquad s_Q(n)=\max_{v\in\VV}v\cdot n .
+\]
+There are only finitely many eligible increments, so this definition
+is unambiguous. Equivalently a rational anchor $a$ of a new cell may
+be justified by exhibiting, for each integral $t$, an earlier $v$
+with $v\cdot t\ge a\cdot t$. Indeed a rational point outside a rational
+polytope is strictly separated by a rational functional. The latter
+definition works inductively even before one knows finiteness.
+These definitions are for the proof. Testing accessibility will never
+be a step of an algorithm.
+
+By normalizing the witnessing profiles at zero,
+\begin{equation}\label{eq:under}
+          d(Pn)\ge s_Q(n),\qquad d(r_i+Pn)\ge s_Q(n)-rD_* .
+\end{equation}
+
+\begin{lemma}[Transfer through a cell]\label{lem:transfer}
+Every good integer function bounded above by $a\cdot n+O(1)$ on
+$r_i+Pn$, with $a\in\inter Q$, is local. Every valid cell meeting
+$\inter Q$ or containing zero lies in $Q$. In either case all its
+integral increments are linked.
+\end{lemma}
+\begin{proof}
+For $a\in\inter Q$ the difference $s_Q(n)-a\cdot n$ dominates
+$\epsilon|n|$ for some $\epsilon>0$, by including a small square about
+$a$. Thus for every constant $B$, $d-B$ eventually dominates the given
+function $g$ outside a finite set. The good function $\max(g,d-B)$ is
+local by finite modification. Taking $B$ large realizes $g$ on any
+given disk.
+
+If a valid cell contains such an $a$, take a fitting profile $F$ there.
+For any integer function $g$ fitting the template the functions
+$\min(g,\floor{F}+B)$ are good and local by the preceding argument.
+If $a=0$ they are physical directly. Letting $B$ increase gives locality
+of $g$. Apply the definition of linkage to the integral profiles, then
+\Thm{thm:integral}.
+\end{proof}
+
+\begin{lemma}[Surrounding a profile]\label{lem:surround}
+Let $f$ be local with $f(r_i+Pn)=a\cdot n+O(1)$, $a\in Q$.
+Call an integral increment a companion of $f$ if an integral profile of
+that increment and $f$ fit a common valid template. If $a$ is interior
+to the hull of $Q$ and the companions, every integer function fitting
+a common valid template with $f$ is local.
+\end{lemma}
+\begin{proof}
+Choose finitely many witnessing profiles $G_j$ so that the enlarged
+hull still contains $a$ in its interior. Given a target $g$ and a disk,
+choose constants making $d-B\le g\le f+A$ and $G_j-B_j\le g$ on the
+disk. Form the maximum of
+\[
+         d-B,\quad \min(g,f+A),\quad
+                    \min(G_j-B_j,f+A)\quad\text{for all }j .
+\]
+It is good and equals $g$ on the disk. Off a finite set, one of
+$d-B,G_j-B_j$ dominates $f+A$ by the strict support gap and
+\eqref{eq:under}. There the maximum equals $\max(d-B,f+A)$, which is
+local. Apply \Lem{lem:local}.
+\end{proof}
+
+Here are two useful consequences. For a local profile of increment
+$v\in\VV\cap\partial Q$ there is a nonzero integral normal at $v$
+supporting both $Q$ and all companions. Otherwise the surrounding
+lemma and linkage would put every companion in $Q$, a contradiction.
+The companions form a finite set by \Lem{lem:span}, so the supporting
+normal can be chosen integral. Second, suppose $Q$ is two-dimensional
+and $a$ is in the relative interior of an edge. If a valid cell contains
+$a$ and some point strictly beyond that edge, \Thm{thm:integral} gives
+an integral point beyond it. Together with $Q$ it surrounds $a$.
+Consequently no local rounding of a profile at $a$ can fit that template,
+since otherwise that integral point would be linked. We will use this
+as the \emph{no-exit property}.
