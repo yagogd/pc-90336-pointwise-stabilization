@@ -5,7 +5,14 @@ output. It is **not a full
 transcript**. The complete session logs are kept by the author and are available to reviewers on
 request, after removal of credentials and private data.
 
-## Format
+## Files
+
+- `actions.jsonl`: the selection with a short description and category for each event.
+- `session.jsonl` and `manifest.json`: the same events in the Physics Commons common format
+  [pc-trace/1](https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md); a tool moment is
+  split into a call and a result. `python3 pc_trace.py check trace` accepts it.
+
+## Format of actions.jsonl
 
 One JSON object per line, in time order:
 

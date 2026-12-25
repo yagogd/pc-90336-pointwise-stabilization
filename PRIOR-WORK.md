@@ -49,5 +49,6 @@ anything they proved.
 
 The general explosiveness question for periodic backgrounds (Levine) and the decidability
 conjecture of Cairns (arXiv:1508.00161, §2.5) are neighbouring problems. The literature search
-behind the paper was carried out up to 21 December 2026 and found no earlier proof of the general
+behind the paper was carried out up to 21 December 2026. On 25 December the arXiv listing and the
+Physics Commons issues were searched again. Neither search found an earlier proof of the general
 pointwise decision; this does not establish priority.
