@@ -9,13 +9,13 @@
   "harness": "Codex CLI 0.177.3 and Claude Code 2.1.348, via T3 Code",
   "started": "2026-12-20T15:37:52Z",
   "ended": "2026-12-21T21:17:01Z",
-  "events": 66,
-  "events_with_time": 66,
+  "events": 86,
+  "events_with_time": 86,
   "unreadable_lines": 0,
   "kind": "session",
   "complete": false,
   "omitted": [
-    "This is a selection of 58 moments of the research (tool moments appear as a call and a result), chosen by the curator. It is not the full session.",
+    "This is a selection of 75 moments of the research (tool moments appear as a call and a result), chosen by the curator. It is not the full session.",
     "Long texts are cut and marked [...]. Local paths are replaced by placeholders.",
     "Codex reasoning and the messages between Codex agents are stored encrypted by the harness and are not readable."
   ],
@@ -23,8 +23,8 @@
   "sources": [
     {
       "file": "actions.jsonl",
-      "sha256": "0b6019c14ae845b3315d612a314035d05b0f24a0337be21827336138f2ec21b8",
-      "records": 58
+      "sha256": "53e6aade9ba45ce9c92e1c3c1968e20f6d1b221644844fa2726291d0cae24671",
+      "records": 75
     }
   ]
 }

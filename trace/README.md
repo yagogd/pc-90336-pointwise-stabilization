@@ -1,6 +1,6 @@
 # Research trajectory (selection)
 
-`actions.jsonl` holds **58 selected events** out of the original sessions: 50 messages and 8 tool calls with their
+`actions.jsonl` holds **75 selected events** out of the original sessions: 64 messages and 11 tool calls with their
 output. It is **not a full
 transcript**. The complete session logs are kept by the author and are available to reviewers on
 request, after removal of credentials and private data.
@@ -48,6 +48,8 @@ supersede them.
 
 - First candidate proof: 20 Dec 21:35 and 22:48.
 - Cross-model input relayed by the human: 20 Dec 19:12 → 19:48.
+- How the proof was built: 20 Dec 19:50 to 21:33; main idea at 20:49, key simplification at 21:26,
+  proof notes written at 20:47, 21:16 and 21:33.
 - Refuted shortcuts and repairs: 20 Dec 22:07, 22:12; 21 Dec 00:12–00:43, 01:21, 19:07, 19:57.
 - Formal closure in Lean: 21 Dec 13:49 → 15:07 → 17:42.
 - Computations and checker output (tool events): 20 Dec 16:00, 21:58, 22:19; 21 Dec 13:17 (two),
